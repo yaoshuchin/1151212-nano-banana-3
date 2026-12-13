@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>聰賢老師 AI 精準修圖 × Nano Banana 3 實戰教學網</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 內部資源門禁保護遮罩 -->
+  <div id="auth-gate" class="auth-gate" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <div class="auth-card">
+      <div class="auth-badge">🔒 內部資源門禁保護</div>
+      <h1 id="auth-title">AI 精準修圖 × Nano Banana 3</h1>
+      <p class="auth-subtitle">聰賢老師 115/12/12 實戰工作坊完整教材與作品庫</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <label for="access-key-input" class="sr-only">存取金鑰</label>
+        <input
+          id="access-key-input"
+          type="password"
+          placeholder="請輸入存取金鑰..."
+          required
+          autofocus
+        />
+        <button type="submit" class="btn btn-primary btn-block">驗證並進入教學網</button>
+      </form>
+      <p id="auth-error" class="auth-error" aria-live="polite"></p>
+      <div class="auth-footer">
+        <span>SHA-256 雜湊門禁驗證 · 僅供課程學員內部學習使用</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 主應用容器 -->
+  <div id="app-shell" class="app-shell hidden">
+    <header class="top-header">
+      <div class="header-inner">
+        <div class="brand">
+          <span class="brand-icon">🍌</span>
+          <div>
+            <div class="brand-title">Nano Banana 3 實戰教學網</div>
+            <div class="brand-sub">聰賢老師 AI 精準修圖 × 影像創作全攻略（115.12.12）</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button id="theme-toggle" class="btn btn-ghost" type="button" title="切換深色／淺色模式">🌓 切換主題</button>
+          <button id="lock-btn" class="btn btn-outline" type="button" title="鎖定並登出">🔒 鎖定</button>
+        </div>
+      </div>
+
+      <nav class="tab-nav" aria-label="教學模組導覽">
+        <button class="tab-btn active" data-tab="overview">📊 課程總覽與圖表</button>
+        <button class="tab-btn" data-tab="slides">📑 簡報投影片 (63頁)</button>
+        <button class="tab-btn" data-tab="prompts">✍️ 修圖公式與提示詞</button>
+        <button class="tab-btn" data-tab="styles">🎨 114種風格速查</button>
+        <button class="tab-btn" data-tab="gallery">🖼️ 作品對比畫廊</button>
+        <button class="tab-btn" data-tab="media">🎬 影音與教材下載</button>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <!-- 1. 課程總覽與資訊圖表 -->
+      <section id="tab-overview" class="tab-panel active">
+        <div class="hero-banner">
+          <div class="hero-text">
+            <span class="pill">2026-12-12 實作課程完整彙整</span>
+            <h2>掌握精準局部編修、圖層拆解與 8K 視覺創作</h2>
+            <p>
+              本教學網完整收錄聰賢老師「AI 精準修圖實戰指南」與「Nano Banana 3」兩大教材資料夾，共 <strong>120 份檔案</strong>（含 3 套 63 頁圖像化投影片、114 種風格速查表、16 支 AI 教學／創意影片、實戰提示詞公式與對比作品）。
+            </p>
+            <div class="hero-stats">
+              <div class="stat-box"><span class="stat-num">63</span><span class="stat-label">精讀投影片</span></div>
+              <div class="stat-box"><span class="stat-num">114</span><span class="stat-label">風格指令</span></div>
+              <div class="stat-box"><span class="stat-num">16</span><span class="stat-label">AI 影片作品</span></div>
+              <div class="stat-box"><span class="stat-num">120</span><span class="stat-label">完整教材檔</span></div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="section-title">📌 三大核心工具分工（課堂重點）</h3>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-tag">精準局部編修</div>
+            <h4>Gemini 圖像編輯器</h4>
+            <p>自動辨識物件邊界，支援「選取物件 → 修改／替換／清除」、固定色票、改字與重設樣式，做到「只改選到的地方，其餘不動」。</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">極致高解析輸出</div>
+            <h4>Google AI Studio</h4>
+            <p>支援 2K 與 <strong>8K 高清放大</strong>（需付費方案額度），適合大型印刷、海報與如《清明上河圖》等超多人物建築細節的長卷作品。</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">圖層拆解與動畫</div>
+            <h4>Google Flow / Muse / Codex</h4>
+            <p>Google Flow 支援圖層拆解、透明 PNG 與 SVG 向量化；Muse 可一句話生成 6 段共 60 秒講解影片；Codex 可串接自動化影片技能。</p>
+          </div>
+        </div>
+
+        <h3 class="section-title">🗺️ 課程視覺化攻略圖表（點擊可放大）</h3>
+        <div id="infographics-grid" class="grid-3"></div>
+
+        <h3 class="section-title">📝 課堂核心筆記與操作提醒</h3>
+        <div class="grid-2">
+          <div class="card" id="notes-summary-card">
+            <h4>詳細教學筆記重點</h4>
+            <div id="notes-content" class="rich-list"></div>
+          </div>
+          <div class="card">
+            <h4>課堂實戰建議與社群資源</h4>
+            <ul class="bullet-list">
+              <li><strong>一次只改一個物件：</strong>明確指定「哪一個 + 改成什麼 + 其他都不要動」，避免模型重畫導致走樣。</li>
+              <li><strong>不同主題開新對話：</strong>避免先前的風格或角色設定干擾下一個創作任務。</li>
+              <li><strong>注意格式與用途：</strong>去背與貼紙務必存透明背景 <code>PNG</code>；大型印刷建議用 8K 或轉成 <code>SVG</code> 向量檔。</li>
+              <li><strong>留意免費與付費差異：</strong>8K 放大、部分 GIF 動畫與進階圖層功能受帳號方案與每日額度限制。</li>
+            </ul>
+            <div id="community-box" class="community-box"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 簡報投影片瀏覽器 -->
+      <section id="tab-slides" class="tab-panel">
+        <div class="panel-header">
+          <div>
+            <h2>📑 影像創作指南投影片（3 套 × 21 頁）</h2>
+            <p>支援鍵盤左右方向鍵切換頁數，點擊主畫面可全螢幕燈箱放大閱讀。</p>
+          </div>
+          <div class="deck-switcher" id="deck-switcher">
+            <button class="btn btn-primary" data-deck="1">指南 1（第 1–21 頁）</button>
+            <button class="btn btn-outline" data-deck="2">指南 2（第 1–21 頁）</button>
+            <button class="btn btn-outline" data-deck="3">指南 3（第 1–21 頁）</button>
+          </div>
+        </div>
+
+        <div class="slide-viewer">
+          <div class="slide-stage">
+            <button id="slide-prev" class="slide-nav-btn prev" type="button" aria-label="上一頁">‹</button>
+            <img id="slide-main-img" src="" alt="投影片主畫面" />
+            <button id="slide-next" class="slide-nav-btn next" type="button" aria-label="下一頁">›</button>
+            <div class="slide-counter" id="slide-counter">1 / 21</div>
+          </div>
+          <div class="slide-thumbs" id="slide-thumbs"></div>
+        </div>
+
+        <h3 class="section-title">📥 原始 PPTX 簡報下載（共 6 份）</h3>
+        <div id="pptx-downloads" class="grid-3"></div>
+      </section>
+
+      <!-- 3. 修圖公式與提示詞 -->
+      <section id="tab-prompts" class="tab-panel">
+        <div class="panel-header">
+          <div>
+            <h2>✍️ 精準修圖公式與可複製提示詞</h2>
+            <p>核心公式：<strong>「先選取，再講改成什麼」＝ 哪一個 ＋ 改成什麼 ＋ 不要動</strong></p>
+          </div>
+          <input id="prompt-search" class="search-input" type="search" placeholder="搜尋提示詞（例如：透明、衣服、毛筆、清明上河圖）..." />
+        </div>
+
+        <h3 class="section-title">🔧 16 大高頻精準修圖範本</h3>
+        <div id="prompts-grid" class="grid-2"></div>
+
+        <h3 class="section-title">🧪 課堂進階練習提示詞（小小練習 &amp; 毛坯房裝潢）</h3>
+        <div id="practice-grid" class="grid-2"></div>
+      </section>
+
+      <!-- 4. 114 種風格速查 -->
+      <section id="tab-styles" class="tab-panel">
+        <div class="panel-header">
+          <div>
+            <h2>🎨 Nano Banana 3 圖片風格速查表（114 種）</h2>
+            <p>來源：《Nano Banana 3 圖片風格整理.xlsx》，支援 @風格指令快速篩選與範例一鍵複製。</p>
+          </div>
+          <input id="style-search" class="search-input" type="search" placeholder="搜尋風格名稱、@指令或適用情境..." />
+        </div>
+
+        <div class="filter-bar" id="style-filters">
+          <button class="filter-chip active" data-cat="全部">全部 (114)</button>
+          <button class="filter-chip" data-cat="精選">精選 (27)</button>
+          <button class="filter-chip" data-cat="重設樣式">重設樣式 (22)</button>
+          <button class="filter-chip" data-cat="設計">設計 (17)</button>
+          <button class="filter-chip" data-cat="圖像化">圖像化 (12)</button>
+          <button class="filter-chip" data-cat="創作者">創作者 (28)</button>
+          <button class="filter-chip" data-cat="動畫">動畫 (8)</button>
+        </div>
+
+        <div id="styles-grid" class="grid-3"></div>
+      </section>
+
+      <!-- 5. 實作作品對比畫廊 -->
+      <section id="tab-gallery" class="tab-panel">
+        <div class="panel-header">
+          <div>
+            <h2>🖼️ 實作作品與畫質對比畫廊</h2>
+            <p>點擊任一圖片皆可在燈箱中檢視高畫質原圖，並可直接下載原檔比較細節。</p>
+          </div>
+        </div>
+
+        <h3 class="section-title">🏯 《清明上河圖》跨模型與 2K／4K／8K 畫質對比</h3>
+        <div id="gallery-qingming" class="grid-3"></div>
+
+        <h3 class="section-title">🏫 投中 Logo AI 創意風格改圖全系列（含 GIF 動畫）</h3>
+        <div id="gallery-logo" class="grid-4"></div>
+
+        <h3 class="section-title">🏠 空間裝潢素材與 Gemini 生成作品</h3>
+        <div id="gallery-others" class="grid-4"></div>
+      </section>
+
+      <!-- 6. 影音與教材下載中心 -->
+      <section id="tab-media" class="tab-panel">
+        <div class="panel-header">
+          <div>
+            <h2>🎬 AI 影音作品與完整教材下載中心</h2>
+            <p>收錄 Muse AI、Codex AI × Google Flow 影片作品，以及全部 120 份原始教材與筆記。</p>
+          </div>
+        </div>
+
+        <h3 class="section-title">🎓 Muse AI 教學示範影片（4 支）</h3>
+        <div id="muse-videos" class="grid-2"></div>
+
+        <h3 class="section-title">⚡ Codex AI × Google Flow 創意短片（12 支）</h3>
+        <div id="codex-videos" class="grid-3"></div>
+
+        <h3 class="section-title">🗒️ NotebookLM 完整課堂摘要與逐字稿</h3>
+        <div class="card">
+          <div class="md-toolbar">
+            <span>來源：<code>1151212-聰賢-Nano_Banana_3_圖像編修與_AI_創作實作-notebooklm-2026-12-12.md</code></span>
+            <button id="toggle-md-btn" class="btn btn-outline" type="button">展開完整逐字稿</button>
+          </div>
+          <pre id="notebooklm-preview" class="md-preview"></pre>
+        </div>
+
+        <h3 class="section-title">📦 全部教材檔案總覽與下載（120 檔）</h3>
+        <div class="filter-bar">
+          <input id="file-search" class="search-input" type="search" placeholder="搜尋檔名或副檔名（例如：.pptx, .docx, .mp4）..." />
+        </div>
+        <div id="all-files-table" class="file-list-box"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 圖片燈箱 -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="關閉燈箱">✕</button>
+    <div class="lightbox-body">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <span id="lightbox-title"></span>
+        <a id="lightbox-download" class="btn btn-primary" href="#" download>⬇ 下載原圖</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast 通知 -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

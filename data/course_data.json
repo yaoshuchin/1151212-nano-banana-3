@@ -1,0 +1,2153 @@
+{
+  "styles": [
+    {
+      "category": "精選",
+      "order": 1,
+      "name": "蛋糕裝飾字",
+      "command": "@cakewriting",
+      "description": "擠花奶油糖霜立體字體搭配翻糖花朵與圖案，呈現繽紛甜點邀請函質感。",
+      "origin": "Cake writing（設計）",
+      "use_case": "活動邀請函／生日賀卡",
+      "prompt": "以「@cakewriting」製作邀請函，並加上粉紅色奶油擠花字「Purrty Time」、淡綠色糖霜底色與可愛貓咪翻糖裝飾"
+    },
+    {
+      "category": "精選",
+      "order": 2,
+      "name": "雕塑風格",
+      "command": "@sculpturaltype",
+      "description": "將文字轉化為木雕、氣球、陶土等實體 3D 立體雕塑造型與光影質感。",
+      "origin": "Sculptural type（設計）",
+      "use_case": "品牌主視覺／創意標題字",
+      "prompt": "以「@sculpturaltype」製作立體標題字「SUMMER FEST」，結合溫潤原木、霧面陶土與微光澤氣球材質，柔和攝影棚側光"
+    },
+    {
+      "category": "精選",
+      "order": 3,
+      "name": "塔羅牌",
+      "command": "@tarotcard",
+      "description": "卡牌邊框、象徵圖案和置中插畫。",
+      "origin": "Tarot card（重設樣式）",
+      "use_case": "人像／寵物轉繪／卡牌設計",
+      "prompt": "將上傳相片套用 @tarotcard 風格，加上古典金箔裝飾邊框、星象符號與下方羅馬數字牌名"
+    },
+    {
+      "category": "精選",
+      "order": 4,
+      "name": "光暈綻放（Bloom）",
+      "command": "@bloom",
+      "description": "高光向外柔和暈染擴散，搭配放射狀光澤與夢幻情感張力。",
+      "origin": "Bloom（創作者／Shawna X）",
+      "use_case": "人像剪影／音樂視覺",
+      "prompt": "套用 @bloom 風格，將主角轉化為溫暖日落放射光暈中的剪影側臉，色調偏向珊瑚橘與洋紅漸層"
+    },
+    {
+      "category": "精選",
+      "order": 5,
+      "name": "直射閃光（Direct flash）",
+      "command": "@directflash",
+      "description": "正面硬光直打的底片快拍感，高反差且帶有都會時尚街拍張力。",
+      "origin": "Direct flash（重設樣式）",
+      "use_case": "夜間人像／派對穿搭照",
+      "prompt": "將這張人像相片以 @directflash 重設樣式，模擬底片機夜間直射閃光燈效果，保留自然膚質與背景暗角"
+    },
+    {
+      "category": "精選",
+      "order": 6,
+      "name": "拼貼組裝（Assemblage）",
+      "command": "@assemblage",
+      "description": "將多張相片與立體物件堆疊拼貼為一幅具手作層次感的作品。",
+      "origin": "Assemblage（圖像化）",
+      "use_case": "多圖合成／品牌故事牆",
+      "prompt": "使用 @assemblage 將上傳的 3 張旅遊相片與票根、乾燥花素材組合成具立體陰影的手工藝術拼貼"
+    },
+    {
+      "category": "精選",
+      "order": 7,
+      "name": "水果貼紙（Fruit stickers）",
+      "command": "@fruitstickers",
+      "description": "復古與現代交織的水果標籤造型，色彩鮮豔且適合產出成套貼紙。",
+      "origin": "Fruit stickers（設計）",
+      "use_case": "貼紙包／文創周邊",
+      "prompt": "以「@fruitstickers」製作一組 6 款咖啡與甜點主題的復古水果標籤貼紙，透明背景，色彩飽和活潑"
+    },
+    {
+      "category": "精選",
+      "order": 8,
+      "name": "逆光主體（Backlit subject）",
+      "command": "@backlitsubject",
+      "description": "光源位於主體正後方，勾勒發光輪廓邊緣光與唯美電影氛圍。",
+      "origin": "Backlit subject（重設樣式）",
+      "use_case": "人像寫真／飲品攝影",
+      "prompt": "將這張照片套用 @backlitsubject，在主體背後加入強烈暖白逆光與柔和髮絲邊緣光，背景自然虛化"
+    },
+    {
+      "category": "精選",
+      "order": 9,
+      "name": "街頭時尚（Streetstyle）",
+      "command": "@streetstyle",
+      "description": "自然抓拍的都會街頭時尚視角，強化穿搭材質與城市背景氛圍。",
+      "origin": "Streetstyle（重設樣式）",
+      "use_case": "OOTD 穿搭／服飾展示",
+      "prompt": "套用 @streetstyle 重新呈現這張穿搭照，背景設定在東京表參道午後街頭，自然抓拍構圖與淺景深"
+    },
+    {
+      "category": "精選",
+      "order": 10,
+      "name": "俯拍",
+      "command": "@highangle",
+      "description": "從上方斜拍，露出主體頂面與周圍空間。",
+      "origin": "High angle（重設樣式）",
+      "use_case": "餐桌美食／空間與商品",
+      "prompt": "將這張咖啡廳照片以 @highangle 重設樣式，改由上方 45 度斜拍，完整露出桌面的拿鐵拉花、甜點與周圍空間"
+    },
+    {
+      "category": "精選",
+      "order": 11,
+      "name": "溫室場景（Greenhouse）",
+      "command": "@greenhouse",
+      "description": "將主體置於柔和日光灑落的玻璃溫室與茂密綠意植栽空間中。",
+      "origin": "Greenhouse（圖像化）",
+      "use_case": "保養品／香氛／生活選物",
+      "prompt": "將這瓶保養品套用 @greenhouse 風格，放置在陽光穿透玻璃屋的木桌上，周圍環繞蕨類與白色小花"
+    },
+    {
+      "category": "精選",
+      "order": 12,
+      "name": "藍曬印相（Cyanotype）",
+      "command": "@cyanotype",
+      "description": "古典普魯士藍單色顯影風格，呈現手工日光曬印的細膩紋理。",
+      "origin": "Cyanotype（重設樣式）",
+      "use_case": "植物攝影／藝術海報",
+      "prompt": "將上傳的植物相片套用 @cyanotype 風格，呈現深普魯士藍底色、白色顯影輪廓與手工棉紙纖維質感"
+    },
+    {
+      "category": "精選",
+      "order": 13,
+      "name": "瓷器花園（Porcelain garden）",
+      "command": "@porcelaingarden",
+      "description": "細膩青花瓷與手工陶瓷花卉裝飾感，特別適合寵物與靜物創作。",
+      "origin": "Porcelain garden（創作者／Bruna Bismara）",
+      "use_case": "寵物寫真／花藝靜物",
+      "prompt": "將我的貓咪照片套用 @porcelaingarden 風格，讓牠置身於精緻白底藍彩陶瓷花朵與瓷器紋飾的夢幻花園中"
+    },
+    {
+      "category": "精選",
+      "order": 14,
+      "name": "反轉網格（Inversion grid）",
+      "command": "@inversiongrid",
+      "description": "負片反相結合方格切割排版，展現前衛潮流的圖形實驗張力。",
+      "origin": "Inversion grid（創作者／Don Toliver）",
+      "use_case": "潮牌主視覺／專輯封面",
+      "prompt": "將這張人像套用 @inversiongrid 風格，搭配交錯的黑白負片網格區塊與俐落現代字體標題"
+    },
+    {
+      "category": "精選",
+      "order": 15,
+      "name": "破格構圖（Grid breaking）",
+      "command": "@gridbreaking",
+      "description": "讓主體刻意突破方框與格線邊界，營造立體跳脫的趣味視覺。",
+      "origin": "Grid breaking（創作者／Pablo Rochat）",
+      "use_case": "社群創意貼文／互動廣告",
+      "prompt": "套用 @gridbreaking 風格，讓畫面中的柴犬前腳與鼻子自然伸出白色相片方框之外，製造 3D 跳脫效果"
+    },
+    {
+      "category": "精選",
+      "order": 16,
+      "name": "迷你分身（Mini me）",
+      "command": "@minime",
+      "description": "將照片人物縮放為站在掌心或桌面上的超可愛微縮人物或公仔。",
+      "origin": "Mini me（創作者／NEWYEAR）",
+      "use_case": "個人趣味頭像／社群短圖",
+      "prompt": "將這張人像照套用 @minime 風格，把主角變成站在拿鐵咖啡杯旁的迷你小人，保留原本服裝與五官神韻"
+    },
+    {
+      "category": "精選",
+      "order": 17,
+      "name": "深度圖（Depth map）",
+      "command": "@depthmap",
+      "description": "呈現畫面遠近距離層次的視覺深度效果，利於空間與 3D 視覺應用。",
+      "origin": "Depth map（重設樣式）",
+      "use_case": "空間結構／3D 後製參考",
+      "prompt": "將上傳的建築照片套用 @depthmap 風格，輸出清晰的空間遠近景深層次圖，方便後續製作 3D 視差效果"
+    },
+    {
+      "category": "精選",
+      "order": 18,
+      "name": "藍色時刻（Blue hour）",
+      "command": "@bluehour",
+      "description": "日落後或黎明前的靜謐深藍冷調天光，與溫暖室內燈火形成迷人對比。",
+      "origin": "Blue hour（重設樣式）",
+      "use_case": "城市夜景／建築攝影",
+      "prompt": "將這張海邊咖啡館的白天照片套用 @bluehour，轉換為黃昏後深藍天色並點亮室內暖黃燈光"
+    },
+    {
+      "category": "精選",
+      "order": 19,
+      "name": "蕾絲花邊（Lace）",
+      "command": "@lace",
+      "description": "精緻鏤空雕花蕾絲邊框與柔美織品細節，典雅浪漫。",
+      "origin": "Lace（設計）",
+      "use_case": "婚禮喜帖／午茶邀請函",
+      "prompt": "以「@lace」製作婚禮邀請函，象牙白細緻蕾絲花邊框搭配優雅襯線字「Save the Date · 2026.12.20」"
+    },
+    {
+      "category": "精選",
+      "order": 20,
+      "name": "潮流公仔（Art toy）",
+      "command": "@arttoy",
+      "description": "將人物、寵物或角色轉化為霧面／亮面盲盒或設計師潮流玩具質感。",
+      "origin": "Art toy（圖像化）",
+      "use_case": "IP 角色設計／個人公仔",
+      "prompt": "將這張人物照片套用 @arttoy 風格，製作成霧面 PVC 材質的可愛潮玩公仔，附簡約圓形底座與柔和棚燈"
+    },
+    {
+      "category": "精選",
+      "order": 21,
+      "name": "韓系女團妝容（K-pop makeup）",
+      "command": "@kpopmakeup",
+      "description": "清透水光肌、星鑽亮片眼妝與舞台感時尚棚拍打光。",
+      "origin": "K-pop makeup（創作者／Risabae）",
+      "use_case": "美妝試妝／時尚肖像",
+      "prompt": "將這張自拍套用 @kpopmakeup 風格，呈現清透韓系水光底妝、微閃眼影與柔和粉色系棚拍燈光"
+    },
+    {
+      "category": "精選",
+      "order": 22,
+      "name": "合成夢境（Synthetic dreams）",
+      "command": "@syntheticdreams",
+      "description": "融合毛絨與未來感反光金屬等衝突材質的高精度 3D 超現實美學。",
+      "origin": "Synthetic dreams（創作者／Antoni Tudisco）",
+      "use_case": "前衛藝術／品牌形象大片",
+      "prompt": "套用 @syntheticdreams 風格，將主角塑造成穿戴未來感銀色太空頭盔與霓虹絨毛外套的超現實 3D 肖像"
+    },
+    {
+      "category": "精選",
+      "order": 23,
+      "name": "食蟲高訂時尚（Carnivorous couture）",
+      "command": "@carnivorouscouture",
+      "description": "靈感源自食蟲植物的戲劇化高級訂製服視覺，神祕張揚。",
+      "origin": "Carnivorous couture（創作者／Bruna Bismara）",
+      "use_case": "時尚大片／概念服裝設計",
+      "prompt": "將這張時尚人像套用 @carnivorouscouture 風格，融入巨型絲絨質感食蟲植物花瓣與戲劇化低調打光"
+    },
+    {
+      "category": "精選",
+      "order": 24,
+      "name": "異想童話（Whimsical）",
+      "command": "@whimsical",
+      "description": "充滿奇幻想像力、柔美色調與手繪故事感的夢幻視覺。",
+      "origin": "Whimsical（創作者／Nourane Owais）",
+      "use_case": "繪本插畫／節慶視覺",
+      "prompt": "套用 @whimsical 風格，描繪一隻背著星光提燈的小狐狸走過飄浮雲朵的魔法森林，色彩柔和療癒"
+    },
+    {
+      "category": "精選",
+      "order": 25,
+      "name": "菌絲幻境（Prefungal cortex）",
+      "command": "@prefungalcortex",
+      "description": "有機生物紋理與流體雕塑交錯的超現實前衛數位藝術。",
+      "origin": "Prefungal cortex（創作者／Joseph Melhuish）",
+      "use_case": "前衛展覽／視覺藝術創作",
+      "prompt": "套用 @prefungalcortex 風格，為這只玻璃花瓶增添如發光菌絲與有機雕塑般的超現實夢幻紋理"
+    },
+    {
+      "category": "精選",
+      "order": 26,
+      "name": "剪貼簿動圖（Scrapbook）",
+      "command": "@scrapbook",
+      "description": "將靜態相片加上手工剪貼紙張邊框與定格晃動感，生成約 3 秒循環動態 GIF。",
+      "origin": "Scrapbook（動畫／GIFs）",
+      "use_case": "限時動態／生活紀錄動圖",
+      "prompt": "將這張旅遊合照套用 @scrapbook 風格，加上牛皮紙撕邊、紙膠帶與手寫日期裝飾，製作成復古剪貼簿循環動圖"
+    },
+    {
+      "category": "精選",
+      "order": 27,
+      "name": "Y2K 貼紙動圖（Y2K stickers）",
+      "command": "@y2kstickers",
+      "description": "2000 年代千禧年閃亮貼紙、金屬蝴蝶與像素星星的動態裝飾特效。",
+      "origin": "Y2K stickers（動畫／GIFs）",
+      "use_case": "社群潮流動圖／自拍裝飾",
+      "prompt": "將這張自拍套用 @y2kstickers 風格，周圍加上閃爍銀色星星、千禧年復古貼紙與粉藍漸層邊框動圖"
+    },
+    {
+      "category": "重設樣式",
+      "order": 1,
+      "name": "棚拍人像（Studio head）",
+      "command": "@studiohead",
+      "description": "將日常自拍轉換為乾淨打光、專業背景的商務或形象棚拍大頭照。",
+      "origin": "Studio head",
+      "use_case": "履歷頭像／LinkedIn 形象照",
+      "prompt": "將這張個人相片套用 @studiohead 風格，保留原本五官特徵，換上俐落深灰西裝外套與柔和中性灰棚拍背景"
+    },
+    {
+      "category": "重設樣式",
+      "order": 2,
+      "name": "夜間模式（Nighttime）",
+      "command": "@nighttime",
+      "description": "將日間拍攝的相片重新打光為夜晚氛圍，自然點亮環境燈光與夜色。",
+      "origin": "Nighttime",
+      "use_case": "街景／建築日轉夜",
+      "prompt": "將這張白天街景照套用 @nighttime 風格，天空轉為深邃夜幕，商店櫥窗與路燈散發溫暖黃光"
+    },
+    {
+      "category": "重設樣式",
+      "order": 3,
+      "name": "塔羅牌",
+      "command": "@tarotcard",
+      "description": "卡牌邊框、象徵圖案和置中插畫。",
+      "origin": "Tarot card",
+      "use_case": "人像／寵物／神祕學插畫",
+      "prompt": "將這張寵物照片套用 @tarotcard 風格，呈現復古版畫線條、金箔邊框與底部牌名「THE SUN」"
+    },
+    {
+      "category": "重設樣式",
+      "order": 4,
+      "name": "VHS",
+      "command": "@vhs",
+      "description": "模擬錄影帶的掃描線、色彩溢出與雜訊。",
+      "origin": "VHS",
+      "use_case": "懷舊街拍／90 年代復古風",
+      "prompt": "將這張街頭滑板照片套用 @vhs 風格，呈現老舊錄影帶掃描線、輕微紅藍色偏與右下角復古日期時間戳記"
+    },
+    {
+      "category": "重設樣式",
+      "order": 5,
+      "name": "Light streak（光軌）",
+      "command": "@lightstreak",
+      "description": "亮點拉成線狀光痕，呈現長曝光的速度感。",
+      "origin": "Light streak",
+      "use_case": "夜景車流／動態科技視覺",
+      "prompt": "將這張夜間奔跑人像套用 @lightstreak 風格，周圍加入霓虹藍橘色長曝光光軌，營造高速移動張力"
+    },
+    {
+      "category": "重設樣式",
+      "order": 6,
+      "name": "Remove background（移除背景）",
+      "command": "移除相片的背景",
+      "description": "保留可獨立排版或合成的主體輪廓。",
+      "origin": "Remove background",
+      "use_case": "商品去背／人物貼紙素材",
+      "prompt": "移除相片的背景，完整保留主體邊緣髮絲與細節，輸出乾淨的透明背景 PNG 素材"
+    },
+    {
+      "category": "重設樣式",
+      "order": 7,
+      "name": "黃金時刻",
+      "command": "@goldenhour",
+      "description": "暖金色斜光、柔和亮部和較長的陰影。",
+      "origin": "Golden hour",
+      "use_case": "人像寫真／風景／咖啡館",
+      "prompt": "將這張午後公園人像套用 @goldenhour 風格，加入低角度暖金色夕陽斜光、柔和光斑與拉長的溫暖陰影"
+    },
+    {
+      "category": "重設樣式",
+      "order": 8,
+      "name": "延伸場景",
+      "command": "@extendedscene",
+      "description": "向畫面邊界外補出背景，使取景更開闊。",
+      "origin": "Extended scene",
+      "use_case": "直圖轉橫圖／補齊構圖背景",
+      "prompt": "將這張半身旅遊照套用 @extendedscene，向外自然延伸左右兩側的海岸線、礁岩與天空，改為 16:9 寬景構圖"
+    },
+    {
+      "category": "重設樣式",
+      "order": 9,
+      "name": "俯拍",
+      "command": "@highangle",
+      "description": "從上方斜拍，露出主體頂面與周圍空間。",
+      "origin": "High angle",
+      "use_case": "美食擺拍／工作桌／穿搭",
+      "prompt": "將這張早午餐照片套用 @highangle 風格，改為從上方斜角俯拍，展現桌面所有餐點與木質餐桌紋理"
+    },
+    {
+      "category": "重設樣式",
+      "order": 10,
+      "name": "插圖",
+      "command": "@illustration",
+      "description": "將照片轉成繪製感畫面，簡化輪廓與寫實細節。",
+      "origin": "Illustration",
+      "use_case": "生活照轉手繪／頭像插畫",
+      "prompt": "將這張全家福照片套用 @illustration 風格，轉為溫暖清新的手繪插畫，簡化雜亂背景並保留每個人的笑容神韻"
+    },
+    {
+      "category": "重設樣式",
+      "order": 11,
+      "name": "直射閃光（Direct flash）",
+      "command": "@directflash",
+      "description": "正面直打硬光閃光燈，呈現高反差與底片快拍氛圍。",
+      "origin": "Direct flash",
+      "use_case": "派對紀錄／潮流穿搭",
+      "prompt": "將這張朋友聚會照套用 @directflash 風格，營造底片機直射閃光燈的高光反差與復古街拍感"
+    },
+    {
+      "category": "重設樣式",
+      "order": 12,
+      "name": "逆光主體（Backlit subject）",
+      "command": "@backlitsubject",
+      "description": "光源置於主體背後，勾勒明亮邊緣輪廓光與唯美剪影層次。",
+      "origin": "Backlit subject",
+      "use_case": "逆光人像／透明飲品",
+      "prompt": "將這張窗邊人像套用 @backlitsubject 風格，強化窗外灑入的柔和逆光與髮絲金邊光暈"
+    },
+    {
+      "category": "重設樣式",
+      "order": 13,
+      "name": "藍色時刻（Blue hour）",
+      "command": "@bluehour",
+      "description": "日落後或黎明前的深藍冷調天光，呈現靜謐電影氛圍。",
+      "origin": "Blue hour",
+      "use_case": "都市天際線／海景攝影",
+      "prompt": "將這張夕陽海灘照套用 @bluehour 風格，整體轉換為微涼靜謐的深藍暮色與遠方微亮燈火"
+    },
+    {
+      "category": "重設樣式",
+      "order": 14,
+      "name": "顆粒霧濛（Grainy haze）",
+      "command": "@grainyhaze",
+      "description": "柔和夢幻的薄霧光暈搭配細緻底片顆粒感，充滿懷舊氛圍。",
+      "origin": "Grainy haze",
+      "use_case": "文青攝影／復古人像",
+      "prompt": "將這張咖啡館照片套用 @grainyhaze 風格，呈現低飽和暖色薄霧感與細膩 35mm 底片顆粒"
+    },
+    {
+      "category": "重設樣式",
+      "order": 15,
+      "name": "藍曬印相（Cyanotype）",
+      "command": "@cyanotype",
+      "description": "深普魯士藍單色顯影風格，模擬古典日光印相與紙張紋理。",
+      "origin": "Cyanotype",
+      "use_case": "花草攝影／藝術文創圖",
+      "prompt": "將這張樹葉特寫套用 @cyanotype 風格，轉換為深藍與純白交織的手工日光藍曬印相作品"
+    },
+    {
+      "category": "重設樣式",
+      "order": 16,
+      "name": "單色調（Monochrome）",
+      "command": "@monochrome",
+      "description": "將畫面收斂為高對比單一色系，突顯光影雕塑感與主體線條。",
+      "origin": "Monochrome",
+      "use_case": "黑白紀實人像／建築幾何",
+      "prompt": "將這張街頭建築照套用 @monochrome 風格，呈現強烈黑白高反差光影與俐落幾何線條"
+    },
+    {
+      "category": "重設樣式",
+      "order": 17,
+      "name": "街頭時尚（Streetstyle）",
+      "command": "@streetstyle",
+      "description": "自然都會街拍視角與寫實光線，強化穿搭細節與潮流氣息。",
+      "origin": "Streetstyle",
+      "use_case": "服飾電商／個人穿搭照",
+      "prompt": "將這張棚拍服飾照套用 @streetstyle 風格，改為在歐洲石板街道自然行走的街頭時尚抓拍"
+    },
+    {
+      "category": "重設樣式",
+      "order": 18,
+      "name": "微距特寫（Macro shot）",
+      "command": "@macroshot",
+      "description": "極近距離放大表面細節與微小紋理，搭配極淺景深柔焦散景。",
+      "origin": "Macro shot",
+      "use_case": "珠寶／美食／工藝細節",
+      "prompt": "將這張手沖咖啡照片套用 @macroshot 風格，極近距離聚焦咖啡油脂氣泡與陶瓷杯細緻釉面紋理"
+    },
+    {
+      "category": "重設樣式",
+      "order": 19,
+      "name": "深度圖（Depth map）",
+      "command": "@depthmap",
+      "description": "將影像轉換為表現空間前後遠近距離的灰階／視覺深度圖。",
+      "origin": "Depth map",
+      "use_case": "3D 視差製作／景深分析",
+      "prompt": "將這張室內空間照片套用 @depthmap 風格，生成準確的前景至背景灰階深度圖"
+    },
+    {
+      "category": "重設樣式",
+      "order": 20,
+      "name": "巨幅特寫（Larger than life）",
+      "command": "@largerthanlife",
+      "description": "以誇張比例與震撼低視角呈現主體，營造強烈吸睛張力。",
+      "origin": "Larger than life",
+      "use_case": "社群焦點人像／創意廣告",
+      "prompt": "將這張運動員照片套用 @largerthanlife 風格，強化超廣角低仰拍張力，展現震撼的巨幅視覺氣勢"
+    },
+    {
+      "category": "重設樣式",
+      "order": 21,
+      "name": "柔光暈染（Bloom）",
+      "command": "@bloom",
+      "description": "畫面亮部自然散發柔和發光暈染，增添浪漫夢幻氛圍。",
+      "origin": "Bloom",
+      "use_case": "婚紗／人像／燭光場景",
+      "prompt": "將這張婚紗側拍照套用 @bloom 風格，讓白紗與陽光反射處散發溫柔夢幻的柔焦光暈"
+    },
+    {
+      "category": "重設樣式",
+      "order": 22,
+      "name": "雙色調（Dual-tone）",
+      "command": "@dualtone",
+      "description": "將畫面明暗色階重映為兩種鮮明對比色，呈現俐落潮流視覺。",
+      "origin": "Dual-tone",
+      "use_case": "海報主圖／Podcast 封面",
+      "prompt": "將這張講者肖像照套用 @dualtone 風格，以深靛藍（#1E3A8A）與亮珊瑚橘（#F97316）雙色調重新上色"
+    },
+    {
+      "category": "設計",
+      "order": 1,
+      "name": "蛋糕裝飾字",
+      "command": "@cakewriting",
+      "description": "擠花奶油糖霜手寫字體搭配可愛翻糖裝飾，適合派對與活動邀請函。",
+      "origin": "Cake writing",
+      "use_case": "生日邀請函／派對主視覺",
+      "prompt": "以「@cakewriting」製作邀請函，並加上桃紅色擠花奶油字「Happy Birthday」、淡粉糖霜背景與小花糖珠裝飾"
+    },
+    {
+      "category": "設計",
+      "order": 2,
+      "name": "雕塑風格",
+      "command": "@sculpturaltype",
+      "description": "將文字轉化為木頭、氣球、陶土或金屬等實體 3D 立體雕塑造型。",
+      "origin": "Sculptural type",
+      "use_case": "展覽標題／創意立體字",
+      "prompt": "以「@sculpturaltype」製作主視覺文字「AI DESIGN」，融合溫潤木塊、膨脹氣球與磨砂玻璃雕塑質感"
+    },
+    {
+      "category": "設計",
+      "order": 3,
+      "name": "光暈海報（Aura）",
+      "command": "@aura",
+      "description": "柔和迷幻的漸層色暈與氛圍光背景，搭配簡短俐落的主標題文字。",
+      "origin": "Aura",
+      "use_case": "身心靈活動／音樂會海報",
+      "prompt": "以「@aura」製作海報，柔和薰衣草紫與暖橘光暈背景，中央以極簡白色字體寫上「NIGHT SOUND 2026」"
+    },
+    {
+      "category": "設計",
+      "order": 4,
+      "name": "粗體海報（Bold）",
+      "command": "@bold",
+      "description": "超大號滿版粗體字強勢佔據畫面，打造高辨識度商業視覺。",
+      "origin": "Bold",
+      "use_case": "促銷海報／品牌宣言圖",
+      "prompt": "以「@bold」製作海報，採用極具視覺衝擊的滿版粗體字「OPEN NOW」，高對比黑黃配色（#111111 與 #FACC15）"
+    },
+    {
+      "category": "設計",
+      "order": 5,
+      "name": "斜角排版（Diagonal）",
+      "command": "@diagonal",
+      "description": "以傾斜對角線軸心安排圖文與色塊，營造動感現代節奏。",
+      "origin": "Diagonal",
+      "use_case": "運動賽事／新品發表海報",
+      "prompt": "以「@diagonal」製作路跑活動海報，斜角切割版面搭配動感標題「RUN TAIPEI 10K」與日期資訊"
+    },
+    {
+      "category": "設計",
+      "order": 6,
+      "name": "色塊海報（Colour field）",
+      "command": "@colourfield",
+      "description": "運用大面積純粹幾何色塊構成畫面，簡潔大器且色彩平衡。",
+      "origin": "Colour field",
+      "use_case": "藝文展覽／現代平面海報",
+      "prompt": "以「@colourfield」製作設計展海報，使用鼠尾草綠、暖米白與赤陶紅大色塊構圖，標題為「FORM & COLOR」"
+    },
+    {
+      "category": "設計",
+      "order": 7,
+      "name": "復古粗字傳單（Retro chunky）",
+      "command": "@retrochunky",
+      "description": "圓潤厚實的 70/80 年代復古泡芙字體，活潑懷舊具親和力。",
+      "origin": "Retro chunky",
+      "use_case": "市集傳單／獨立樂團宣傳",
+      "prompt": "以「@retrochunky」製作週末市集傳單，復古厚實橘紅字體寫著「WEEKEND MARKET」，搭配溫潤復古米色紙底"
+    },
+    {
+      "category": "設計",
+      "order": 8,
+      "name": "點描印刷（Stippled）",
+      "command": "@stippled",
+      "description": "細密網點與點描顆粒印刷質感，重現手工孔版與老印刷魅力。",
+      "origin": "Stippled",
+      "use_case": "獨立咖啡館海報／文創卡片",
+      "prompt": "以「@stippled」製作手沖咖啡工作坊海報，點描復古插畫風咖啡壺搭配深墨綠與米白印刷顆粒質感"
+    },
+    {
+      "category": "設計",
+      "order": 9,
+      "name": "火柴盒標籤（Matchbox）",
+      "command": "@matchbox",
+      "description": "懷舊復古火柴盒封面構圖，結合粗框線、徽章插圖與經典排版。",
+      "origin": "Matchbox",
+      "use_case": "餐酒館名片／品牌紀念圖",
+      "prompt": "以「@matchbox」製作復古火柴盒風格海報，中央描繪一隻戴墨鏡的橘貓，上下方印上「CAT BAR · TAIPEI」"
+    },
+    {
+      "category": "設計",
+      "order": 10,
+      "name": "蕾絲花邊（Lace）",
+      "command": "@lace",
+      "description": "細膩鏤空蕾絲雕花與柔美織品紋理，呈現浪漫典雅的邀請卡質感。",
+      "origin": "Lace",
+      "use_case": "婚禮喜帖／品牌午茶邀請函",
+      "prompt": "以「@lace」製作下午茶邀請函，米白色精緻蕾絲花邊框環繞，中央優雅排版活動名稱「Garden Tea Party」"
+    },
+    {
+      "category": "設計",
+      "order": 11,
+      "name": "凝膠版畫（Gelatine print）",
+      "command": "@gelatineprint",
+      "description": "模擬手工凝膠單刷版畫的層疊色彩、拓印肌理與有機筆觸。",
+      "origin": "Gelatine print",
+      "use_case": "藝術展覽海報／書籍封面",
+      "prompt": "以「@gelatineprint」製作詩集展覽海報，藍綠與暖黃層疊的凝膠拓印植物剪影，搭配簡約黑色無襯線標題"
+    },
+    {
+      "category": "設計",
+      "order": 12,
+      "name": "系統網格（Systematic grid）",
+      "command": "@systematicgrid",
+      "description": "源自瑞士平面設計的嚴謹網格系統，能清爽容納大量資訊與時程表。",
+      "origin": "Systematic grid",
+      "use_case": "研討會議程／展覽資訊海報",
+      "prompt": "以「@systematicgrid」製作科技論壇海報，清晰網格分欄呈現主標題「AI SUMMIT 2026」、日期、地點與 3 位講者資訊"
+    },
+    {
+      "category": "設計",
+      "order": 13,
+      "name": "裝飾藝術徽章（Deco crest）",
+      "command": "@decocrest",
+      "description": "華麗對稱的 Art Deco 幾何紋章與金屬線條，適合正式典禮邀請。",
+      "origin": "Deco crest",
+      "use_case": "晚宴邀請函／開幕請柬",
+      "prompt": "以「@decocrest」製作年度晚宴邀請函，深墨綠底色搭配細緻燙金幾何裝飾紋章與典雅襯線字「GALA NIGHT」"
+    },
+    {
+      "category": "設計",
+      "order": 14,
+      "name": "火漆封蠟（Wax seal）",
+      "command": "@waxseal",
+      "description": "擬真立體火漆蠟章壓印質感，適合打造高雅單色 Logo 或縮寫徽章。",
+      "origin": "Wax seal",
+      "use_case": "品牌徽章／喜帖封口標誌",
+      "prompt": "以「@waxseal」製作品牌單色標誌，酒紅色擬真火漆封蠟中央浮雕字母「A&L」與橄欖枝紋飾，置於米白棉紙上"
+    },
+    {
+      "category": "設計",
+      "order": 15,
+      "name": "木刻徽章（Woodcut emblem）",
+      "command": "@woodcutemblem",
+      "description": "粗獷俐落的木刻版畫刀痕與對比線條，充滿手作職人精神。",
+      "origin": "Woodcut emblem",
+      "use_case": "烘焙坊／精釀啤酒 Logo",
+      "prompt": "以「@woodcutemblem」製作手工麵包店徽章 Logo，黑白木刻版畫風格描繪麥穗與歐式麵包，環繞文字「ARTISAN BAKERY」"
+    },
+    {
+      "category": "設計",
+      "order": 16,
+      "name": "水果貼紙（Fruit stickers）",
+      "command": "@fruitstickers",
+      "description": "高飽和活潑的橢圓／異形水果標籤設計，一次產出多款趣味貼紙。",
+      "origin": "Fruit stickers",
+      "use_case": "社群貼圖／品牌周邊貼紙",
+      "prompt": "以「@fruitstickers」製作一組 6 張水果標籤風格的創意貼紙，印有「100% FRESH」、「GOOD VIBES」等字樣，透明背景"
+    },
+    {
+      "category": "設計",
+      "order": 17,
+      "name": "珠光立體貼紙（Pearlescent puff）",
+      "command": "@pearlescentpuff",
+      "description": "圓潤飽滿的氣墊膨膨貼紙質感，表面帶有細膩珍珠虹彩反光。",
+      "origin": "Pearlescent puff",
+      "use_case": "潮玩周邊／可愛貼紙包",
+      "prompt": "以「@pearlescentpuff」製作 4 款可愛小熊、愛心與星星圖案的珠光立體膨膨貼紙，柔和馬卡龍色系，透明背景"
+    },
+    {
+      "category": "圖像化",
+      "order": 1,
+      "name": "色調棚拍（Tonal shoot）",
+      "command": "@tonalshoot",
+      "description": "將商品置入統一和諧色系的極簡攝影棚背景，呈現高級商業攝影質感。",
+      "origin": "Tonal shoot",
+      "use_case": "電商商品主圖／形象廣告",
+      "prompt": "將上傳的精華液瓶套用 @tonalshoot 風格，置於統一暖沙米色系攝影棚幾何台座上，搭配柔和自然陰影"
+    },
+    {
+      "category": "圖像化",
+      "order": 2,
+      "name": "原料展示（Materials）",
+      "command": "@materials",
+      "description": "在商品周圍自然陳列其天然成分、原料切面或材質元素，強化故事性。",
+      "origin": "Materials",
+      "use_case": "食品／香氛／美妝成分圖",
+      "prompt": "將這瓶柑橘護手霜套用 @materials 風格，周圍擺放新鮮切開的柳橙、迷迭香枝葉與乳霜質地抹痕，乾淨商業打光"
+    },
+    {
+      "category": "圖像化",
+      "order": 3,
+      "name": "比例對照（Scale）",
+      "command": "@scale",
+      "description": "將商品放置於手掌或常見日常物件旁，直覺傳達真實大小與尺寸感。",
+      "origin": "Scale",
+      "use_case": "電商詳情頁／尺寸說明圖",
+      "prompt": "將這款迷你藍牙喇叭套用 @scale 風格，自然擺放在馬克杯與筆記本旁的木質書桌上，清楚展現掌心大小的真實比例"
+    },
+    {
+      "category": "圖像化",
+      "order": 4,
+      "name": "多角度探索（Shot explorer）",
+      "command": "@shotexplorer",
+      "description": "從單張商品或主體參考照，一次延伸生成 4 種不同鏡頭角度與取景。",
+      "origin": "Shot explorer",
+      "use_case": "商品多視角／分鏡測試",
+      "prompt": "將這雙球鞋照片套用 @shotexplorer 風格，生成正面、45 度側面、後跟細節與俯視共 4 種連貫一致的商業攝影角度"
+    },
+    {
+      "category": "圖像化",
+      "order": 5,
+      "name": "平面俯拍（Flat lay）",
+      "command": "@flatlay",
+      "description": "垂直 90 度鳥瞰桌面整齊陳列擺拍，條理分明且具生活美學感。",
+      "origin": "Flat lay",
+      "use_case": "選物開箱／餐飲／文具擺拍",
+      "prompt": "將這組手帳文具套用 @flatlay 風格，在淺色亞麻桌布上呈現垂直 90 度整齊排版的平面俯拍，搭配溫柔晨光"
+    },
+    {
+      "category": "圖像化",
+      "order": 6,
+      "name": "溫室場景（Greenhouse）",
+      "command": "@greenhouse",
+      "description": "將商品或主體置入陽光穿透玻璃屋與豐富植栽環繞的清新自然場景。",
+      "origin": "Greenhouse",
+      "use_case": "天然品牌／家居生活情境圖",
+      "prompt": "將這把陶瓷茶壺套用 @greenhouse 風格，置於充滿陽光與蕨類植物的玻璃溫室長桌上，呈現療癒自然氛圍"
+    },
+    {
+      "category": "圖像化",
+      "order": 7,
+      "name": "拼貼組裝（Assemblage）",
+      "command": "@assemblage",
+      "description": "將多張圖片與實體素材堆疊重組為單一立體創意拼貼畫面。",
+      "origin": "Assemblage",
+      "use_case": "品牌情緒板／多品項整合圖",
+      "prompt": "使用 @assemblage 將上傳的 4 張商品與材質照拼貼成具真實紙張陰影與立體層次的創意視覺板"
+    },
+    {
+      "category": "圖像化",
+      "order": 8,
+      "name": "潮流公仔（Art toy）",
+      "command": "@arttoy",
+      "description": "將人物、寵物或品牌吉祥物立體化為霧面／亮面收藏級設計師玩具。",
+      "origin": "Art toy",
+      "use_case": "IP 角色打樣／品牌公仔",
+      "prompt": "將這隻品牌吉祥物草圖套用 @arttoy 風格，轉化為圓潤霧面 PVC 潮流公仔，置於簡潔攝影棚中呈現立體打光"
+    },
+    {
+      "category": "圖像化",
+      "order": 9,
+      "name": "手工串珠貼紙（Beaded stickers）",
+      "command": "@beadedstickers",
+      "description": "由色彩飽滿的亮面玻璃小珠逐顆拼排而成，具微立體手作工藝感。",
+      "origin": "Beaded stickers",
+      "use_case": "手作感插圖／文創貼紙",
+      "prompt": "將這張貓咪照片套用 @beadedstickers 風格，製作成手工彩色玻璃珠串珠貼紙，保留珠子光澤與細微縫線質感"
+    },
+    {
+      "category": "圖像化",
+      "order": 10,
+      "name": "珠光膨膨貼（Pearlescent puff）",
+      "command": "@pearlescentpuff",
+      "description": "飽滿立體氣墊結構與虹彩珠光質感，適合獨立去背應用於排版。",
+      "origin": "Pearlescent puff",
+      "use_case": "UI 裝飾圖示／貼紙包",
+      "prompt": "將這組品牌圖示套用 @pearlescentpuff 風格，轉為澎潤珠光立體質感並輸出透明背景 PNG"
+    },
+    {
+      "category": "圖像化",
+      "order": 11,
+      "name": "工程藍圖（Blueprint）",
+      "command": "@blueprint",
+      "description": "精細準確的技術結構線稿、爆炸拆解圖或建築藍圖視覺化。",
+      "origin": "Blueprint",
+      "use_case": "工業設計／室內平面視覺化",
+      "prompt": "將這款咖啡機照片套用 @blueprint 風格，轉換為經典深藍底白線的精密工程剖面與結構標註藍圖"
+    },
+    {
+      "category": "圖像化",
+      "order": 12,
+      "name": "空間透視與等角微縮（Isometric）",
+      "command": "等角視角模型圖",
+      "description": "將平面草圖、室內空間或產品概念轉化為精巧等角 3D 微縮場景或擬真效果圖。",
+      "origin": "Isometric / Spatial Mockup",
+      "use_case": "室內裝修預覽／建築模型",
+      "prompt": "將上傳的手繪房間平面草圖轉換為精細的等角視角 3D 微縮模型，採用北歐原木與奶油白風格，柔和自然窗光"
+    },
+    {
+      "category": "創作者",
+      "order": 1,
+      "name": "食蟲高訂時尚（Carnivorous couture）",
+      "command": "@carnivorouscouture",
+      "description": "以食蟲植物為靈感的戲劇化高訂時尚視覺，融合自然奇觀與超現實美學。",
+      "origin": "Carnivorous couture｜Bruna Bismara",
+      "use_case": "時尚攝影／概念藝術",
+      "prompt": "將這張人像套用 @carnivorouscouture 風格，結合深紅與翡翠綠的絲絨食蟲植物高訂禮服造型，戲劇化棚燈"
+    },
+    {
+      "category": "創作者",
+      "order": 2,
+      "name": "瓷器花園（Porcelain garden）",
+      "command": "@porcelaingarden",
+      "description": "精緻陶瓷彩繪與花園元素交織的夢幻風格，特別適合寵物與肖像創作。",
+      "origin": "Porcelain garden｜Bruna Bismara",
+      "use_case": "寵物寫真／夢幻靜物",
+      "prompt": "將這張貴賓犬相片套用 @porcelaingarden 風格，讓牠置身於細緻釉面陶瓷花叢與古典青花紋飾花園中"
+    },
+    {
+      "category": "創作者",
+      "order": 3,
+      "name": "白日夢境（Seongjin daydream）",
+      "command": "@seongjindaydream",
+      "description": "復古未來感機械細節結合柔和幻想插畫的夢境視覺美學。",
+      "origin": "Seongjin daydream｜Seongjin Yoon",
+      "use_case": "科幻插畫／概念海報",
+      "prompt": "套用 @seongjindaydream 風格，描繪一隻在雲端修補星辰的復古機械手臂與漂浮紙飛機，色彩柔和帶復古印刷感"
+    },
+    {
+      "category": "創作者",
+      "order": 4,
+      "name": "夢境解碼（Dream decoder）",
+      "command": "@dreamdecoder",
+      "description": "將文字描述的抽象夢境轉化為濃烈色彩與幾何流動的超現實插畫。",
+      "origin": "Dream decoder｜Shawna X",
+      "use_case": "夢境紀錄／情緒藝術插畫",
+      "prompt": "套用 @dreamdecoder 風格，將「在發光紫色海面上騎腳踏車穿越巨大霓虹拱門」的夢境轉化為鮮明超現實藝術圖"
+    },
+    {
+      "category": "創作者",
+      "order": 5,
+      "name": "通道視界（Passage）",
+      "command": "@passage",
+      "description": "運用強烈空間透視、光影長廊與大膽撞色營造深邃沉浸感。",
+      "origin": "Passage｜Shawna X",
+      "use_case": "展覽視覺／前衛人物肖像",
+      "prompt": "將這張人像套用 @passage 風格，置於層層遞進的幾何彩色光影通道中央，展現濃烈空間縱深與現代感"
+    },
+    {
+      "category": "創作者",
+      "order": 6,
+      "name": "異域空間（Outer realm）",
+      "command": "@outerrealm",
+      "description": "抽離日常的奇幻星際色彩與超現實光暈，塑造前衛數位藝術肖像。",
+      "origin": "Outer realm｜Shawna X",
+      "use_case": "音樂單曲封面／藝術人像",
+      "prompt": "將上傳照片套用 @outerrealm 風格，融入螢光洋紅與電光藍的異世界星霧光暈，打造超現實專輯封面感"
+    },
+    {
+      "category": "創作者",
+      "order": 7,
+      "name": "光暈綻放（Bloom）",
+      "command": "@bloom",
+      "description": "燦爛放射狀日光與柔和人物剪影交織，充滿溫暖情感與視覺張力。",
+      "origin": "Bloom｜Shawna X",
+      "use_case": "人物側影／療癒主題海報",
+      "prompt": "將這張側臉照片套用 @bloom 風格，背景呈現耀眼暖橘與金黃放射狀日光暈，畫面溫柔而具藝術感"
+    },
+    {
+      "category": "創作者",
+      "order": 8,
+      "name": "數位負片（Digital negative）",
+      "command": "@digitalnegative",
+      "description": "模擬暗房顯影與反轉底片的實驗攝影美學，高反差且獨具藝術張力。",
+      "origin": "Digital negative｜Katharine T. Jacobs",
+      "use_case": "實驗攝影／黑白文青視覺",
+      "prompt": "將這張手部特寫與手寫字卡套用 @digitalnegative 風格，呈現反轉底片與銀鹽暗房顯影般的實驗美學"
+    },
+    {
+      "category": "創作者",
+      "order": 9,
+      "name": "押花標本（Pressed flowers）",
+      "command": "@pressedflowers",
+      "description": "結合乾燥押花與日光顯影的細膩手工植物混合媒材風格。",
+      "origin": "Pressed flowers｜Katharine T. Jacobs",
+      "use_case": "植物手帳／文創明信片",
+      "prompt": "將上傳的花朵照片套用 @pressedflowers 風格，呈現溫潤手工壓花標本質感與淡淡日光曬印陰影"
+    },
+    {
+      "category": "創作者",
+      "order": 10,
+      "name": "雕塑植藝（Sculptural botanical）",
+      "command": "@sculpturalbotanical",
+      "description": "以立體雕塑美感詮釋花藝、緞帶與植物曲線的高雅視覺構成。",
+      "origin": "Sculptural botanical｜Studio Brasch",
+      "use_case": "精品花藝／高級品牌視覺",
+      "prompt": "套用 @sculpturalbotanical 風格，描繪一組結合絲質緞帶、海芋與雕塑感枝條的現代靜物插花，柔和美術館採光"
+    },
+    {
+      "category": "創作者",
+      "order": 11,
+      "name": "合成夢境（Synthetic dreams）",
+      "command": "@syntheticdreams",
+      "description": "結合毛絨與未來感金屬太空頭盔等衝突材質的高精度 3D 超現實美學。",
+      "origin": "Synthetic dreams｜Antoni Tudisco",
+      "use_case": "潮流 3D 藝術／品牌大片",
+      "prompt": "將這張肖像套用 @syntheticdreams 風格，加入虹彩反光太空頭盔與蓬鬆電光藍人造毛絨領飾，高精度 3D 渲染"
+    },
+    {
+      "category": "創作者",
+      "order": 12,
+      "name": "菌絲幻境（Prefungal cortex）",
+      "command": "@prefungalcortex",
+      "description": "有機菌絲紋理與超現實流體雕塑交錯的前衛生物未來藝術。",
+      "origin": "Prefungal cortex｜Joseph Melhuish",
+      "use_case": "前衛數位藝術／實驗視覺",
+      "prompt": "套用 @prefungalcortex 風格，將這張耳機產品照包覆在發光半透明有機菌絲雕塑結構中，呈現奇幻未來質感"
+    },
+    {
+      "category": "創作者",
+      "order": 13,
+      "name": "虹彩流光（Pleasant iridescent）",
+      "command": "@pleasantiridescent",
+      "description": "隨光線角度折射柔和珍珠虹彩的奇幻有機表面與夢幻色澤。",
+      "origin": "Pleasant iridescent｜Joseph Melhuish",
+      "use_case": "美妝包裝概念／3D 質感圖",
+      "prompt": "套用 @pleasantiridescent 風格，將這只香水瓶材質轉化為流動珍珠虹彩折射質感，搭配柔白夢幻背景"
+    },
+    {
+      "category": "創作者",
+      "order": 14,
+      "name": "硬體超現實（Hardware surrealism）",
+      "command": "@hardwaresurrealism",
+      "description": "將日常工具硬體與生活物件趣味錯置，製造社群爆紅視覺反差。",
+      "origin": "Hardware surrealism｜Pablo Rochat",
+      "use_case": "創意社群行銷／幽默廣告",
+      "prompt": "套用 @hardwaresurrealism 風格，將一顆新鮮酪梨與不鏽鋼金屬拉鍊巧妙結合，極寫實商業棚拍光線"
+    },
+    {
+      "category": "創作者",
+      "order": 15,
+      "name": "破格構圖（Grid breaking）",
+      "command": "@gridbreaking",
+      "description": "讓主體巧妙衝出相片邊框與網格限制，創造趣味 3D 互動錯覺。",
+      "origin": "Grid breaking｜Pablo Rochat",
+      "use_case": "IG 爆款貼文／創意頭像",
+      "prompt": "將這張貓咪伸懶腰照片套用 @gridbreaking 風格，讓貓咪的雙爪突破白色拍立得邊框向前伸出"
+    },
+    {
+      "category": "創作者",
+      "order": 16,
+      "name": "光影遊戲（Shadow play）",
+      "command": "@shadowplay",
+      "description": "透過出乎意料的誇張投影形狀與本體對話，產生機智幽默雙關感。",
+      "origin": "Shadow play｜Pablo Rochat",
+      "use_case": "概念海報／創意視覺",
+      "prompt": "套用 @shadowplay 風格，桌上一隻小小橘貓在午後斜陽下於牆面投射出威風凜凜的巨大獅子剪影"
+    },
+    {
+      "category": "創作者",
+      "order": 17,
+      "name": "物件置換（Object swap）",
+      "command": "@objectswap",
+      "description": "以出奇不意的日常物品替換原本物件，打造機智幽默超現實創意。",
+      "origin": "Object swap｜Pablo Rochat",
+      "use_case": "幽默廣告／視覺雙關創作",
+      "prompt": "將這張手持冰淇淋照片套用 @objectswap 風格，把甜筒上的冰淇淋球巧妙替換為一團蓬鬆真實的白雲"
+    },
+    {
+      "category": "創作者",
+      "order": 18,
+      "name": "放射性動態模糊（Radioactive blur）",
+      "command": "@radioactiveblur",
+      "description": "強烈高速動態模糊結合高能霓虹光影張力，極具潮流音樂封面感。",
+      "origin": "Radioactive blur｜Don Toliver",
+      "use_case": "音樂視覺／潮流海報",
+      "prompt": "將這張夜間奔跑剪影套用 @radioactiveblur 風格，加入高速殘影動態模糊與螢光綠紫高能光暈"
+    },
+    {
+      "category": "創作者",
+      "order": 19,
+      "name": "反轉網格（Inversion grid）",
+      "command": "@inversiongrid",
+      "description": "負片反相結合幾何方格分割排版，展現強烈前衛街頭實驗感。",
+      "origin": "Inversion grid｜Don Toliver",
+      "use_case": "潮流服飾／視覺海報",
+      "prompt": "將這張人像套用 @inversiongrid 風格，畫面切分為錯落的方格，其中部分區塊反轉為高對比負片色調"
+    },
+    {
+      "category": "創作者",
+      "order": 20,
+      "name": "單色棚拍（Monochrome studio）",
+      "command": "@monochromestudio",
+      "description": "冷冽俐落的黑白單色高對比棚拍人像與賽車／機械工業美學。",
+      "origin": "Monochrome studio｜Don Toliver",
+      "use_case": "酷帥人像／車款與潮流拍攝",
+      "prompt": "將這張重機騎士照套用 @monochromestudio 風格，呈現冷冽高對比黑白棚拍光影與俐落金屬反光"
+    },
+    {
+      "category": "創作者",
+      "order": 21,
+      "name": "研發檔案（Research & development）",
+      "command": "@researchanddevelopment",
+      "description": "仿工業實驗室技術檔案與圖表註記風格，帶有硬派科技潮流感。",
+      "origin": "Research & development｜Don Toliver",
+      "use_case": "科技潮流包裝／概念企劃圖",
+      "prompt": "將這款運動鞋照片套用 @researchanddevelopment 風格，加入實驗室編號、比例標尺與技術規格註記排版"
+    },
+    {
+      "category": "創作者",
+      "order": 22,
+      "name": "迷你分身（Mini me）",
+      "command": "@minime",
+      "description": "將照片人物化為站在掌心、鍵盤或咖啡杯旁的可愛微縮公仔世界。",
+      "origin": "Mini me｜NEWYEAR (Paphakorn)",
+      "use_case": "個人趣味社群圖／生活創意",
+      "prompt": "將這張全身照套用 @minime 風格，把主角縮小成站在筆電鍵盤上的迷你人物，自然微距景深與真實光影"
+    },
+    {
+      "category": "創作者",
+      "order": 23,
+      "name": "異想童話（Whimsical）",
+      "command": "@whimsical",
+      "description": "洋溢童趣奇想、柔美色彩與輕盈手繪筆觸的夢幻故事畫面。",
+      "origin": "Whimsical｜Nourane Owais",
+      "use_case": "兒童繪本／節慶插畫",
+      "prompt": "套用 @whimsical 風格，描繪在月亮彎弧上盪鞦韆的小女孩與飛舞螢火蟲，色彩溫柔夢幻"
+    },
+    {
+      "category": "創作者",
+      "order": 24,
+      "name": "柔美寓言（Soft fable）",
+      "command": "@softfable",
+      "description": "如古典繪本般溫潤細膩的粉彩層次，營造詩意療癒的敘事氛圍。",
+      "origin": "Soft fable｜Nourane Owais",
+      "use_case": "故事封面／療癒系明信片",
+      "prompt": "套用 @softfable 風格，描繪森林木屋裡正在泡花草茶的刺蝟與小兔，柔和暖黃燈光與細緻紙本筆觸"
+    },
+    {
+      "category": "創作者",
+      "order": 25,
+      "name": "韓系女團妝容（K-pop makeup）",
+      "command": "@kpopmakeup",
+      "description": "細膩呈現韓流偶像級水光底妝、亮片眼妝與舞台感時尚棚拍氛圍。",
+      "origin": "K-pop makeup｜Risabae",
+      "use_case": "美妝試妝／個人形象寫真",
+      "prompt": "將這張自拍套用 @kpopmakeup 風格，呈現清透韓系蜜桃光澤妝容、臥蠶細閃與柔美粉白棚燈"
+    },
+    {
+      "category": "創作者",
+      "order": 26,
+      "name": "韓系偶像人像（K-pop portrait）",
+      "command": "@kpopportrait",
+      "description": "仿韓國流行音樂專輯概念照的柔光打燈、清透色調與精緻造型質感。",
+      "origin": "K-pop portrait｜Risabae",
+      "use_case": "個人寫真／形象封面照",
+      "prompt": "將這張人像照套用 @kpopportrait 風格，轉換為韓國回歸概念照般的夢幻柔光棚拍與清透冷白調"
+    },
+    {
+      "category": "創作者",
+      "order": 27,
+      "name": "偶戲舞台（Puppet theatre）",
+      "command": "@puppettheatre",
+      "description": "帶有劇院天鵝絨幕布、復古木偶質感與聚光燈的微型敘事舞台。",
+      "origin": "Puppet theatre｜Mateus Conde",
+      "use_case": "創意故事海報／角色轉繪",
+      "prompt": "將這張合照套用 @puppettheatre 風格，把主角變成復古手工木偶站在紅色天鵝絨微型偶戲舞台中央"
+    },
+    {
+      "category": "創作者",
+      "order": 28,
+      "name": "光譜視界（Spectra）",
+      "command": "@spectra",
+      "description": "鮮明稜鏡光譜色帶與現代平面幾何交織的前衛視覺設計風格。",
+      "origin": "Spectra｜Jumyoung Lee (Ju Lee)",
+      "use_case": "品牌主視覺／科技藝文海報",
+      "prompt": "套用 @spectra 風格，在人物肖像上疊加俐落稜鏡彩虹光譜折射與現代感幾何色帶"
+    },
+    {
+      "category": "動畫",
+      "order": 1,
+      "name": "剪貼簿動圖（Scrapbook）",
+      "command": "@scrapbook",
+      "description": "將靜態照片套上手工剪貼紙張邊框、貼紙與定格晃動感，生成約 3 秒循環動態 GIF。",
+      "origin": "Scrapbook（內建動畫／GIFs）",
+      "use_case": "社群限動／日常紀錄 GIF",
+      "prompt": "將這張旅遊合照套用 @scrapbook 風格，加上撕紙邊框、紙膠帶與手繪小星星，生成 3 秒復古剪貼簿循環動圖"
+    },
+    {
+      "category": "動畫",
+      "order": 2,
+      "name": "Y2K 貼紙動圖（Y2K stickers）",
+      "command": "@y2kstickers",
+      "description": "為靜態照片加上千禧年閃亮貼紙、金屬圖騰與跳動裝飾特效的循環動圖。",
+      "origin": "Y2K stickers（內建動畫／GIFs）",
+      "use_case": "自拍裝飾／潮流社群動圖",
+      "prompt": "將這張自拍套用 @y2kstickers 風格，周圍加入閃亮銀色蝴蝶、像素愛心與千禧年貼紙，製作成循環動態 GIF"
+    },
+    {
+      "category": "動畫",
+      "order": 3,
+      "name": "2.5D 視差圖層拆解（進階工作流）",
+      "command": "拆解為透明背景多層圖層",
+      "description": "善用 Nano Banana 3 原生圖層拆解與 Alpha 透明通道，將背景、主體、前景與文字分離，匯入剪輯軟體製作 2.5D 視差動畫。",
+      "origin": "Layer Decomposition（動畫前置）",
+      "use_case": "2.5D 視差動態海報／片頭",
+      "prompt": "將這張海報拆解為 4 個獨立透明背景圖層（背景天空、遠景山脈、前景人物主體、主標題文字），方便製作 2.5D 視差動畫"
+    },
+    {
+      "category": "動畫",
+      "order": 4,
+      "name": "角色三視圖與動作拆解（進階工作流）",
+      "command": "建立同角色多角度動作設定表",
+      "description": "鎖定 Nano Banana 3 角色一致性，一次產出正面、側面、背面與不同表情動作，作為動畫或圖生影片基準圖。",
+      "origin": "Character Sheet（動畫前置）",
+      "use_case": "原創動畫／IP 角色製作",
+      "prompt": "保持上傳角色的外觀、服裝與配色完全一致，繪製白色背景的角色三視圖（正面、側面、背面）與 4 種表情特寫"
+    },
+    {
+      "category": "動畫",
+      "order": 5,
+      "name": "定格黏土動畫風（Claymation）",
+      "command": "定格黏土動畫風格關鍵幀",
+      "description": "模擬定格動畫的霧面手工黏土質感、細微指紋痕跡與微縮棚拍佈景，可直接銜接 Google Flow／Veo 圖生影片。",
+      "origin": "Claymation Keyframe（動畫風格）",
+      "use_case": "短影音起手幀／創意廣告",
+      "prompt": "將這張咖啡師照片轉化為定格黏土動畫風格，保留手工黏土指紋細節與溫馨微縮咖啡店佈景，作為動畫起始關鍵幀"
+    },
+    {
+      "category": "動畫",
+      "order": 6,
+      "name": "分鏡腳本九宮格（Storyboard）",
+      "command": "繪製連貫運鏡動畫分鏡格",
+      "description": "在多格畫面中維持同一角色與環境光線，依序呈現遠景、中景、特寫與動作轉場。",
+      "origin": "Storyboard Grid（動畫前置）",
+      "use_case": "短片企劃／廣告腳本提案",
+      "prompt": "使用同一個橘貓主角，繪製 2x2 四格電影動畫分鏡圖：1. 窗邊遠景、2. 跳上書桌中景、3. 爪子碰咖啡杯特寫、4. 得意回頭"
+    },
+    {
+      "category": "動畫",
+      "order": 7,
+      "name": "循環動作精靈圖（Sprite Sheet）",
+      "command": "生成透明背景 4 格循環動作圖",
+      "description": "搭配 Nano Banana 3 原生透明 PNG 輸出能力，產出動作連貫的 4 格走路或跳躍精靈圖，適合網頁微動畫與遊戲素材。",
+      "origin": "Sprite Sheet（動畫素材）",
+      "use_case": "UI 微動畫／小遊戲素材",
+      "prompt": "為這隻像素小企鵝繪製透明背景的 4 格橫向循環走路動作精靈圖（Sprite Sheet），每格尺寸與比例完全一致"
+    },
+    {
+      "category": "動畫",
+      "order": 8,
+      "name": "光軌動態關鍵幀（搭配圖生影片）",
+      "command": "@lightstreak + 動態運鏡描述",
+      "description": "先以 @lightstreak 生成具強烈速度感與流光軌跡的高畫質起始幀，再匯入影片生成工具延伸為動態短片。",
+      "origin": "Light Streak Keyframe（串接影片）",
+      "use_case": "科技感片頭／產品動態預告",
+      "prompt": "套用 @lightstreak 風格生成未來感跑車夜間疾馳起始幀，預留前方寬廣道路構圖，方便後續製作高速跟拍動態影片"
+    }
+  ],
+  "prompts_lines": [
+    "Nano Banana 3 提示詞",
+    "https://www.youtube.com/watch?v=zWHxvFrnMGE ",
+    "Nano Banana 3 brings precise creative control to your images",
+    "Nano Banana 3 為您的影像帶來精確的創作掌控力",
+    "整支片的重點",
+    "先選取,再講改成什麼",
+    "公式:哪一個+改成什麼+不要動",
+    "改字、色碼:很接近",
+    "透明背景存 PNG",
+    "拆圖層:在對話裡講",
+    "固定角色:寫明不要變",
+    "【換掉一個東西】",
+    "（編輯器 → 選取 → 點那個東西 → 打字）",
+    "換成一小盆開著粉紅色花的仙人掌，盆子不變",
+    "【加東西】",
+    "（選取模式點一下空白處）",
+    "在人行道右下角加一隻橘色虎斑貓，坐著看鏡頭，貓要夠大（大約畫面高度的三分之一），臉上戴一副黑色粗框圓眼鏡，眼鏡要清楚看得到；其他東西都不要動",
+    "【換衣服】",
+    "（選取 → 點衣服）",
+    "換成一件深藍色牛仔外套，裡面白色 T 恤，臉、頭髮、耳機都不要變",
+    "【改海報上的字】",
+    "（選取 → 點那一行字）",
+    "改成「＿＿」，字型、顏色、大小都不變",
+    "【指定顏色】",
+    "只把＿＿的顏色改成色碼 #＿＿＿＿＿＿，＿＿、背景、光線都不要變",
+    "【換字型】",
+    "標題字型改成圓圓的可愛圓體，顏色和位置不變",
+    "【招牌毛筆字】",
+    "只改招牌：招牌上的字改成「＿＿」，用傳統書法毛筆字（黑色墨跡、筆畫粗細有變化、收筆有飛白，像老店手寫招牌），招牌底色不變；其他東西都不要動",
+    "【衣服上的字】",
+    "把 T 恤上的字樣和圖示換成「＿＿」，深藍色粗黑體，置中印在胸前；人、褲子、鞋子、背景都不要變",
+    "【透明背景】",
+    "把＿＿去背，只留下＿＿，背景改成透明",
+    "【貼紙】",
+    "把這隻貓做成貼紙：去掉背景，外圍加一圈粗白邊，背景要透明，輸出透明背景的 PNG",
+    "【商品主圖】",
+    "把這個＿＿放到電商商品主圖：純白背景、商品置中、底下有柔和倒影，商品本身（顏色、圖案）完全不要變，1:1",
+    "【拆圖層】",
+    "（在對話框打，不是在編輯器）",
+    "把這張圖拆成圖層：背景、＿＿、＿＿、標題文字各一層，除了背景之外每層都是透明背景，大小和位置都跟原圖一樣",
+    "【換背景】",
+    "把背景換成＿＿，人物的長相、衣服、姿勢都不要變",
+    "【固定角色】",
+    "用這個角色當固定角色（長相、髮色或毛色、衣服、鞋子都一樣），畫一張新場景：＿＿，16:9 寫實風格",
+    "【改比例】",
+    "把這張直式海報改排成 16:9 的 YouTube 橫幅：標題和日期文字內容不變，配色和畫風維持一樣",
+    "【套風格】",
+    "（打 @ 選一個風格，再上傳照片）",
+    "@monochrome 把這張照片改成這個風格，＿＿的位置都不要變 "
+  ],
+  "notes_lines": [
+    "Nano Banana 3 詳細教學筆記",
+    "這份筆記整理自《Nano Banana 3 詳細教學：拆圖層、只改一個物件、做透明背景》，包含基礎介面操作、五大核心修圖技巧、可照抄的提示詞公式，以及實測限制與注意事項。",
+    "一、 使用門檻與編輯介面認識",
+    "使用平台與資格：Nano Banana 3 已整合在 Gemini 的網頁版與 App 的圖片製作功能中，凡是 18 歲以上的 Gemini 使用者（包含免費帳號）皆可使用，每天的使用次數則依方案而定。",
+    "進入編輯器：生成圖片或上傳自己的照片後，點擊圖片上的 「編輯」，即可進入編輯器。",
+    "左側 5 大工具：編輯器左側排有 5 個工具，由上到下分別為：用文字描述修改、變換風格、選取、調整大小、清除（其中最常用的是「選取」）。",
+    "二、 核心技巧 1：只改一個物件（精準局部編輯）",
+    "過去 AI 改圖常會導致整張重畫、人物臉部走樣或周圍背景跑掉；Nano Banana 3 會先自動辨識照片並拆出每個物件的邊界（連被遮擋處都會自動補齊），因此能做到「只動選到的物件，其他地方完全不變」。",
+    "操作步驟",
+    "開啟「選取」掃描物件：在編輯器中點擊 「選取」，系統會自動掃描整張圖並列出裡面的獨立元素清單（例如馬克杯、桌面、植物、窗戶、上衣、褲子等）。若首次點擊「選取」跳出錯誤訊息，按 「再試一次」 即可。",
+    "點選目標並選擇 3 種改法之一：",
+    "替換物件：從左側清單或圖片上的圓點選取目標（例如毛衣或多肉植物），直接修改右側文字描述或輸入指令（如將多肉植物換成開花的仙人掌，並註明「盆子不變」），約十幾秒即可完成替換。",
+    "刪除物件：選取要移除的物件（如桌上的盆栽或路邊的垃圾桶），點擊右上角的 「垃圾桶」圖示，物件消失後，系統會自動把後方的窗台、桌面或地磚自然補齊。",
+    "新增物件：在選取模式下直接點擊畫面空白處，系統會詢問要加入什麼。關鍵技巧：務必寫清楚「大小」與「位置」（例如：「一隻戴圓框眼鏡的橘色虎斑貓，貓要佔畫面高度大約三分之一，眼鏡要清楚看得到」），否則物件可能畫太小而遺漏細節。",
+    "清單沒列到的物件怎麼辦？：若想移除的物件未出現在清單且點不到，改用左側的 「清除」 工具，用筆刷將目標塗抹覆蓋後按打勾，系統一樣會將該物件消除並補齊背景（如停車格線）。",
+    "實戰習慣與萬用提示詞公式",
+    "操作習慣：建議 「一次只改一個地方」，確認沒問題後再改下一個；若改壞了，直接點擊右上角的 「復原箭頭」 即可退回上一步。",
+    "萬用提示詞公式：「先講改哪一個 ＋ 再講改成什麼 ＋ 最後寫哪些不要動」（最後一句當作保險，避免模型順手改到其他區域）。",
+    "三、 核心技巧 2：改文字與指定色碼（海報、招牌、服飾）",
+    "修改文字與保留排版：選取海報上的文字區域（如日期或價格）並輸入新內容，同時加上 「字型、顏色、大小都不變」，即可只替換文字而維持原本粗細與排版。",
+    "調整字型風格：可透過文字描述改變字體（例如「圓圓的可愛圓體」），描述越具體效果越準（例如要求毛筆招牌時，若詳細寫出「筆畫粗細有變化、收筆有飛白，像老店手寫的招牌」，書法質感會明顯提升；但系統是照描述畫出近似字型，不保證精確套用某款特定字體）。",
+    "衣服／物體表面文字：修改 T 恤上的文字時，模型能讓中文字順應衣服的皺摺自然彎曲。",
+    "指定色碼換色：選取目標後點擊 「重新著色」，在 「自訂顏色」 欄位輸入設計師提供的色碼並套用。實測顏色會非常接近，但受物體本身的亮面與陰影影響，不會分毫不差，若對品牌色要求極度精準，仍需進修圖軟體微調。",
+    "四、 核心技巧 3：透明背景、貼紙與電商商品圖",
+    "一鍵去背（透明背景）：直接輸入指令要求移除背景，約十幾秒即可完成（連馬克杯把手中間的洞都能做成透明）。",
+    "格式提醒：下載時需確認格式——透明背景的圖片下載回來是 PNG，一般圖片則是 JPEG。JPEG 無法儲存透明通道，後續轉檔切勿轉成 JPEG，以免背景又多出一塊底色。",
+    "製作貼紙：在要求透明背景的提示詞中，多加一句 「外圍加一圈粗白邊」，即可將主角或吉祥物做成去背貼紙。",
+    "製作電商商品主圖：上傳商品照後，要求 「放到純白背景、商品置中、底下有淡淡的倒影，商品本身完全不要變」，約 24 秒即可產出網店可用主圖。",
+    "五、 核心技巧 4：拆圖層（多圖層分離）",
+    "操作方式：編輯器介面中沒有專屬的圖層按鈕，必須直接在對話框輸入文字指令要求拆圖層（例如要求將海報拆成背景、主角、文字等圖層），實測生成約需 2 分鐘。",
+    "輸出形式：系統會回傳多張分開的圖片——背景圖會把原本主角與文字遮住的地方自動補齊，其餘物件則是各自獨立的透明背景圖，大小和位置皆與原圖一致，疊回去就是原本的畫面。",
+    "兩大限制須知：",
+    "回傳的是數張分開的圖片，並不是可以直接在修圖軟體裡拖拉編輯的圖層檔（如 PSD）。",
+    "模型不一定會完全照你指定的層數輸出（例如要求拆 4 層，可能只回傳 3 層）。",
+    "六、 核心技巧 5：換背景、固定角色、換風格與調比例",
+    "更換背景：上傳照片後直接指定新背景（如白天的台北街頭、辦公室），並註明 「主角的長相、衣服、姿勢都不要變」。",
+    "固定角色跨場景：在提示詞開頭先寫 「用這隻角色當固定角色，長相、毛色、衣服、鞋子都一樣」，即可讓同一角色在不同場景重複出現（如吃雞排、錄 Podcast、打電腦）。",
+    "更換畫風與 @ 風格功能：",
+    "一句話換風格：可要求內容不變、畫法換成拍立得、黏土動畫或黑白漫畫（實測漫畫對話框內的中文也能正確生成）。",
+    "內建 @ 風格：在提示詞輸入 @，會跳出內建風格（如黑白、黃金時刻、復古底片），選取後搭配上傳的照片即可套用。",
+    "建立專屬 @ 風格（付費帳號限定）：付費帳號生圖後，圖片下方會出現 「用這張圖片建立可重複使用的風格」 按鈕，點擊後約 11 秒即可存成自己的 @ 風格。實測必須「上傳圖片＋套用自訂風格」才會成功，純靠打字生新圖套用較容易失敗。免費帳號則沒有此按鈕，可改用 「上傳參考圖＋要求照這張的顏色和畫風」 作為替代方案。",
+    "調整圖片比例：",
+    "快速延伸背景：在編輯器使用 「調整大小」 直接點選目標比例（如 4:3 改為 16:9），系統會維持主體不變並自動補齊左右不夠的桌面或窗台背景。",
+    "海報重新排版：若要將直式海報改為橫幅（如 16:9），直接在對話中要求改排比例並註明「標題和日期不變」，模型會重新編排物件與文字位置，而非硬性拉伸。",
+    "七、 實測限制與踩雷提醒",
+    "解析度（4K / 8K）差異：",
+    "付費帳號產出的原圖像素約為免費帳號的 4 倍。",
+    "雖然官方提到可放大到 4K 與 8K，但在 Gemini 介面實測要求放大到 4K 並未成功（等待約 90 秒後回傳的圖片尺寸完全沒變）。若真的需要 8K 高畫質（例如印製大型帆布條或展場看板），需前往開發者專用的 Google AI Studio 操作（每張 8K 圖約 34 美分）。",
+    "每日次數上限：免費帳號實測操作約 20 次就會跳出額度用完的提示（需等到隔天同一時間恢復）；付費帳號實測做了約 35 次仍未達上限。",
+    "生成等待時間：在編輯器局部修改通常需要 10 到 30 秒；生成全新圖片常需 1 到 2 分鐘（實測最慢曾超過 4 分鐘）；拆圖層約 2 分鐘。",
+    "AI 自行編造文字：生成夜市或店家招牌等畫面時，模型可能會擅自加上未指定的文字或價格（如「現點現做 10 元 20 元」），若是商業用途或要給客戶看，務必逐字檢查一遍。",
+    "隱形浮水印：所有經由 Nano Banana 3 生成或修改的圖片，都會嵌入看不見的浮水印，其他人透過 Gemini 或 Google 搜尋即可查出該圖是否為 AI 生成或經過修改。",
+    "💡 需要我幫你把這份筆記裡的所有**「實戰提示詞公式（只改物件、加物件、去背貼紙、拆圖層、固定角色）」**單獨整理成一份方便直接複製貼上的提示詞清單嗎？",
+    " "
+  ],
+  "practice_lines": [
+    "實作篇",
+    "產生一張專業攝影棚風格的產品照片。",
+    "拍攝主體為一個[霧面鋁合金無線耳機充電盒],充電盒蓋子處於半打開狀態。",
+    "僅將耳機充電盒主體的顏色修改為#2F5D50。",
+    "嚴格保持原有的材質表面質感、反射效果、陰影、盒蓋打開角度、畫面構圖不變。",
+    "生成一張直式版4:5生活風格品牌海報。",
+    "暖白背景,一隻手工白陶茶杯位於下方三分之一處,杯沿略微不規則,淺綠色茶湯清透。午後柔光從左上方照入,右側形成淡而細長的影子,左下角僅露出一小段乾燥枝葉。",
+    "主體約佔畫面四分之一,上部保留大面積空白。",
+    "右上角用纖細深灰宋體垂直排「慢一點」,左下角小字「留一杯茶的時間」,底部中央排寬字距\"SHIRO」。",
+    "配色限定米白、淺灰與淡茶綠,帶細膩棉紙質感,直接輸出平面成稿,不要濃霧、金色邊框、堆疊道具或額外文字。",
+    "生成一張直式版2:3東方香氛海報。",
+    "以大面積溫暖宣紙白為背景,下方偏左放一枚圓形白玉香薰器,置於一塊深灰自然石上。器物以寫實產品攝影呈現,玉質溫潤、邊緣清楚。",
+    "畫面右下到左上延伸一條極淡的墨青山勢,採用乾筆和水墨暈染,與真實器物形成克制的層次。",
+    "右上方垂直排深墨色宋體「山間有風」,左下角橫排小字「INCENSE & SILENCE」,僅加一枚無文字的朱紅方形色塊。",
+    "至少保留一半空白,光線柔和。輸出平面海報,不要古建築、飛鶴、複雜金紋、滿屏書法或其他文字。",
+    "為毛坯房產生10張不同裝潢風格的實拍照片",
+    "將圖像拆分為N個具有完整原始畫布尺寸且相互對齊的圖層",
+    "製作一個無縫循環的 GIF 動畫。一盞小紙燈籠在靜謐的夜間原野上輕輕漂浮，燈籠內有一隻螢火蟲散發著柔和的光芒。畫面細節：燈籠在微風中輕輕搖曳，螢火蟲的光亮忽明忽暗，微小的發光粒子緩緩向上飄散。背景為深藍色星空，伴隨柔和月光，營造出夢幻而寧靜的氛圍，循環流暢自然。",
+    "製作一個無縫循環的GIF動畫，內容是一位身穿白色太空衣的可愛太空人在零重力環境下漂浮在一顆小型行星附近。",
+    "動畫流程：太空人吹出一個粉紅色泡泡槍泡泡，泡泡越變越大，反射出星星的光芒，然後輕輕地爆成無數小泡泡。",
+    "https://aistudio.google.com/ ",
+    "一.清明上河圖",
+    "圖像生成與 8K 放大操作步驟",
+    "(1).切換圖片模型：進入測試介面後，在上方選單選擇 「image」（圖片模型）",
+    "(2).指定模型版本：在頂部選項中選擇第一個模型（Nano Banana 3）",
+    "(2).輸入提示詞並生成：輸入畫面描述（例如生成北宋畫家張擇端的《清明上河圖》殘卷）發送，",
+    "(4).執行 8K 高清放大：若需要極致細節，點擊放大功能進行高清放大處理,等待約 30 秒即可取得 8K 畫質成品（範例檔案約 40 多 MB），即使不斷放大局部，人物神態、動作、建築結構與街道商舖依然清晰",
+    "清明上河圖提示詞",
+    "一幅極其宏大、超寬比例的中國古代長卷畫,完全重現《清明上河圖》的藝術風格。採用北宋張擇端工筆風俗畫的手法,以散點透視和高位俯瞰視角展開,畫面呈現出淡淡泛黃的古舊絹本設色質感。",
+    "畫面由右至左自然流轉,呈現三個主要場景:",
+    "【右段·郊外春野】:春意盎然的汴京郊外。道路蜿蜒,成排的垂柳與雜樹錯落有致,其間穿插著零星的茅舍、農田和簡樸的農家小院。有農夫在田間勞動,也有馱著貨物的毛驢隊和乘轎、騎馬的掃墓歸客在泥土路上緩緩前行。",
+    "【中段·汴河虹橋】:畫面過渡到繁忙的汴河。寬闊的河面上,巨大的木質拱橋(虹橋)橫跨兩岸,橋上人頭攢動,商販擺攤、路人摩肩接踵,熱鬧非凡。橋下,數艘大木船正降下桅杆,船工們合力拉纖、撐篙,正緊張地準備穿過橋洞, 兩岸停泊著各式船隻。河畔密密麻麻分佈著茶急、酒肆、腳店,門前掛著各式幌子和酒旗(如“十千腳店”),人群擁擠。",
+    "【左段・市區城郭】:高大雄偉的汴京城門樓矗立,城門洞中人流、車馬、駱駝商隊穿梭不息。城內街道寬闊,兩旁鱗次櫛比地排列著多層木造建築,包括茶樓、酒館、香舖、醫館等。街上車水馬龍,有推獨輪車的、拉貨物的、坐轎子 ,還有各色攤販、化緣的僧侶、閒聊的百姓。",
+    "全圖線條極其繁密、精細而流暢,將數百個形態各異的人物(涵蓋商賈、士子、農夫、手工業者等)、馬匹、騾驢、車輛、船隻以及復雜的建築結構生動描繪。設色淡雅,以赭石、石青、石綠和淡墨為主,透露出深厚的歷史沉澱感與原作那般煙火氣十足的北宋市井繁華。無任何現代元素,保持原作的古樸與宏偉。",
+    "畫幅比例: 4:1 (超寬比例)",
+    "高清處理",
+    "將這個圖片高清處理下,並進行優化 16:9 橫幅",
+    "幫我生成一張9:16豎屏的寫實手機抓拍照片：一位20歲出頭的年輕東亞女生站在純色暖米灰色的啞光牆壁前，中近景構圖。她皮膚白皙，保留自然的皮膚紋理，大眼睛，五官精緻甜美，畫著清透妝容和豆沙紅唇色，面帶微笑直視鏡頭。黑棕色頭髮挽成慵懶低盤髮，留有輕薄的空氣瀏海和兩側修飾臉型的碎髮。身材纖細，鎖骨明顯，直角肩。身穿淺灰銀色緊身一字肩長袖連身裙，領口帶有精緻的羽毛蕾絲花邊裝飾，裙身有修身褶皺設計；佩戴細鏈條小吊墜項鍊和精緻小耳墜。她雙手抬起在胸前做出俏皮的手勢動作，手指帶有輕微的自然動態模糊。柔和均勻的室內正面補光，手機日常直拍的真實質感，淺景深。",
+    "極致微距攝影",
+    "極致微距攝影,一顆放在胡桃木書桌上的透明機械鍵盤樹脂鍵帽內部,封裝著一座完整的微縮雪山滑雪場。透明鍵帽裡面有極細的纜車索道、發著微光的木屋、幾毫米高的滑雪小人以及靜止在半空的飄雪。窗外溫暖的午後陽光穿透透明樹脂,在木桌上投下帶有焦散(Caustics)效果的明亮光斑。極高細節,微縮移軸攝影感。 ",
+    "人物一致性的四格漫畫",
+    "畫一幅日式療癒系水彩風格的四格漫畫，主角則是穿著黃色雨衣的圓頭小機器人。",
+    "第一格：小機器人站在大雨中，舉著一把透明雨傘，表情認真，對話氣泡寫著：“今天絕不能進水銹！”",
+    "第二格：一隻全身濕透的流浪小黑貓跑來躲在它腳邊發抖。",
+    "第三格：小機器人把雨傘完全斜著擋在黑貓頭頂，自己淋在雨裡，頭頂冒出滋滋的小電火花。",
+    "第四格：小機器人身上長了一點可愛的鐵鏽，但抱著暖烘烘的黑貓露出笑臉，氣泡文字：“系統​​提示：電量滿格！”",
+    "要求四個格子的畫風和主角外觀保持高度一致。"
+  ],
+  "room_lines": [
+    "為毛坯房產生10張不同裝潢風格的實拍照片"
+  ],
+  "community_lines": [
+    "99_聰賢老師粉絲團&LINE 群組",
+    "聰賢老師AI 影片作品集  https://www.youtube.com/playlist?list=PLU-8o76TOvQUlnIF1wdVkXhUZGrN77Kuk ",
+    "和聰賢老師一起玩AI",
+    "密碼(5566)",
+    "聰賢老師臉書粉絲團"
+  ],
+  "notebooklm_md": "# 1151212-聰賢-Nano Banana 3 圖像編修與 AI 創作實作\n會議日期: 2026-12-12 17:33\n來源: Chat Everywhere Mindy Meetings\n## 摘要\n### 摘要總覽\n\n- **分享目的**：講者以實作示範近期 AI 影片與圖像工具，重點介紹 Nano Banana 3 的圖像生成、精準編修與延伸功能，並帶領參與者操作 Google Gemini、Google AI Studio 與 Google Flow。\n  - 開場播放 Muse 依文字指令自動生成的影片，包括改編故事、牛頓主題與日全食教學；講者表示 Muse 一次最多生成六段、每段十秒，並可自動串接，和過去逐段製作、再用後製軟體接合的流程不同。示範影片曾有中文發音不標準的問題，講者稱已透過調整改善，也提到改用英文時表現較理想。\n  - 講者另展示以 Codex 控制電腦、搭配 Google Flow 製作創意影片的流程：提供照片、將主角替換為自己、撰寫腳本、交由 Google Flow 生成影片、下載後剪輯接合，再將整套流程包裝成可重複呼叫的「技能」。講者強調 Muse、Codex／AntiGravity 與其他工具各有專長，應依任務選擇，而非視為彼此取代。\n- **工具能力差異**：課程簡報整理 Nano Banana 3 的六項特性，並提醒部分能力不在 Gemini 介面內，需改用其他 Google 工具。\n  - 講者將 Nano Banana 3 定位為擅長精準修圖的工具；他提到 ChatGPT 的 Imagic 2.6 在其所述排行榜居首，Nano Banana 3 排第二，但強調不同工具用途各異，排名不代表全面取代。\n  - 示範與說明涵蓋物件精準控制、圖層分離、透明背景、指定色票、SVG 向量輸出及提升至 8K。講者指出，8K 升級需在 Google AI Studio 操作，SVG 與圖層分解則需到 Google Flow 使用，並非都能在 Gemini 內完成。\n- **圖像生成與編修操作**：參與者在 Gemini 切換至圖像生成功能，貼上提示詞產生商品圖，再進入編輯介面練習。\n  - 講者示範以文字描述修改圖像、套用不同風格、將圖像拆成約三至六個可選區塊、調整長寬比例，以及以筆刷圈選後清除內容。示範中將耳機桌面改為深藍色、充電盒改成燙金色，也以色票維持商品或品牌顏色一致；講者指出，選取區域才會被修改，其他部分通常可保持不變。\n  - 講者提醒，過去 AI 常以重畫方式回應修改指令，可能連帶改動背景、文字或其他細節；精準編修可減少這類偏差。建議修改時一次處理一個物件，並明確交代「其他不要動」。介面也提供復原、重做、下載與複製到 PowerPoint 等操作。\n- **個人照片、風格與範本**：課程接著示範上傳自有圖片進行編修，並利用介面中的精選風格、重設樣式及動畫效果。\n  - 風格範本可將風格描述帶入提示詞，使用者可直接套用，也能以 `@` 加英文風格名稱呼叫，例如 `direct flash`。講者展示一份由 AI 協助整理的 Nano Banana 3 風格 Excel 檔，含風格分類、說明、適用情境與操作步驟；講者稱整理內容列出 114 種風格，並表示該檔可供參考分享。\n  - 動畫示範包括以提示詞生成無縫循環 GIF，以及套用現成動畫效果；講者指出免費版不支援 GIF 動畫，現場測試亦未能用免費帳號生成。講者提醒免費與付費帳號的功能及使用額度不同，避免反覆試用耗盡額度。\n- **解析度、圖層與向量輸出**：講者說明一般生成圖的解析度可能不足以供大型印刷，並現場比較 2K 與 8K 圖片。\n  - 8K 升級在 Google AI Studio 中進行；講者表示免費帳號測試無法使用該功能，付費帳號可操作，並展示清明上河圖的 2K 與 8K 版本差異。講者另解釋點陣圖放大會受解析度限制，SVG 向量圖則可放大而維持清晰。\n  - Google Flow 的工具範本可進行圖層拆解及 SVG 編輯；拆解後可分別選取、移動或下載物件，也可將圖像轉成向量。講者另示範透明背景 PNG 的用途，指出 PNG 可保留透明背景，而 JPG 會補上背景色。部分現場 SVG 操作未能順利完成，講者表示原因不明，會另行再試。\n- **空間設計與一致性**：講者上傳毛胚屋圖片，請 AI 製作不同風格的裝潢方案，並展示之後在原圖上增加傢俱與動物的精準編修。\n  - 講者要求製作五種不同風格，並示範指定地中海藍白風格；他指出可要求 AI 保持原有空間結構，再比較設計方向。其後在沙發上加入胖胖的波斯貓、地毯上加入面對鏡頭的 101 忠狗，講者展示修改前後除新增物件外，其餘畫面大致不變。\n  - 講者也介紹角色一致性對連環漫畫或系列內容的重要性，建議固定角色外觀、服裝與持有物，並在不同場景中維持設定，以降低角色走樣。\n- **課程安排與未解事項**：講者表示這是 Nano Banana 3 入門分享，部分進階操作因時間有限未能完整示範；多項工具剛推出，使用效果與功能限制仍需實測。\n  - 講者對 Muse 的安全或治安風險無法提供確定答案，表示工具在臺灣推出時間很短、自己尚未用它處理複雜任務；他認為個別狀況仍可能發生。Google Flow 的部分功能與 SVG 流程也有付費限制或現場操作未成功的情況。\n\n### 待辦項目\n\n- **發布課程影片**：講者承諾將本次教學錄影發布到自己的粉絲專頁，供參與者回看；表示預計隔天可觀看，並提醒錄影處理可能需約三小時。\n\n### 重點記錄\n\n- **影片生成限制**：講者指出 Muse 一次最多生成六段、每段十秒，並可自動串接；他也稱 Muse 可依文字提示製作最長約一分鐘的影片，或將教材轉成講解動畫。\n  - 講者提到 Muse 在臺灣上市日期的說法包括 12 月 10 日、12 月 12 日及「剛上市」等，逐字稿中日期互有出入，因此無法據此確認單一上市日。\n- **功能所在平臺**：精準圖像編修示範在 Gemini 圖像編輯介面進行；8K 升級需使用 Google AI Studio；Google Flow 提供圖層拆解、SVG 相關工具與影片功能。講者多次提醒廣告呈現的能力未必能在同一介面或免費帳號中使用。\n- **免費與付費差異**：講者示範免費版 Google AI Studio 無法完成 8K 升級，並指出 Google Flow 免費版一天可製作五支影片；部分圖層、旋轉或 SVG 功能可能受帳號方案限制。講者提到自己的 AntiGravity 付費帳號五小時最多可做 16 張，但這是其個人帳號所見額度。\n- **色彩與品牌管理**：講者說明 RGB 各通道有 256 個色階，合計 16,777,216 種顏色，通常稱 1,677 萬色；企業可透過固定色票或色碼維持品牌識別一致。\n- **印刷與檔案格式**：講者展示 44MB 的 8K 圖片，並比較 2K 與 8K 細節，指出解析度不足可能不適合大型海報輸出。SVG 為向量格式，放大仍可維持清晰；PNG 可保留透明背景，JPG 則不保留透明度。\n- **額度與操作習慣**：講者提醒免費版生成額度有限，建議不要反覆點選嘗試；不同主題應開新對話，避免先前內容幹擾新任務。AI 生成具有隨機性，講者也示範模型偶爾未完全聽從指令時可再修正。\n- **分享素材與版權**：講者表示雲端中的練習素材及部分 AI 整理檔可供參與者下載或教學使用；他特別說明簡報並非自己的原創、版權不屬於他，不宜轉述為自有作品，僅提及可在課程情境中分享。\n- **影片生成模型背景**：講者表示目前其所接觸的影片平臺常採用美國或中國大陸開發的模型，並稱他所舉的臺灣平臺也整合了其他地區模型；此為講者在課堂中的觀察與說明。\n\n### 建議行動\n\n- **建立修改流程**：依講者提及的重畫偏差與精準選取功能，編修時一次選取一個物件，明確指定要改的區域，並補上「其他不要動」，以便比對修改前後結果。\n- **先確認帳號權限**：課堂中 8K、GIF、圖層拆解與 SVG 功能受平臺或方案限制，建議操作前先確認所在工具、模型與帳號是否支援，避免把免費版限制誤認為功能不存在。\n- **驗證輸出品質與格式**：若用途涉及印刷或簡報去背，建議確認解析度、檔案大小及 PNG／SVG 格式是否符合需求；講者展示的 2K 與 8K 差異及透明背景案例，說明瞭這些檢查的必要性。\n- **保存可重用素材**：講者已示範將重複流程打包成技能，並分享 AI 整理的風格參考檔；可將常用提示詞、品牌色票及角色設定整理成可重複使用的素材，減少每次重新設定。\n## 完整逐字稿\n[00:00:00] 那這個是講一句話就做出來了 那我就要做那個阿凡達星球的\n[00:00:05] 他說那我吃了很多人不能做 他就自動幫我改編故事\n[00:00:09] 然後就做成這樣了 這封面都他自己\n[00:00:14] 現在都要自己做 是 講話怎麼不標準\n[00:00:21] 我解決了 第一版的時候講話不標準\n[00:00:25] 所以這是第一版 沒關係先看一下 這個是AI世界\n[00:00:30] 他做影片呢 Muse一次最多隻能做六段 每一段十秒鐘\n[00:00:34] 他自己接起來 所以我其實一句話 他就自己做到完 我感覺真的是有點意外\n[00:00:39] 以前影片都是一段段做 還在學後製作軟體 然後把它接起來\n[00:00:43] 來看一下這個 這裡就是盧米亞 太美了\n[00:00:47] 臺灣12月12號才上市 前天才上市\n[00:00:51] 迷光聖舞圍著它飛舞 你們好啊 我是來找發光種子的\n[00:00:56] 等到區間了 這個你看阿巴達的 好可愛\n[00:01:01] 那我先開我的臉書給你看一下 後來我請他講英文就很道理\n[00:01:05] 沒問題哦 來老師來看一下這個影片 這一段\n[00:01:09] 這是Muse做的 我現在覺得 他真的很誇張\n[00:01:13] 一句話居然就做了 誰沒開 牛頓哦\n[00:01:19] 多年三百年前,一位年輕人問了為何\n[00:01:27] 為何事倒下,而不是上?\n[00:01:35] 一天,一天的果子落下了 一天,一天變成了世界\n[00:01:39] 為何人倒下? 他發現中文的力量\n[00:01:43] 他發現了力量倒下 白天怎麼突然變暗了\n[00:02:00] 在做日全時的教學一遍 小月是月亮走過來了\n[00:02:05] 太陽月亮地球排成一局線\n[00:02:11] 小月月亮在太陽和地球中間 小天\n[00:02:15] 所以陽光 跟老師報告一下 這一句話上就做完了\n[00:02:19] 不可思議的年代 以前我們都用Google Flow 這樣一段段做\n[00:02:23] 當然也不是Google Flow被淘汰也不會了各有各的特色我就覺得很誇張這講座已經到地了那另外一個是那些創意影片\n[00:02:35] 就是這個 AntiGravity用Codex做的\n[00:02:40] 大家看一下 我覺得現在這個真的好好玩 以前我們永遠都做不到\n[00:02:45] 各位看那個創意影片 像這種的 這是用AntiGravity做出來的\n[00:02:51] 看一下吧 人站在滑鼠上面啊\n[00:02:55] 哇,here we go watch out for that paperclip 哦,這個就Google floor\n[00:02:59] 可是我是讓Codex去控制 Codex目前是使用控制你的電腦裡面最強的AI\n[00:03:07] Andy Graven是整合Google系統最方便的\n[00:03:11] 那Cloud做講解影片它最強 三個AI各有不同特色\n[00:03:15] 所以不是誰最好 應該說你想做什麼 用什麼來做最好\n[00:03:19] 來,那我們要進到今天的課題了 大家有點概念 所以這都是一句話做完\n[00:03:24] 再播一個 我第一本做那我覺得好開心\n[00:03:28] 因為AI 第一次做我心很興奮 這樣就做完了\n[00:03:32] 對 那就是一個技能 應該是這個吧\n[00:03:37] 那是模型 這三段在比對\n[00:03:42] 不是這個 再看一下 做了好多影片\n[00:03:48] 這個好玩 那這個看是 是透過AI自動作做出來的創影片\n[00:03:55] 看這一段就好了 這一段這一段 翻開新的一頁 讓驚喜陪我們迎接2027\n[00:04:04] 裡面的主角是我啦 先喝杯咖啡 讓好事慢慢發生\n[00:04:14] 這留守文大概跟你提一下 我是在Codex一段一段加拉做\n[00:04:18] 先加拉 先給他創意照片 把主角變成我 接下來請他寫創意腳本\n[00:04:23] 接下來請他自己丟去Google Flow 把它變成影片\n[00:04:28] 接下來叫他自己下載 然後再去剪音把它接起來 整個流程做完以後\n[00:04:33] 我把它打包變成一個技能 所以下次呢 我不要素材丟給他\n[00:04:37] 呼叫技能就全搞定了 技能在AI世代非常重要 技能在AI世代\n[00:04:43] 不管哪個AI 要去學技能 技能就是可以 當你很心目把這流程做出來\n[00:04:48] 那就是這兩天 看到muse更誇張 去看講一句話自己寫腳本\n[00:04:53] 這些全部都做完 當然各有各的特色不是說誰要取代誰而是你講做什麼就從問你開始好來那這邊我們提完了 接下來好我們開始 剛剛不小心關掉他 沒關係\n[00:05:08] 老師 我覺得還是我們要從簡報開起來 來\n[00:05:12] 簡報的在你手上了 我們還是先把這簡報大概先提一下下\n[00:05:16] 再來說 那我覺得他這簡報做好 來跟老師報告一下\n[00:05:20] 這是他的簡報 裡面有他YouTube影片網絡 連接網址 這是筆記的\n[00:05:25] 這是他裡面的提示詞 這個人在頻道里面有提供提示詞 我覺得還不錯\n[00:05:29] 我先把這簡報 我先開這個好了 六大功能解析 跟大家先報告一下\n[00:05:37] 以前就是這樣 以前 你想改一個圖片裡面小東西改一個\n[00:05:42] 整湯圖他必須重化 他就弄掉了\n[00:05:46] Nano Blank 3 他強調就是什麼 精準修圖\n[00:05:50] 也就是說你想改哪裡就改哪裡 這個\n[00:05:54] 他可以很精準修徒哦 他不是畫最棒 最棒目前還是ChairGPT的Imagic\n[00:06:01] 2.6 目前排行榜還是第一名 他第二名\n[00:06:05] 不過他精準修徒非常的強 還是一句話\n[00:06:09] 不是誰要取代誰 這個各位看一下\n[00:06:13] 知道一下就好了 ChairGPT目前的2.6 2.5 2.6第一名\n[00:06:17] NanoBlanet3要到 哎 這個第二名\n[00:06:21] 來再看一下就好了 主要在做這個精準控制 精準控制\n[00:06:27] 接下來做塗層分離 原生透明背景\n[00:06:31] 就是背景可以透明的 接下來可以指定\n[00:06:35] 在外面商業界很重要 叫做指定顏色 譬如說長樓系統都是綠色\n[00:06:40] 它有個標號 只要使用的顏色 綠有深綠到淺綠\n[00:06:45] 有蘋果綠有什麼綠 那如果你給它色票 像這種叫色票\n[00:06:49] 它會很精準的控制 那SVG 再編輯變成像量\n[00:06:54] 這個 那畫質可以提升到8K 不過我更會報告一下\n[00:06:59] 這兩個功能呢 還有圖層分離 部分功能\n[00:07:04] 不是在Google的Gemline 這個功能要提升到8K\n[00:07:08] 是在Google的AI Studio 還有 你要把那NanoPlancer 3叫出來\n[00:07:14] 那這個SVG功能呢 也不在Gemline 它是在Google Flow\n[00:07:19] Google Flow是AI做影片的 來 主要這六個特色\n[00:07:24] 來我們先把簡報先播一下先看一下這個打開網頁版的Gamlight輸入提示詞等一下就來做個別的編輯好來\n[00:07:35] 那我們就要來畫圖了 要開始畫圖 那我這個\n[00:07:39] 這簡報播完了嗎 我把這個稍微快快提一下\n[00:07:45] 那也可以讓它變成背景 一個東西出來跟他講\n[00:07:49] 輸出透明背景PNG就搞定了 這個可以拿去做\n[00:07:53] 簡報結合的時候其實在使用 那這個五個提示詞\n[00:07:57] 這個把物件移除其他保持不便宜 這個關鍵的地方\n[00:08:01] 你要改哪裡就改哪裡 其他跟他說保持不便 以前你如果覺得哪個地方不好\n[00:08:07] 就要修圖會怎樣 他是每次都重畫 重畫就可能 那個點好像不像了\n[00:08:12] 背景偷偷改了 或者單調的數字幫你改了\n[00:08:16] 現在都不能強調精準修圖\n[00:08:20] 老師聽懂嗎 可以給他設備 把這簡報先看完這來操作\n[00:08:25] Google flow Google flow才有這兩個功能\n[00:08:29] 8K是另外一個是 Google air studio才有\n[00:08:34] 這邊要跟他提一下的 把這簡報快快 我還蠻多頁的\n[00:08:39] 不要聽了一直聽太累 我們來看看小小練習\n[00:08:43] 麻煩老師把我的小小練習幫我開起來\n[00:08:47] 請各位老師幫我把那小小練習開起來\n[00:08:51] 開起來以後呢 省得大家打字了 花時間 這邊給大家一個檔案\n[00:08:57] 這個 這個檔案呢\n[00:09:02] 開起來老師看一下 這裡面我整理了 Nano Banana 3系列風格的Excel檔\n[00:09:09] 他告訴你 這邊呢 根據他的項目 如果老師有玩過\n[00:09:13] 應該這是好東西 你就知道我在跟你說什麼了 不知道自己看\n[00:09:17] 偶連圖這些全做了 誰做的 當然是AI studio做的\n[00:09:22] 不是 sorry AI代理人 anti gravity做的\n[00:09:26] 我們怎麼會有空做這種東西 有時候需要一個idea\n[00:09:31] 那就交代給anti gravity 請他幫我做就好了 我是越用越覺得越順手\n[00:09:37] 老師有玩過 你就看到這是好東西 看了你就懂了 來就給你參考的\n[00:09:42] 這個是有呼叫 待會我們再來實作 檔案通通這裡\n[00:09:46] 除了這些簡報檔 不方便分享其他隨便你 OK嗎 簡報導給你講過了\n[00:09:51] 那個不是我的 我請你還幫我整理的 版權還是不在我\n[00:09:56] 我們這樣關起門來分享可以 好\n[00:10:00] 好 這個大概提到這裡 OK 把它開起來 來 老師開到這裡 幫我打個1\n[00:10:05] 謝謝\n[00:10:09] 這小小練習 小小練習在這個地方\n[00:10:22] 等一下有些細節我們等一下再說 這太新了\n[00:10:26] 所以我這幾天是 在網路上跟好多人學習\n[00:10:34] 好來 那我們就來開始來做實作\n[00:10:38] 先來做一個 先來做一個這個好了 簡單一點 就從第一個開始\n[00:10:42] 麻煩老師幫我先把提示值複製起來 等一下來做一個產品風格的這個\n[00:10:47] 我們先從這來把它複製起來 下一個動作麻煩老師跟各位朋友幫我開到\n[00:10:54] Cookook的GEM來 開到這裡來\n[00:10:58] 老師好了幫我打個2\n[00:11:02] 我的雲端你的簡報\n[00:11:07] 你都可以自己拿去用都沒問題 好吧謝謝 你上課拿去分享也行\n[00:11:12] 但是簡報就不方便你call完說我的\n[00:11:16] 那不是我所以我也沒有打名字 我是整理人家的 講完了 好了嗎\n[00:11:20] 這個 把這開起來 我們把第一句開始要做了\n[00:11:24] 來體驗 Nano Blender 3 開始了 畫圖都需要提示詞\n[00:11:29] 對不對 你可以等一下給老師 可以畫自己的 沒有問題 來首先 AI都是屬於\n[00:11:33] 多功能的 我們稱為多模態\n[00:11:37] 所以點這個加 老師要切換 現在在Google Gemini\n[00:11:42] 點這個加切換 預設是跟你對話 你可以給他答案錢\n[00:11:46] 幫你處理 對不對搜尋圖像 影片 音樂設計網站 程式深度搜尋引導式學習所以我們跟大家講我們今天主要介紹是這個\n[00:11:58] 建立圖像 那現在點起來完全不一樣 當你點起來以後\n[00:12:03] 第一個他切換到新的界面來了 這是Narro Panella 3\n[00:12:07] 那這邊是一些什麼 精選的創意 這是把你的圖片變成反轉網格\n[00:12:14] 有看見嗎 哦 這個地方類比叫精選 那這叫重色樣式\n[00:12:18] 可以做成別變成單色了 哦 他提供很多線程參考\n[00:12:24] 來 那等下麻煩老師瀏覽一下 我再一次哦 我再一次哦 再點到查一個新對方\n[00:12:28] 第一個請老師 切換到Google的Gamline\n[00:12:33] 點這個加 然後先切換到一點 接著他直接進到Nano Blender 3了\n[00:12:38] 12月10號才上市 18號了\n[00:12:42] 那麻煩老師現在這邊點選一下 你先看到他可以做各式各樣風格在哪裡\n[00:12:47] 你先看一下 江大老師先熱身操作一下\n[00:12:51] 我最近讓那個AI智慧帶人幫我做了好幾件很不可思議的事情\n[00:13:01] 以前想都不敢想 現在通通都做到了 對\n[00:13:05] 先留藍宵\n[00:13:10] 進到我們的GEM9的時候 Google AI tool的Jimline\n[00:13:15] 切換到深層圖片 就切換到這裡來 那上面這邊有精選\n[00:13:20] 重設這個\n[00:13:32] 這他的怎麼 提供給你的線程的模板\n[00:13:36] 讓你去套用 讓你不要可以輕鬆 也是做這種效果 來麻煩老師\n[00:13:44] 來不好意思時間有限 我們要再點一下新對話 我們就開始畫圖了\n[00:13:48] 我們剛剛不是畫這個嗎 現在看精準修圖 老師怎麼又跳到這裡來\n[00:13:53] 再看一遍 當你切換到建議圖像的時候\n[00:13:57] 切換到這裡來 如果開心了 請老師點這裡 切換到新的這裡來\n[00:14:02] 看見嗎 來我現在教的話 當然貼上提示詞 下一個動作\n[00:14:06] 還是必須切換到這裡來 剛剛這是現成的模板\n[00:14:10] 我希望針對我的需求幫我畫 我在做商品這些跟我不合\n[00:14:14] 好很簡單 第一個給他提示詞 第二個確定是在圖片功能\n[00:14:20] 來送出去就好了 送出去就好了\n[00:14:24] 來老師一起把他送出去吧 我們現在進到\n[00:14:28] 下一個重要的編輯的功能 深途這個跟以前 都一樣\n[00:14:33] 我拿到本來三強調精準修圖 那老師畫完出來幫我打個三\n[00:14:42] 好吧我們等你一下 我得等你一下 好了\n[00:14:54] 我再等一分鐘你好了 我們剛做的事情很簡單\n[00:14:58] 貼上提示詞 第二個切外道圖片送出去而已\n[00:15:02] 現在就做到這裡 接下來我們再做修圖 現在從修圖來說\n[00:15:07] 好 我再等你一下下\n[00:15:11] Google Gemini是Google\n[00:15:18] 有可以免費使用 網址就在這裡 那現在是Google成員的部分\n[00:15:24] 所以免費版也都可以用 現在深度比較慢\n[00:15:28] OK 本來你還沒生土沒關係\n[00:15:35] 聽我講完你的圖片就應該出來了來老師看我這邊哦各位朋友看我這邊謝謝剛剛輕輕鬆松一個什麼耳機的這個就出來了接下來他強調修圖在這裡編輯\n[00:15:47] 這邊看就懂了 第一個下載到你的電腦\n[00:15:51] 假設你很滿意的話 第二個複製可以直接貼到\n[00:15:55] PowerPoint的去 握的去 複製貼到過去了 第三個是分享給人家\n[00:15:59] 通常不會做分享 一張圖是沒有分享的\n[00:16:03] 分享在這裡 你寄給他就 我們看最重要的 他跟你講是這個啦\n[00:16:07] 編輯 注意哦 圖片生成完畢 不是隻有他生的圖\n[00:16:11] 你的圖片也可以 來我要點編輯咯 當我點編輯的時候\n[00:16:16] 就見到他的強調特色 來 來老師看一下哦\n[00:16:20] 左邊這邊是五個特色 第一個描述用講的\n[00:16:24] 你說什麼他做什麼 第二個我先說明一下\n[00:16:28] 變幻風格 當你點描述的時候呢 來來來我現在點下去咯\n[00:16:33] 你要在這裡講 請他要加什麼 改什麼 你懂嗎\n[00:16:37] 比如說這邊加什麼東西都可以 第二個我們先點一下 變幻風格\n[00:16:41] 那它的風格呢 現在過來比較慢\n[00:16:46] 看一下 我家裡是網絡速度很快 一G的 你看一下\n[00:16:50] 這邊就是 我可以把這圖片變成這些風格 那切完到這裡來\n[00:16:54] 麻煩老師 你就使用什麼 滑鼠滾輪\n[00:16:58] 往上往下 這種大堆的風格 也就是說 我生成完圖片\n[00:17:02] 我想試試不同效果 可以在這裡點 這個\n[00:17:07] 那第三個 就是什麼 最神奇的\n[00:17:11] 可以做分解 我點下去 當我點下去的時候\n[00:17:16] 他就是在scanner 掃描 針對這個圖形做解構\n[00:17:21] 那一般來說 他可能會解成三到六個\n[00:17:25] 來已經解開來了 目前是耳機充電盒 底座\n[00:17:29] 不夠覺得界面設計不夠好了 因為 這圖看起來都一樣 它有加說明 充電盒散蓋\n[00:17:37] 這是檯面 我現在點檯面 當我點檯面的時候點下去\n[00:17:43] 有看到亮點嗎 這裡 他跟你講這裡這個地方 他這邊有個小小缺點解構完 但是左邊的圖看起來都一樣他是用文字在跟你溝通來我現在點這裡哦檯面\n[00:17:56] 這個最亮是這個 好 目前這個我可以改顏色哦\n[00:18:00] 直接在這裡 我想換 現在是這個顏色\n[00:18:05] 這個檯面的顏色呢 他講的是這個位置了 我想把它改成什麼\n[00:18:09] 深藍色的 過來一點點\n[00:18:13] 就這個哦 套用 來 現在在工作中了\n[00:18:20] 那選到地方才會被修改 其他不會\n[00:18:26] 如果看到這正方形表示他在工作中 就等他一下\n[00:18:30] 他強調叫做精準修徒 我還沒改完\n[00:18:38] 現在可能人多 來改掉了 已經變成了\n[00:18:42] 質感很好 我再改一個 現在要改誰 我現在改充電盒蓋子\n[00:18:47] 點下去 你沒有看到這邊特別亮 來我想換顏色\n[00:18:51] 我想換成燙金色的 燙金色的 類似在這種位置的地方\n[00:18:56] 那你這邊呢 顏色是1677萬色\n[00:19:01] RGB256 2的八次方\n[00:19:05] 256256256 167 1677萬色\n[00:19:10] 這個那選到顏色以後 記得再點套用\n[00:19:14] 要給他一點時間 現在改變哪一個 他現在改變這個盒子\n[00:19:20] 那現在充電盒子在做改變\n[00:19:25] 改完的時候麻煩老師 你也看一下週圍不會被變到 這強調精準修圖\n[00:19:31] 他強調是精準修圖\n[00:19:35] 不過這個盒子有點小小缺點 因為色系都很接近 改掉了我剛改的是盒子\n[00:19:40] 老師底座呢 點下去他告訴你現在底座亮的地方他提醒你看見嗎\n[00:19:46] 那糟糕了我剛剛的顏色我不知道你來老師看哦\n[00:19:51] 如果你希望他跟他自己同系列的話點下去的時候其實剛這顏色你看一下這叫色票的概念我一到這裡來每一個顏色都有它的色票如果你剛把這個號碼複製起來\n[00:20:05] 也就是說一般的商品 像長龍綠色指定的綠色 它都有個色票的號碼\n[00:20:10] 你把它複製過來 這樣改下去就會很一致了 我這邊再套用一下\n[00:20:19] 它現在強調是精準的處理 我點哪裡是改哪裡\n[00:20:24] 他強調精準修圖 老師我剛做什麼事情\n[00:20:28] 我再強調一下 圖片生成完以後呢 點開來的時候\n[00:20:32] 又上角一個編輯 當你剪編輯就進到這個地方來\n[00:20:36] 我們老師先試一下這第一顆 這顆太吸引人了\n[00:20:41] 太吸引人了 你也可以拿你的照片請他做\n[00:20:47] 譬如說在 JAMLINE notebook 做出很棒的圖片\n[00:20:51] 改完了呢 好了改完 我們就回三層 回去了\n[00:20:55] 我剛怎麼做的 點編輯就進去了\n[00:21:00] 就進到這個地方來 我們老師先體驗一下 第一個 這個是最受推崇的\n[00:21:04] 最強調是什麼 我點哪裡就改哪裡\n[00:21:08] 當你點下去 他預設會把它分三到六層\n[00:21:12] 那個物件的部分 來老師如果改完再幫我打個\n[00:21:20] 打多少 打個4給我看\n[00:21:24] 打個數字的4 我知道你來進度一下 老師不要覺得\n[00:21:32] 這老師跟以前的時候不一樣 再講一遍 以前做不到 以前你跟他講說改哪裡\n[00:21:38] 其他地方他都會跟得懂 以前的概念 以前的AI都是\n[00:21:42] 你跟他講完 你不滿意這張 他會重畫給你 重畫就會有隨機性\n[00:21:47] 重畫就會有隨機性 你被人家檢查很仔細\n[00:21:52] 假設我這張海報 就某個小地方有問題 可是叫AI來改讀\n[00:21:57] 它每一次都是重化 這件事情就嚴重了 因為重化的關係\n[00:22:02] 就造成很多的誤差 那現在呢 這NanoBlanet3強調精準修圖\n[00:22:19] 那左邊的第三顆是最最令人使用的 最常使用的這個在做這個\n[00:22:29] 我們今天兩個小時分享會 完全是沒有任何人贊助了\n[00:22:34] 我覺得這個就我第一次看他覺得好開心\n[00:22:39] 就想跟大家分享一下 那我想也瞭解一下這個跟大家提一下 不是哪個廠商贊助\n[00:22:44] 沒有沒有沒有 影片呢 明天就會掛在我的粉絲頁\n[00:22:50] 歡迎老師再進來看複習影片 好來 那我們先看第一顆\n[00:22:54] 我先離開 這個 來 接下來我在這個地方有個作品區\n[00:22:59] 我下載一下 等一下我傳一下圖片上來好了\n[00:23:04] 但我先\n[00:23:10] 我傳一下一些圖片 這些圖片就是好玩的 不要傳MP4\n[00:23:15] MP4太久了 不行傳MP4 老師你看一下\n[00:23:19] 我這裡有傳了兩張圖 這兩張圖 這臺灣這兩張圖誰做的\n[00:23:23] 這個是 Google的Gemline做的\n[00:23:27] Gemline notebook這個做的 那這裡一個措置都沒有\n[00:23:31] 在Gemline notebook有個小小技巧 你在做這種圖片的時候\n[00:23:37] 就跟他說 不要只要留大標題就好\n[00:23:41] 不要有詳細說明 這樣不太會有錯字\n[00:23:45] 我們用Google的Germann Notebook 最令人感動亢奮的就是\n[00:23:50] 他做出來圖表很漂亮 可是這一年多來每一個都錯字每一個都錯字你這樣跟他講錯字就會很少很少接下來我們再拿這樣老師留心也可以拿自己圖片\n[00:24:02] 再我們給各位的作品區這裡有看到嗎 作品區這邊有一個我等下教老師一個秘跡\n[00:24:09] 你看這張圖 多大\n[00:24:14] 看一下數字 44MB 這是8K的\n[00:24:18] 8K要幹嘛 之前我們去分享\n[00:24:22] 不管是確的GPT 或是Google Gemini 設計那些海報\n[00:24:26] 學校活動海報都很棒 但是解析度都不夠\n[00:24:30] 拿去輸出 真的要辦活動拿去輸出\n[00:24:34] 廠商就會跟你講 你這圖行不行 不能用\n[00:24:38] 你一定要我來幫你設計 不是你的圖不夠好 解析度不夠\n[00:24:42] 現在哪都不能 你給他一張圖片 他可以幫你提升到8K\n[00:24:46] 那清明上海讀的8K 這個我圖片放到這裡\n[00:24:51] 那這誰才能做 Google AI Studio 來我先把這個\n[00:24:57] 先把這個臺灣藍確這先下載下來 我先看一下哪一張\n[00:25:01] 好我先拿這一張來做 剛剛是請他修圖\n[00:25:06] 看起來很有質感的一個手機 現在我想我的照片來請他修 來再回到訊會來\n[00:25:11] 我的圖片是在 不好意思 老師強烈接近各位老師\n[00:25:15] 在雲端一點切成三條線 我的作品去這裡\n[00:25:19] 等一下我拿的是這張圖了 圖解這個來做說明\n[00:25:23] 如果你站不是圖解這張 這張是七奇地\n[00:25:28] 老師可以下載一下這張圖 好了幫我打個五謝謝我們再繼續等你一下按右鍵就可以下載了\n[00:25:42] 下載下來,等一下呢 就是我從 其他的地方做出來的漂亮圖片\n[00:25:48] 那我想來做編修,我們還是去那裡去那裡聽\n[00:25:52] 編修不是做,他生成圖片可以 你的圖片也可以\n[00:25:57] 講雲段硬碟連結,在這裡 在這裡\n[00:26:02] 點錯位置了\n[00:26:07] 這個不是在這裡\n[00:26:11] 點錯了點錯了 這個這個\n[00:26:15] 在這裡 好了\n[00:26:22] 那接下來 麻煩老師進到作品區這裡 幫我下載一下\n[00:26:26] 西西地這個 好來我們要做了 再去那兒就們來來 再開個新對話\n[00:26:30] 跟老師報告一下 跟AI溝通 這一刻是說說打開\n[00:26:35] 左邊這個關閉打開 這是JOMLINE JOMLINE是AI可以做很多件事情\n[00:26:40] 來再麻煩老師幫我開個新對話 AI的世界都是這樣\n[00:26:44] 如果你這次主題 跟上一次不相關\n[00:26:48] 請你不要在這裡做 剛剛的那個耳機在哪裡 下面就是你的對話記錄\n[00:26:53] 不要在這裡做臺灣藍確的 可不可以\n[00:26:57] 可以不建議 會造成干擾 如果是同個系列的相關性的\n[00:27:03] 會在同個對話框 他會記住所有事情 不同主題要有個好習慣\n[00:27:07] 必須切成新對話來這是新對話我要交出你我的照片來來來讓我點加鋼琴老師上傳老師可以挑選你電腦裡面的任何照片\n[00:27:19] OK嗎 那臺灣南卷 這是JAMLINE 能不可做的 我把它開起來 開起來說\n[00:27:24] 老師怎麼修圖 好開起來 傳上去 再點它\n[00:27:28] 就進到這裡來了 接下來 開銷\n[00:27:32] 一樣 接下來我們來點描述好了 用講話的\n[00:27:37] 我來用講話的 講話的話點下去的時候\n[00:27:41] 那接下來 你看一下當我點這個描述的時候 就在這裡跟他說\n[00:27:46] 來點下去哦 海報的背景改成淺綠色\n[00:28:01] 他就在思考 他看你的圖在思考你的內容\n[00:28:05] 可以做修改 這是用文字來跟他溝通 他改成前綠色哦\n[00:28:10] 第一顆就是描述的方式\n[00:28:20] 在跟他溝通 改完了\n[00:28:26] 其他地方几乎都不動哦 我在講這要強調是\n[00:28:30] 精準修讀 你聽懂嗎 來 馬普老師你試一下\n[00:28:36] 剛剛就很簡單了\n[00:28:40] 所以老師謝謝佳佳那個 把帝子打進去太好了\n[00:28:45] 我們剛做事情 也就是你之前所有圖片 等一下我們再來改\n[00:28:49] 再來加\n[00:29:02] 試一下\n[00:29:06] 這張圖片我傳到作品區 我傳上去了 就在我們的作品區裡面的\n[00:29:11] 臺灣藍雀的那個棋棋地 他強調都精準修圖\n[00:29:17] 各位老師不要以為這個很平常 跟以前都不一樣 以前你下個指令他會重畫\n[00:29:23] 重畫有一些地方就會跑掉 是可能糊掉 你變成要檢查\n[00:29:28] 如果這畫面很 是多一點 你減少了 你會說真的\n[00:29:32] 這個強調精準修處 我用講的 所以第一課就描述\n[00:29:36] 你用說話的方式跟他溝通 老師可以改別的嗎\n[00:29:40] 當然可以 來老師完成的話\n[00:29:44] 幫我打個六 謝謝 我們大概沒有辦法\n[00:29:52] 每個列起很多 我想跟你講有點多 那今天叫做 Nano Blender 3的入門\n[00:29:57] 如果以後還有夾克 今天老師也可以去參與 學習不怕多了\n[00:30:02] 如果你有興趣的話 但沒興趣就還是去逛街好了 來換我了\n[00:30:07] 我再講下一個 來我講第二個 第二個叫變換風格\n[00:30:11] 順便提一下 如果不喜歡\n[00:30:15] 這裡可以後悔 它有後悔的功能 來三個點點趕快下載一張吧下載下來我來比對一下 不好意思這裡呢補充一下三個點點這裡可以做下載那如果不喜歡 這裡還可以做後悔\n[00:30:32] 後悔是這一顆了 我下載下來 來 我順便對一下\n[00:30:37] 我把這兩張圖\n[00:30:45] 來 等我一下 我把這兩張圖給老師看一下\n[00:30:49] 看起來就知道 我把它放在好這裡\n[00:30:54] 那老師看剛改完效果 我對一下給你看一下\n[00:31:00] 原圖是這一張 改完這一張\n[00:31:04] 原圖這一張 改完這張 老師你看其他地區 連動都沒動\n[00:31:09] 都把你改成深綠色 而且他很智慧\n[00:31:13] 你發現我這樣給你 其實告訴你說 他其實控制的很精準\n[00:31:17] 他強調做精準修圖 好來我們再繼續哦 好 所以呢你就看到\n[00:31:21] 其他地方都沒動 好來 再繼續 那第二個是變換風格\n[00:31:27] 當你點下去的時候 這邊就有一些 很好玩的 使用方法滑鼠滾輪移動哦\n[00:31:33] 就可以讓切換 OK嗎 我想把它變成插畫風格\n[00:31:37] 點下去 然後他就將這一張圖\n[00:31:41] 不過這個本來就有點像插畫了 這邊就在變換風格了\n[00:31:46] 優優獨播劇場——YoYo Television Series Exclusive\n[00:32:02] 等他一下 做完以後麻煩老師在右上角那邊三個點點可以做\n[00:32:08] 下載 這是編輯的\n[00:32:12] 來我先下載一下好了 雖然感覺不太大來再換一個什麼\n[00:32:18] 大膽前前衛風格再點一下\n[00:32:22] 老師換你繼續跟著抽作換你OK了\n[00:32:27] 我們介紹第二顆按鈕這風格可以切換\n[00:32:31] 不過風格去我覺得還好啦 這邊其他不同一個做法\n[00:32:36] 原來這張圖是插畫的\n[00:32:42] 所以我剛改成插畫感覺不是那麼明顯 現在把它改成什麼 大瞻前衛風格的\n[00:33:04] 改了 我把下載一下 先把它下載下來\n[00:33:10] 老師好了 幫我打7好不好 至少試一個\n[00:33:15] 如果老師你免費版 不要每個都試哦 我等一下怕你沒得完\n[00:33:19] 我在那個 Google的anti-gravity\n[00:33:23] 我付費版 5個小時最多隻能做16張\n[00:33:27] 5個小時 免費版當然更少\n[00:33:31] 通常 一般來說 這個額度有限\n[00:33:35] 所以我不建議你一直點 一直點買買買買 假設你沒有付費的話\n[00:33:39] 不可以每個賬亂 吃到什麼公司用 各點一個就好 謝謝 來 看一看\n[00:33:45] 來 老師看我這邊一下 如果你覺得 老師這風果不喜歡了\n[00:33:49] 這一顆可以做什麼 後悔了 點這裡 馬上都復原回來\n[00:33:53] 看見嗎 那點這一顆就是在重做 這你看得懂 點這個就後悔\n[00:33:57] 那這裡做完了圖 當然要做什麼 下載\n[00:34:01] 那複製是直接把這圖片 直接複製到PowerPoint去貼過去\n[00:34:05] 那共用呢 也不太會用共用 共用就把這張圖分享給人家還得給他email很少再分享一張圖圖沒什麼好分享來 來各位看一下 我們再試第三個第三個是以後你最常用的做什麼 解構我們剛做過一次 再來\n[00:34:20] 我點下去的時候 他很忙 忙著做什麼\n[00:34:24] 把他做分解 分解完 你看一下 主標題\n[00:34:30] 我現在點主標題 看見嗎 這張圖他分解成四個\n[00:34:36] 臺灣南確的插圖 一個帶有翅膀這個 來我們先點主要這個好了\n[00:34:40] 這淘灣藍確在這裡 有看到嗎\n[00:34:44] 來再點回上個 我剛剛點的是第二個 當我點下去的時候\n[00:34:48] 他怕你搞錯 因為我覺得這裡設計 有啦\n[00:34:53] 這裡有進步一點的 看他主要主角在這裡 你看見嗎\n[00:34:57] 這奇奇地主角在這裡 主標題這裡 那區塊\n[00:35:02] 他跟你講是這個地方 好來我現在點這裡 這一次有比較好一點的\n[00:35:06] 點過來 他用亮點來跟你溝通\n[00:35:10] 他說在這個地方 一隻黑色藍藍色\n[00:35:14] 老師我想把他改顏色 我們剛說過 這裡可以重新著色這地方這來再加一句這支藍雀\n[00:35:29] 往右邊看\n[00:35:33] 這是我請他再接這個 往右邊看哦 顏色改一下\n[00:35:39] 顏色 再跟老師們報告 在電腦世界我們說什麼RGB\n[00:35:43] 紅綠藍 那每個都是2的八次方\n[00:35:49] 2的八次方就是 每個顏色就256個色階啦 一般我們稱為256\n[00:35:54] 乘以256 乘以256\n[00:35:59] 16777216背起來了 我們常說1677萬色全綵\n[00:36:07] 我玩電玩太久 玩到這個速度我背起來 1677萬色全綵\n[00:36:12] 所以跟老師報告一下 這是全綵的色域 第一個先選顏色\n[00:36:16] 然後可以指定顏色這裡 所有顏色加起來是167T1\n[00:36:20] 那這個呢如果你要希望說假設是長龍的綠色我想變成\n[00:36:24] 綠色的藍圈 假設你第一個就是你們公司的標記號碼這個你應該把這被子要把它複製起來了下次要改的時候只要是指定這顏色就一樣尤其他做商業樓口很重要\n[00:36:37] 我們家是代表綠色系代表像 中華航空是梅花\n[00:36:43] 他也他的粉紅色有顧忌的顏色標號 你知道誰知道來有點套用\n[00:36:47] 所以這邊呢 就要往那邊看 再改顏色跑去哪\n[00:36:52] 來不管跑到哪裡看 貼上就跳這裡來看見嗎\n[00:36:56] 不管一到哪去 假如我在這裡把號碼給他 我才可以控制我們家的logo\n[00:37:01] 不管用什麼設計 顏色都固定的 所以辦公司好好躲這些\n[00:37:05] 叫做企業識別 企業識別 我套用\n[00:37:09] 要等他一下\n[00:37:13] 來老師也歡迎你一起來 我們就試了第三個 因為這功能是最方便\n[00:37:17] 點哪裡改哪裡 我現在改的是臺灣藍圈那一支\n[00:37:21] 以前如果是整張圖\n[00:37:26] 我針對藍色一改 其他的都跟著改\n[00:37:32] 我們剛第一個翻例是讓AI的畫一個耳機盒子 很精緻\n[00:37:36] 那第二個翻例是我的圖片給他修\n[00:37:49] 改掉了 像變綠色藍圈了\n[00:37:54] 老師你完成幫我打個8 謝謝 等一下\n[00:37:59] 他預設是自動偵測 大概是3到6個塗層\n[00:38:03] 強調精準修圖 那完成完當然就是點3個點的下載下來啊\n[00:38:19] 像EI真的是讓人覺得很驚豔 哦 頭為什麼沒有轉 哦 他沒有聽我的話\n[00:38:24] 對 額 頭要轉呢\n[00:38:28] 去哪裡轉最好 Google Flow 等一下我們示範 真正的塗層結構\n[00:38:33] 這也只有做修改而已 所以Narro Bonina 3\n[00:38:37] 開起來不是隻有給JOM來弄 我也讓你看一下\n[00:38:41] 那真的真的翻轉 真的翻轉 那簡報我可以開給你一下\n[00:38:46] 小看一下下 這次在Google flow才有這功能\n[00:38:58] 類似像結構在哪裡 我頭放哪裡\n[00:39:06] 像這樣 你的頭有轉,太好了\n[00:39:11] 有時候他會聽錯 AI都有個隨機性 我說不是你嚇得沒去就像你在跟他講我說人家會聽錯話\n[00:39:21] 對我來說我已經很平常接受這個 有點加改就好 來我們再看下一個\n[00:39:25] 來麻煩老師看我這邊我現在點第四個調整大小調整大小這些常用電用電腦的規格就16比9這張就是JAMNRANOPO做出來4比3\n[00:39:36] 十幾年前的電腦 就4比3了 1比1是Instagram用的\n[00:39:41] 3比4 9比16是手機要看 老師我想要在臉書發表\n[00:39:45] 那就可以點點 來 一般以前這樣點下去的時候 早期圖片是\n[00:39:49] 整個把它縮起來 後來就變形 那他不會 我點9比\n[00:39:53] 點3比4就好了 點開來 他告訴你 你要切哪裡的\n[00:39:59] 3比4\n[00:40:07] 那現在在思考啊 這張圖3比4恐怕會有問題\n[00:40:11] 大家看看\n[00:40:17] 這個調整大小\n[00:40:22] 老師看一下 這是很神奇哦 你不要以為這些事情很簡單\n[00:40:28] 你看到嗎 以前三米四的時候 一般以前圖形會扭曲\n[00:40:32] 這個不會 那一定幫你 針對三米四讓你重畫\n[00:40:36] 各位聽懂嗎 已經畫完了 所以這邊再直接這樣切換\n[00:40:41] 這已經做完了\n[00:40:52] 所以這邊點下去的第四個功能 那咱們介紹第五個\n[00:40:56] 來,老師你好,幫我打9,謝謝\n[00:41:07] 我給你講一下 以前在FollowShop,我是FollowShop的高手 我曾經在職訊局FollowShop\n[00:41:12] 交過一百四十幾個小時 那準備多少料你知道嗎\n[00:41:16] 我都是上的上的,趕快進修 不然交完了\n[00:41:20] 招數交完了 在以前直運中100多個小時 就是真的是希望你去就業\n[00:41:25] Proshop不是說一句話就把 橫的變成遲的 重新都要排調大小調位置\n[00:41:31] 要花很多時間 16比9變成現在的3比4或是9比16\n[00:41:36] 可能花兩三個小時 現在AI只花兩分鐘而且是AI在做\n[00:41:42] 我們就點一下而已\n[00:41:46] 我從以前很困苦時代現在走到這也看到AI 真的就覺得真的是\n[00:41:52] 令了我驚豔 以前很辛苦在做這些事情 現在看到AI\n[00:41:56] 我們剛才可能步驟都很簡單 也就是說\n[00:42:00] 如果你有聽 你大概就會了 那忘記是正常的\n[00:42:04] 那明天早上就複習影片給你看了\n[00:42:09] 這有時候搞不好你會了聽完你就會了 來我們再試第五個\n[00:42:13] 老師看我這邊謝謝 來點第五個 第五個是\n[00:42:17] 清楚了 清除的時候叫設筆頭那你要清楚 譬如說這句話我希望這個字在這裡干擾幹擾我不要我來清除來老師我們來清除這裡好了我想把這個區塊綠色\n[00:42:30] 這段把它清除掉 這段挑戰性最大 為什麼有一條線\n[00:42:35] 我想把這線拿掉 來來來來 那清除了一個基本的道義\n[00:42:39] 來筆頭現在這樣 我先把這裡塗掉 那碰到這裡 我覺得你應該拉小一點點\n[00:42:45] 再拉小一點 我只要去除那條線\n[00:42:49] OK嗎 那寬完以後再點哪一個\n[00:42:53] 打勾 就要開始工作了\n[00:42:57] 你看見嗎 等一下他要清除這塊\n[00:43:01] 那這塊有一個綠色標 是個一條線\n[00:43:05] 他現在工作中 那這是清除說比的大小\n[00:43:11] 理論上被你掃過地方會清掉 但是他要偵測\n[00:43:16] 我們要等他跑一下 我跟各位提一下\n[00:43:20] 以前FollowShop修圖會教這個 你不要看得很簡單\n[00:43:24] 修啊修 來來來來 哇這裡也突然被改掉了 哈哈\n[00:43:28] 那條線 我剛剛不可能不想碰到他 改了那整個線沒有了\n[00:43:33] 真是 不容易哦 我再來再來加這個再\n[00:43:39] 再來再一次好了 這是筆頭 譬如說這次不要直接塗最快\n[00:43:43] 像這種這樣塗一塗 被你把塗掉的地方 被你塗掉的地方\n[00:43:48] 那接什麼 接下來點這裡 可以調筆的大小 點清楚 我不要中間那個文字\n[00:43:52] 他就在思考了 你也試一下\n[00:44:07] 語音輸入的話就是Typeless 老師客戶你要自己趕快把它裝起來\n[00:44:13] AI運輸最強是這個\n[00:44:17] 我現在思考刪除了\n[00:44:21] 那左邊的五個重要功能編輯我們就講完了\n[00:44:26] 我們再講再講再提繼續的 解析度好待會來調\n[00:44:33] 這能夠調的有限 這能夠調東西幾乎都不太能列印\n[00:44:37] 你要調解修要去 AI studio\n[00:44:41] 我們先操播先講那個 清楚了乾乾淨淨的了\n[00:44:47] 完成了幫我打個1\n[00:44:53] 謝謝 這基本便就在這裡 我們這邊要再提一下\n[00:44:57] 等下回去AI studio 等下再說 這五顆按鈕都會了吧\n[00:45:02] 很簡單啊 很直覺的 而且他也沒有很複雜\n[00:45:06] 介面乾淨啊 所以這五顆就是第一個 用講話的方式來跟他溝通\n[00:45:11] 第二個是什麼 變幻風格滑鼠滾輪 這裡大堆\n[00:45:16] 第三個是做解構 我不點了 第四個調大小比例\n[00:45:21] 第五個是什麼清除 圖哪裡就把那裡改掉了\n[00:45:25] 好來 那我再再再來 這個到這裡 接下來我們再開個新\n[00:45:30] 再開個新的 麻煩老師幫我開個新對話 好 接下來我要拿我照片來做囉\n[00:45:36] 來老師我等一下 好了 完成後幫我開個新對話\n[00:45:40] 好了 幫我打個二 我們再開個新對話 不同的主題\n[00:45:44] 任何AI都一樣 要有好習慣 開新對話 不要接著往下做\n[00:45:49] AI的世界都是這樣 你每次有一個任務 他去先看看上面的事情\n[00:45:54] 他試著把它串連起來 要了解你之前來龍去脈\n[00:45:58] 那可能會造成幹擾這主題是不一樣來換我了接下來我點這個加好一樣就把剛剛的臺灣的藍圈這塗袋開起來\n[00:46:09] 換一換一張圖好了 那我先看一下哦\n[00:46:13] 接下來進到這裡 這裡\n[00:46:17] 看見嗎 來接下來我們做什麼事情\n[00:46:21] 看那樣式的 精選樣式 重設樣式的加\n[00:46:25] 樣式來這裡改可能比較多 這邊點一下\n[00:46:29] 老師仔細看哦 當我點下去的時候 他會把這個風格的代碼帶到這裡來\n[00:46:35] 你看見嗎 我希望他比較有設計感的 來再點看看 給你看一下\n[00:46:39] 再做這些效果 仔細看哦 不是隻有點哦 不像話的\n[00:46:44] 當我點下去的時候 他會把這個細節帶到這裡面來\n[00:46:49] 來我再點這個 精選這個 每一個這個 比如說想做成像這個好了\n[00:46:54] 這個 老師看一下 我現在呢 這裡選的是這個\n[00:46:59] 這個英文是有沒有被帶到這裡來 看見嗎 很簡單 你看一下\n[00:47:03] 使用這個效果來改造這張圖片\n[00:47:09] 送出去就好了 我再一次 我再一次 李老師來\n[00:47:13] 再一次 如果你的照片要改風格 第一個 把你的照片傳給他\n[00:47:18] 你這樣任何一張照片都可以 這次影片不行 照片傳給他\n[00:47:22] 我想改風格 下一個動作呢 切換到圖像編輯的時候\n[00:47:28] 就進到Nano Banana 3 那這邊是可以讓你重新設樣式\n[00:47:34] 這都可以讓你選 那仔細再看一下 這邊是加光影 不過這加光影效果\n[00:47:38] 應該怎麼 那我們再點 讓它設置懂得好了 當我點下去的時候\n[00:47:43] 你再看一下 它邏輯很清楚 使用這個效果 去改造這張圖\n[00:47:47] 把它送出去 那這張圖就會套用這個效果\n[00:47:54] 來你也試一下 上面那些很多風格的使用方法就這樣\n[00:48:26] 我剛剛聽到 聽我這樣解釋有清楚了 使用這張圖的風格來改造這張照片\n[00:48:32] 換句話說這張照片套用那個風格 當你點下去它會小老鼠帶出來\n[00:48:38] 就有關鍵字\n[00:48:48] Canva要取代還有Google另外產品叫Pix更強的\n[00:48:52] 更方便 我們今天就提南羅本來那3了\n[00:48:56] 改造完了 來臺灣南卻用它\n[00:49:00] 做完就可以點這一下載了 來老師完成幫我打個3\n[00:49:04] 好吧謝謝 儘可能不要切換軟\n[00:49:08] 你是不要舒服了 對啊 之前Jimland Runbook\n[00:49:12] 做出來的那個資訊圖表 大家為之震撼 兩年前上市的時候 可是大家都隱隱心裡做痛\n[00:49:19] 裡面都有措置 要改好麻煩 所以那時候很多高手啦\n[00:49:24] 做了一些啊 像醫師委開發一些什麼改讀工具 他也認真做\n[00:49:29] 現在那些工具統統都不需要用 現在都不需要\n[00:49:33] 後來就 大家首選就是後來Canva的\n[00:49:37] 魔法圖層最強 現在真的都不需要了\n[00:49:44] 來老師再借我 我再借過來 這個很有很有趣的 來\n[00:49:48] 讓我找一下我電腦裡面的照片 等我一下下\n[00:49:52] 我照片這邊居然都清掉了\n[00:49:56] 我馬上再下載一下 就等我一下 來我們再繼續提好了\n[00:50:04] 這樣才不會浪費時間 你不用再等我再看下一個\n[00:50:08] 來老師 在我的雲端你的講語裡面呢 我做了一個檔案\n[00:50:12] 誰做的 剛跟你說過 AI做的啦 我怎麼會有力氣時間做這個\n[00:50:16] 圖片風格整理 來麻煩老師幫我下載一下 來年紀我再貼過來\n[00:50:22] 講運在這裡 老師幫我下載一下這個 Nano Blaster 3風格整理的這個\n[00:50:27] 我是請一愛幫我做的 我們怎麼會有時間做這個\n[00:50:31] 光學新的都玩這個 時間都不夠 下載下來再把它開起來\n[00:50:35] 謝謝 開起來長這樣\n[00:50:40] 那從雲端硬碟下載的檔案 第一次要點使用編輯\n[00:50:46] 來老師好幫我打試好不好謝謝下載下來請你按兩下開起來這是一個Excel檔我們再來跟你對一下好了 幫我打試 好不好 謝謝下載下來 請你按兩下開起來這是一個以試要打我們再來跟你對一下好了\n[00:50:59] 那我再等你一分鐘好了 我們重淵到一點 這個答案你就可以隨便分享\n[00:51:03] 因為這是我做的 我請AI做的 不過還是我做的啦\n[00:51:07] 那也不是從誰那邊抄來的 就是就是我請AI做的\n[00:51:12] 我請AI做的 這邊寫的可仔細咯\n[00:51:16] 這也幫我寫好仔細啊 好了嗎\n[00:51:20] 那我們來對一下 對一下樓下左邊怎麼 精選重色樣式設計圖像化\n[00:51:26] 創作者動畫 使用說明 OK嗎 來我們到Chimp來來給老師看一下\n[00:51:31] 不請應該幫我做的來 當我們進到圖片修改的時候\n[00:51:38] 點進來哦 怎麼點進去 有圖片就點編輯\n[00:51:42] OK嗎 來點進來\n[00:51:46] 不是在這裡 那進到這裡 關閉再開一次 現在在修這當土別賽\n[00:51:54] 開個新對話 再點這個加 因為剛剛的延續那種\n[00:51:58] 開個新對話點這個加 看見嗎 老師對一下詞\n[00:52:02] 那底下底下 精選重色樣式設計圖像化\n[00:52:07] 創作者動畫 精選 你看見嗎\n[00:52:11] 精選跟重色樣式設計 我去答案對這個\n[00:52:15] 精選重色樣式對照 那老師這個上面不是有的\n[00:52:21] 有時候假設我們可以用小老鼠 把這個詞帶起來 假設你想做這個效果\n[00:52:25] 有個什麼塑料風格的 那你在提示可以打個小老鼠\n[00:52:30] scalp雕塑 你看見嗎 來我來做一次\n[00:52:35] 我給他一個圖片 我們再回對話看來\n[00:52:40] 你看一下 建立圖像地方一樣 我把圖片給他上傳\n[00:52:46] 這我們圖片 來 當我打小老鼠的時候\n[00:52:51] 可以呼吸 SC 這個啦\n[00:52:56] 這個這個這個 就可以把那個時代呼叫出來\n[00:53:01] 你看見嗎 使用這個風格幫我修改圖片吧\n[00:53:07] 這張點完就可以了 有沒有這句話 已經不是重點了\n[00:53:13] 來 這個風格也可以使用小老鼠呼叫出來所以我再開個新的Narroband來 老師看一下剛如果覺得沒跟上的話直接聽哦 直接聽哦當你切換成\n[00:53:26] 建立圖像的時候 新對話的時候開起來 先切換到這裡來 OK嗎\n[00:53:30] 那就看到上面的風格 那有些風格呢\n[00:53:34] 每一個其實都有他的代碼 精選我們看這個英文了\n[00:53:38] 看一下 老師 我點這裡哦 當我點這個 用中文給你看很清楚\n[00:53:43] 它叫做direct flash 我可以打這個關鍵字\n[00:53:47] 把它叫出來 怎麼叫出來的 就是這樣\n[00:53:51] 使用 那做完通知文了\n[00:53:56] 使用 那打個小老鼠\n[00:54:00] 打個小老鼠 看見嗎 D D-I-R-E\n[00:54:05] direct flash 就可以呼叫剛剛 這嘞\n[00:54:09] 所以它使用方法這個 所以這個是給你參考的\n[00:54:13] 這個答案是給你參考的 這邊所有的東西都要建議參考\n[00:54:17] 那運用適合在哪裡 交通五項 假設要做視覺設計標題的\n[00:54:23] 和額式 這個重塑風格的 那這邊有做動畫的 這東西真的有點多\n[00:54:28] 來老師這樣會用嗎 我剛剛做完了看一下\n[00:54:32] 給家 然後把下來下來看比較清楚\n[00:54:37] 那風格當然可以直接套了\n[00:54:41] 這個有點像這個 剛是平面的圖像 有點像立體服\n[00:54:45] 這個 這做出來了 來 老師你完成幫我打5\n[00:54:49] 換句話說 你聽懂幫我打5 OK 上面可以直接點選\n[00:54:54] 直接套了 那你可以使用小老鼠 把這個風格呼叫出來\n[00:54:59] 所以我們幫老師整理了這個 那你去做對照 那這邊有什麼\n[00:55:03] 說明跟適用的情境\n[00:55:07] 這邊都有寫 有聽懂\n[00:55:12] 這當然是請AI做的 我們怎麼有力氣做這些\n[00:55:16] 或也沒有力氣做 AI來做就好了 這邊還有說明\n[00:55:23] 操作步驟 AI寫得好仔細 他跟你講\n[00:55:28] 裡面有各幾種風格 全部加起來有114字種風格 那怎麼使用\n[00:55:32] 他跟你講了 進到Jumera 點上面分類\n[00:55:36] 選什麼什麼的 可以用小老鼠帶出來 這些有步驟三步驟四\n[00:55:40] 可以換配色我們來看看好玩的動畫給他一張圖我們希望他動起來可以讓他直接生成動畫效果\n[00:55:58] 好了 不好意思 等一下我們回到小小練習\n[00:56:02] 這邊下面這邊有一些做動畫的效果 在這邊 我希望他變成\n[00:56:07] GIF動畫 直接講就好了 我把這段先複製起來\n[00:56:12] 先貼給你 就不用去找 都在裡面\n[00:56:16] 看我做了 不同任務就要開新對話\n[00:56:21] 我把他送出去 這裡好習慣切換到這裡來 你看見嗎\n[00:56:25] 送出去 我請他幫我做一個 無縫巡彎的GIF\n[00:56:30] 太空人 漂浮的小行星 來送出去 可以跟他用說的\n[00:56:38] 這第一個任務 來老師看我這邊 決本來可以多工\n[00:56:42] 我再開個新分頁 再開個新的 這一次呢 我給他我的照片\n[00:56:47] 就剛剛的藍雀的照片 那可愛藍雀 這張圖\n[00:56:52] 那這裡切換成圖像 老師看哦\n[00:56:56] 右邊這邊就有動畫了 你看見嗎 可以立體擺設\n[00:57:01] 可以是萬花筒的 縮小的 底片漏光\n[00:57:07] 這現成的動畫效果 這人像剪貼簿的 那你看看\n[00:57:11] 如果是你的照片會變分身 他應該來玩一下這個 這邊有這幾種效果\n[00:57:17] 剛是我請他 可以輸入一段話做動畫\n[00:57:21] 你也可以選擇現成的 這邊是做可愛的 什麼Y2K貼紙\n[00:57:26] 後來我就點這裡 什麼意思 這一張圖\n[00:57:30] 把它變成Y2K貼紙效果 來送出去 那剛剛都做完了\n[00:57:35] 泡泡動畫做好了 所以這個範例是給他一段話\n[00:57:40] 做成GIF動畫 記得加這句\n[00:57:44] OK嗎 這樣就很流暢 循環就是頭尾會相接\n[00:57:49] 一般有時候我們在做動畫的時候 如果沒加那就是怎樣 播到這裡\n[00:57:53] 然後又從頭來 這樣看起來就會有點頭尾相接\n[00:57:57] 就比較流暢一點點 來這裡 那第二個這個呢 再需要一點時間\n[00:58:01] 我是給他一張圖 指定動畫 來老師換你了 出來了\n[00:58:05] 可愛的不得了 下臺一下\n[00:58:09] 來 老師完成 幫我打6 謝謝\n[00:58:24] 而你的沒動畫 有啦有啦\n[00:58:30] 我再切個賬號免費版也有啦 我再切個免費版的賬號\n[00:58:37] 切換到這裡來\n[00:58:44] 這裡圖像 免費版沒動畫\n[00:58:48] 沒錯沒錯 免費版沒動畫\n[00:58:52] 老師你可以試著用提示子 跟他溝通看看 好不好\n[00:58:56] 有沒有效果 來試做一個看看 來\n[00:59:00] 直接把鋼鏈段提示丟給他\n[00:59:04] 免費版沒有動畫效果 這邊也讓他再做一次\n[00:59:10] 果然不行\n[00:59:17] 免費版他不支援做GIF動畫 不行\n[00:59:21] 確定不行 確定不行 確定不行 兩個動作上比對就清楚了\n[00:59:31] 來老師 我們先插播去AI studio裡面去來不好意思老師在上面這裡我連結放在這裡Google AI studio裡面去來,不好意思,老師在上面這裡,我連結放在這裡Google AI studio\n[00:59:47] 來,我把它變成標題好了 來,連結我給你哦\n[00:59:52] 這裡可以做什麼事情 我現在用免費本招連過來好了\n[00:59:56] 這樣比較一致 老師幫我開個興奮頁 我們去Google AI studio裡面\n[01:00:00] 那個地方才有辦法提升8k 他的廣告說他可以提升8k\n[01:00:06] 但是在Gamline不可以 Gamline沒有那功能\n[01:00:10] 來我現在免費版商號貼過來 我也來做看看\n[01:00:15] 來老師這網址連過來 幫我打個7好謝謝\n[01:00:19] Google AI Studio\n[01:00:25] 這個賬號我也沒用過 直接就skip跳過就好了\n[01:00:30] 好 問什麼都同意了 好不好 謝謝 第一次進來就長這樣\n[01:00:35] 來 老師好 這裡幫我打個打個7喔\n[01:00:41] 第一次進來需要授權 問什麼都同意了 Narro Verena 3提升為8K品質在這裡才有效\n[01:01:03] 等下 這個是AI studio 那這個地方有些可以什麼配中文語音\n[01:01:10] 這裡功能有點多 那我們就只針對這個部分來跟老師做介紹\n[01:01:15] Google AI studio 美國AI講中文常常不太道理\n[01:01:21] 我12月10號Muse AI 我當他做第一個動畫影片\n[01:01:26] 他講中文就是不敢擰教 做三四個以後 突然我就教他修正\n[01:01:31] 就做好了 就比他道地了 Google flow有沒有修正\n[01:01:36] 有 要選比較好的模型 也修正了 講的差不多了\n[01:01:43] 來老師看我這邊 首先預設 叫做Gymna Hydrogen\n[01:01:47] 就是跟你對話 你問他事情 那回答你 那我這邊先點一下\n[01:01:52] 老師看一下 老師仔細看 第一次開起來的時候\n[01:01:56] 他是叫對話模式 請老師點右上角 這地方叫功能切換\n[01:02:01] 我不是要跟你對話 我是要調用你的nano banana 3 所以點進來\n[01:02:05] 你看一下這裡功能有點多就做聲音的音樂的Agent的這個GEMLive的image video\n[01:02:17] 有看到嗎 我們等一下切換到這裡來 當你切換到這裡來的時候呢\n[01:02:23] 再來選 那切換到影像這邊來選什麼 Nano banana 3 看見嗎\n[01:02:28] 這邊有2.1的 當然是.3 那功能就切到這裡來了\n[01:02:33] 這時候切換 他的共同切換就在這裡 來你再試一下\n[01:02:37] 我點開來 如果你要做影片 就video 做聲音\n[01:02:41] 做聲音可以在這裡 這裡呢 講話聲音就會比較道地\n[01:02:45] Google flow講中話 中話聲音 不過就後製作了\n[01:02:49] 這裡只負責聲音輸出而已 後製作我覺得越來越麻煩\n[01:02:53] 現在我們越來越想自動化 來老師\n[01:02:57] 我關閉看一下 點這裡請你點image 然後再點 Nano, Plano,三星,七萬到這裡來\n[01:03:07] 完成幫我打個8 你瞭解了 第一個進到Google AI Studio\n[01:03:11] 不過免費版可不可以到那個8K 我倒沒事 我這個賬號是免費版的\n[01:03:16] 我想就來試試看看 沒問題\n[01:03:28] 不用這裡\n[01:03:33] 這裡要升級是吧 等一下我試看看好了 那這裡我清明上用圖\n[01:03:38] 老師可以把這段丟給他 有點長哦 我來做看看\n[01:03:42] 這裡建議沒有再改的 也不建議各位改\n[01:03:46] 我先送出去看看哦 調用 那你這\n[01:03:51] 控制車點這裡把他送出去看看 果然免費版這裡是不行\n[01:03:56] 可以 我拿我付片做一下給你看一下\n[01:04:01] 所以他廣告只講一半 沒有全部講完 廣告說跟你講是這個AI studio是這樣\n[01:04:07] 這個AI studio也很新 所以沒有機會\n[01:04:12] 等我看我表演好了 你也知道一下\n[01:04:16] 今天他廣告說有8K 8K 來看我做一次\n[01:04:20] 謝謝 1.2這個切換到Imagine\n[01:04:24] 這裡Nano Banana 3 你看見嗎 接下來我請他畫清明上路圖\n[01:04:28] 等我一下 沒完你大概知道一下\n[01:04:33] 然後我送出去 送出去這個 一切換模型\n[01:04:39] 二貼明理清明上路圖 三把它送出去 按Ctrl Run\n[01:04:43] Ctrl Enter也可以 我先把它送出去 我這是有付費版的賬號\n[01:04:48] 等我給你看 這邊可以提升4K 8K怎麼做\n[01:04:52] 8K意思就是說可以輸出大海報了\n[01:05:00] 等他一下他畫他的那我們也別閒著媽媽老師等下我給你介紹一下\n[01:05:09] 他裡面還有個功能 可以塗層做分解 我在YouTube\n[01:05:13] 看好多人的Nano Blender 3 沒有人示範\n[01:05:18] 大家可能都是拿新功能 然後讓AI製作動畫的教學影片\n[01:05:22] 我現在帶你進去 真的實操 來在哪裡呢\n[01:05:27] 我要用免費蘭進來 馬普老師幫我開到Google flow來\n[01:05:31] Google flow是Google做影片了\n[01:05:36] 我之前大概大半年都在玩這個 來馬普老師先點進來\n[01:05:40] 那點進來以後 第一次會有授權條款 你問什麼都要同意\n[01:05:44] 謝謝 Google flow 來我網址先給你 等會我來這邊做一下給你看\n[01:05:49] 他的新功能 有些功能藏在這裡 像剛剛的8K是藏在Google AI Studio\n[01:05:56] 老師先把我開到Google flow去\n[01:06:00] 謝謝 我們再來看這點結果 我先等你一下\n[01:06:04] 我看過很多人YouTube都是 看著Google上冊廣告片\n[01:06:10] 直接請AI做講解動畫 都沒有看到實操的畫面\n[01:06:15] 我看到好幾個 沒有人介紹這個 大家現在都讓AI去做動畫\n[01:06:20] 講解動畫了 所以他呢 你給他一頓文案 他就自己去解讀 自己把畫面自己想辦法湊出來\n[01:06:25] 畫面都不是真的 畫面也都錯 講解的原理對\n[01:06:31] 可是畫面都不對 因為他沒有開啟Google Flow\n[01:06:35] 見面都不對的\n[01:06:49] 這裡ASDU的沒有在換繁迪中文的啦\n[01:06:53] 那地方ASDU一般是給開發者用的 那也不建議各位用Google翻譯\n[01:07:00] Google翻譯有時候會 假設這個平臺沒有提供中文界面\n[01:07:05] 你用Google翻譯命令會錯亂 老是要有個好習慣 你沒看到我在開始給你看一下\n[01:07:14] 我先把這做完了 老是看一下 這清明上圖畫出來了 來看這裡哦\n[01:07:19] 這邊一個公移過來移過來才會看到upscale 這個地方才有8k\n[01:07:26] 這裡才有 當我再點下去upscale就提升解析度\n[01:07:30] 這裡才有8k 他的廣告寫是寫在這裡\n[01:07:34] 你在網上看到沒有人在示範這段大家都用講的 為什麼用講的\n[01:07:38] 那都AI做的 Google發表的影片丟給AI把文稿整理出來\n[01:07:43] AI自動做成動畫講解影片 然後就開始他就開始畫面\n[01:07:47] 沒有看到開到這裡來的 比較少 大部分都沒有\n[01:07:52] 我就不點了 那有什麼不一樣 我這邊做現場給大家看一下\n[01:07:56] 在作品區清明上額圖 這個很大 這個就是8K的\n[01:08:01] 我把它下載下來 那這是2K的 我特別跟你講\n[01:08:06] 這誰做的 AI studio做出來的 來我們來看一下\n[01:08:10] 現在比對一下 讓你知道一下 我還沒下來\n[01:08:17] 下來了 我把這兩張圖丟到這裡來做比對\n[01:08:22] 等我一下 2K的品質\n[01:08:26] 一般這種圖 這裡跟老師報告一下\n[01:08:30] 在電腦世界圖形有兩國 點陣圖\n[01:08:34] 向量圖 點陣圖就是\n[01:08:39] 每張圖就用一點一點去算 向量圖是數學運算\n[01:08:43] 向量圖最大優點是怎樣 無限放大 都非常清新\n[01:08:47] 因為他用數學公式運算 那點正圖呢 就看什麼\n[01:08:51] 這張圖解析度哦 如果這圖形很小 放大會很慘 這張圖也不差啦\n[01:08:55] 2K 2K哦 來這放大\n[01:08:59] 我們來看一下 還是不錯啦 不過放大到這裡\n[01:09:04] 已經開始有點 細緻度比較差了 我放到最大\n[01:09:08] 你看這人物在這裡 這是2K的品質哦 來再看一下這張圖4k的8k的8k的\n[01:09:22] 還是很贊哦\n[01:09:26] 他可以到這個可以到這裡哦 人物到這裡來 我應該兩個圖開給你看\n[01:09:31] 開同個地點給你看一下 2k跟8k的\n[01:09:38] 差不多一樣大小會比較來 這張圖在\n[01:09:44] 這個是8K的 這個是\n[01:09:49] 2K的\n[01:09:53] 拉中間一點,來看一下 這張是8K的\n[01:09:57] 這一張是 2K的\n[01:10:01] 有看到差別了嗎 我再拉大一點點給你看\n[01:10:06] 這是2K 拉成這樣,這是我的圖是8K的\n[01:10:10] 再看一下8K 我再希望到2K 你來看一下\n[01:10:14] 印出來就不一樣 所以在AI studio在圖畫完的時候就可以在那邊來做輸出\n[01:10:20] 好來 我們來看看Google flow 我們老師 接下來我們來看那個\n[01:10:26] 這條一張好玩的貓胚物 我把那素材先丟上去\n[01:10:32] 作品去 貓胚物圖在這裡 等一下\n[01:10:36] 來 我們先來看Google flow 看到這裡來 看好了嗎\n[01:10:40] 沒有看到Imager的地方當然沒有 你要切過去才有\n[01:10:45] 我再切一次 我在切一次 我在切一次 我在切一次\n[01:10:49] 我在切一次 進來了以後\n[01:10:55] 預設是跟你對話 要點哪裡\n[01:10:59] 1點這裡 這邊就可以切換了\n[01:11:04] 預設是跟你對話模式 預設模式是一般的\n[01:11:09] 這邊可以切換各種模式 預設是這個\n[01:11:13] 好像是Hydrogin 這個預設進來\n[01:11:17] 這裡是模板的切換 你要點下去 這邊是做類別\n[01:11:21] 你就知道一下 這邊很多 圖片這裡 影片這裡\n[01:11:25] 要選這個 當你點到這個以後呢 下面模型\n[01:11:29] 有Nano Banana 3 Manabana 2.1 還沒完 舊的模型這裡\n[01:11:33] 全部都有 歷史經典模型都有 那這個呢\n[01:11:37] 在JOMNIGHT 現在只看到這個而已其他沒得選了但是在這裡所有模型都還保留著有懂嗎?當我點這裡才會切換到這裡來接下來就下命令了就下命令了\n[01:11:48] 好,那我們接下來看圖的分解 老師 這裡好了,來第1個\n[01:11:53] 幫我點新專案\n[01:11:58] 進到這裡來,幫我打個2好了,謝謝\n[01:12:04] 等我們要分解完,再來休息一下 我幫我打個2哦\n[01:12:08] 進到這裡來 Google Flow\n[01:12:12] 免費版一天可以做5個影片 或者說上一些影片課程\n[01:12:20] 都用大陸 有些老師對聽到大陸 有點心理不舒服 那國內的威力導演\n[01:12:25] 他裡面的模型都用大陸的 國產的一個AI影片平臺叫MoonNet\n[01:12:32] 他也用了很多大陸的引擎模型 我說實話\n[01:12:37] 國內沒有 現在沒有人在生產AI的模型 做影片的模型\n[01:12:41] 都大陸的 美國的 其中大陸最受歡迎\n[01:12:45] 所以呢 這些都臺灣廠商 裡面都大陸的\n[01:12:50] Google的這個模型在裡面\n[01:12:54] 沒有一個臺灣開發的 一個都沒有 一個都沒有\n[01:12:58] 他們只是把做影片的 做成一個\n[01:13:02] 有些像技能的概念 把它優化 但是主要生影片模型\n[01:13:07] 都是大陸跟美國 那美國模型 稍微弱了一點\n[01:13:12] 所以他們也很高興 能夠接上大陸模型 這樣做出來影片 才會高品質\n[01:13:16] 來我們拉回來了 開始咯 到這裡來 麻煩各位老師\n[01:13:20] 幫我點工具展開來 工具 工具展開來\n[01:13:24] 就會看到這兩個 把圖層分解\n[01:13:29] 是這個傢伙啦 Imagic straight 那變得像樣圖\n[01:13:34] 是這個啦 他們都是使用nanobalina的核心 但是在Google的Jumline裡面\n[01:13:39] 沒有 所以不是在Jumline裡面調用的\n[01:13:43] 來我們先來看這個 這個imagine straight istrade就是取出的意思啦\n[01:13:48] OK來看我 來看我 所以我剛進到Google號點哪一個\n[01:13:52] 工具我點開來 來點開來以後老師看一下\n[01:14:01] 把你的照片給他 請他幫你做解構\n[01:14:05] 這次的分解跟剛剛那個不一樣來老師先看當我把點上上傳的時候我就把剛剛的來淘宇南卷拿這圖來做好了就這個\n[01:14:16] 你選剛剛的圖,你自己圖片可以 上去給他,他現在就有點忙了\n[01:14:21] 要做解構 老師\n[01:14:27] 來,等一下,看我這邊 他現在很忙 他在做分解\n[01:14:31] 所以納路本尼亞上市新公園\n[01:14:35] 其實部分是藏在別的地方 它並不是全部在\n[01:14:39] Google的Gemline裡面可以處理掉 那我們來看一下 它在做什麼\n[01:14:43] 你看一下 它在分解塗層 Layer就塗層了\n[01:14:47] Folkshop人家公司最強什麼 它最早開發出塗層的概念\n[01:14:52] 塗層就是物件一層一層的 我只改這裡 其他地方都不會動到\n[01:14:56] 所以納路本尼亞經過了多年 AI多年的努力\n[01:15:00] 現在終於走到這一步了 我可以做精準的修改\n[01:15:04] 那在Foloshap在 十幾二十年前 他就有圖層的概念\n[01:15:08] 後來別家軟體才慢慢跟上 所以前不是以前\n[01:15:12] 所有設計科系 大家都要學Foloshap 全世界都一樣\n[01:15:16] 就大眾院校都買授權 那修圖Foloshap很難\n[01:15:21] 學校要花很多錢 那各工廠號也都要花很多錢去買\n[01:15:25] 而Foloshap股價跌得很兇 跌得超過六成 不是因為AI出來\n[01:15:31] 早在之前Canva就出來 他就很慘 現在又更慘了一點 大家發現\n[01:15:36] 我不用學那麼辛苦 不用買那麼貴軟件\n[01:15:40] 不用花那麼 老師看一下 就是你看 電視的廣告片 無成分解開來了\n[01:15:45] 來這邊我再做一次 進到Google Foreline\n[01:15:51] 等下我身邊下課一下 Google Foreline 開起來\n[01:15:55] 一開起來點哪一個 細節大家說 工具展開來\n[01:15:59] 看見嗎 選哪一個 圖層解構在這裡 電視廣告是在這裡的\n[01:16:04] 沒有在車裡的 車裡沒有了 進來以後呢\n[01:16:08] 下來做什麼 把你的圖片給他 他就幫你做圖層的分解\n[01:16:12] 聽懂嗎 好就再選鋼鏈樣圖就好了 來老師\n[01:16:17] 你把他送出去 我們順便要下課個五分鐘 我們待會再繼續\n[01:16:21] 下課不回答問題 不然大家都不敢離開\n[01:16:25] 就有點麻煩 我設一下時間 下課個五分鐘\n[01:16:29] 你把他送出去\n[01:16:36] 帶去休息\n[01:17:01] Music\n[01:17:16] Thank you.\n[01:21:39] 哈嘍老師回來了嗎 我們要再繼續哦\n[01:21:43] 你看那個Google上市的時候發表說\n[01:21:47] 給你很炫的效果是這個啦 你覺得很神奇\n[01:21:53] 手指頭在下面這裡可以托放哦 那這邊呢\n[01:21:57] 你看一下這個 你看拉開來\n[01:22:01] 這個2D view 平面的 那我們喜歡什麼分解的\n[01:22:05] Explode 來老師\n[01:22:12] 現在再體驗一下 感受一下這種立體分解的困\n[01:22:16] 以前那些教科書 要把一個東西做分解 我很麻煩\n[01:22:20] 要花好大力氣 到不想做效果 現在讓分解來\n[01:22:24] 你先拉看看 就在這邊拖一下 那是2D的平面的 平面不好看\n[01:22:29] 這個啦 現在下面拖拉 那這個先拖拉一下\n[01:22:33] 你先旋轉看看 來先體驗一下 它的廣告就是藏在這個Google floor裡面調用是nano planet上的功能\n[01:22:44] 但是是在這裡 在我們在Chemline沒有看到這功能\n[01:22:49] 沒有\n[01:23:00] 我等你拖一下 應該都分解開來了\n[01:23:06] 免費版沒有是吧 來我試看看 工具裡面\n[01:23:13] 哦果然這裡沒有\n[01:23:18] 我看一下我的工具 等一下等一下 這裡社群範本\n[01:23:25] 有 老師來\n[01:23:29] 免費版在哪裡 點工具裡面的範本\n[01:23:33] 請你從這裡選 來這個賬號是免費版的 看我做看我做 再一次點開來\n[01:23:39] 點開的時候就給你 叫你給他一張圖了\n[01:23:44] 免費版有 Upload看見嗎\n[01:23:49] 這裡 那Google後這我們就不提了 我直接上傳 上傳剛剛的那個\n[01:23:55] 這還是這隻藍雀就好了 這個同一張圖好了\n[01:23:59] 什麼圖片都可以我換一個換一個換這一張免費版有無法旋轉只能前後有\n[01:24:12] 哦 哦 解鎖\n[01:24:17] 轉換SVG 果然不行\n[01:24:23] 算是不要 不行不行 他的AI Studio是這樣\n[01:24:27] 所以廣告講是給副主板使用的 來來那我接著往下提好了\n[01:24:32] 我來看我這邊 老師你看一下 當我點這個藍雀在這裡 有看到嗎\n[01:24:36] 順便看我提完 點開來以後呢 點這裡哦 電腦世界都是這樣\n[01:24:40] 點哪裡改哪裡 我可以個別移動它呢 你看見嗎\n[01:24:45] 這個 我是可以調整的 我是可以調整的\n[01:24:50] 我是可以調整的 再來 那這裡有個按鈕是可以下載\n[01:24:54] 是下載這個藍雀 我把下載下來\n[01:24:59] 下載下來 那當然你要知道透明背景是PNG\n[01:25:03] 所以他廣告的時候 這些很重要的功能多少付費班才有 來那我把PowerPoint開起來\n[01:25:09] 這是我們簡報檔 而那PNG我們在PowerPoint開起來的時候\n[01:25:13] 第一件事情假設我在簡報 或者網站需要一個\n[01:25:18] 藍卻圖來看一下 我把圖加進來 這是有背景的\n[01:25:22] 那透明背景的好處 當我插入圖片那瞬間\n[01:25:26] 插入裝飾剛做完的 這裡在這裡 下來背景就是這樣的\n[01:25:32] 這個 來我再換個背景\n[01:25:36] 當它背景是這個色 這是PNG最大優點 背景是透明的\n[01:25:41] 不管換什麼顏色 乾乾淨 這怎麼辦 這地方\n[01:25:46] 如果在這我們就是偷雞摸狗了\n[01:25:50] 就把它擺到下面來就看不見了 老師有看見嗎 這裡左右給它翻轉好了\n[01:25:55] 圖片在常用這裡 所以我先給它翻轉一下\n[01:25:59] 翻轉在 我也是要找一下功能 旋轉左右\n[01:26:04] 也許就把這兩個\n[01:26:08] 留下來也不是不行 能看見嗎 所以這是PNG最大優點\n[01:26:14] 我可以從圖片裡面 把它解構開來 然後不管套到哪裡\n[01:26:18] 也是PNG最大優點 那我們再看向量的概念\n[01:26:26] 手機板 當然有手機板我就沒測因為這個功能 Google flow沒有這些工具來再看另外一個謝謝我再回上一層所以這兩個功能\n[01:26:37] 完成就改完了 所以在這裡 第一個 怎麼可以旋轉\n[01:26:41] 第二個 可以點的他 我是可以調位置的 點到他\n[01:26:45] 點到誰改誰 OK嗎 接下來 左邊這邊可以下載\n[01:26:50] 個別的物件 分解開來了 好來 接下來回上一個\n[01:26:54] 我們換另外一個功能 輸出SVG 那我就直接做了\n[01:27:00] 如果沒看到 麻煩老師點範本的地方\n[01:27:04] 這個Google Flow裡面 藏了一大堆的功能 我上課我也都沒教過\n[01:27:08] 有些我也沒玩過 那我現在點這個\n[01:27:14] SVG 剛跟老師報告一下 老師謝謝你衝上\n[01:27:18] 向量圖 向量圖最大的優點就是 放大100倍品質一樣\n[01:27:24] 一般拍的手機拍的 照片不行放大就不行了\n[01:27:28] 所以以前在Challet GPT 或者是那個什麼 Gmailer做了海報讀很棒\n[01:27:33] 你去給外面印刷社 然後跟人家你這個AI做的不行\n[01:27:37] 不是他騙你是真的不行 因為解析度不夠\n[01:27:41] 所以剛在AI Studio 我們可以提升解析度 第一個 第二個如果你把它轉成向量\n[01:27:47] 放再大都沒問題 那向量呢 SVG\n[01:27:52] 他是用數學運算的 來我們來做 所以這邊跟\n[01:27:56] 在範本的地方 那我本來這裡 Google flow這兩個\n[01:28:01] 一個是圖層 一個是這個 來開起來\n[01:28:08] 那等下我們再回到那個 去我們哪去\n[01:28:15] 當然給他圖片 對不對 所以這左邊這邊看得很清楚的\n[01:28:20] Add image Layer 我就給他一個圖片進來\n[01:28:24] 這裡 我給他一個圖片\n[01:28:33] 圖片在這裡等我一下下\n[01:28:41] 我給他一個圖片 那上傳\n[01:28:45] 規則的這個 編輯 好 我來看一下我先給他一個圖片上傳的項目上傳檔案我給他這個圖好了就剛剛我們做的這個給他\n[01:29:12] 哦再新增進來 哦這我之前做的\n[01:29:17] 辦在這裡了 來老師我剛剛是點\n[01:29:21] image在這個地方 這裡 等你一下\n[01:29:26] 點這個image可以把圖片叫進來 先等我一下\n[01:29:33] 我點完成 點完成 現在再點這裡進來\n[01:29:38] 這邊是可以去調品質\n[01:29:44] 它現在做轉換 這邊有色調可以調 這裡\n[01:29:49] 那點完成 輸出再點開來\n[01:29:53] 下載\n[01:29:57] 而這圖片不是不是在這裡 點開來是在這個地方\n[01:30:04] 還不夠熟悉 這裡可以輸出那個\n[01:30:09] 像樣的圖形 他的輸出在我看看\n[01:30:15] Self to Gallery 有點小忘記了\n[01:30:23] 沒看到了\n[01:30:28] 展開來 這地方是把它做成像樣圖片\n[01:30:40] 然後可以做結構 完成完 完成到這裡\n[01:30:45] 不好意思 我可以看一下 這是GIF的\n[01:30:50] 這裡下載 不可以給他這個GIF\n[01:30:54] 剛剛的圖片的 我剛給他這張圖不好 點錯了再一個\n[01:30:58] 再點工具裡面的範本 來再切到這\n[01:31:02] SVG的再開個新的 剛給他那張圖是動畫圖\n[01:31:06] 不可以給他那種GIF 我再開個image給他 難怪我覺得怪怪的\n[01:31:11] 好 來新增 我現在選那個\n[01:31:17] 比較早期的這個 JVG的 剛選的是GIF 不小心選上那張圖\n[01:31:21] 難怪他連做都不太想做 選錯了\n[01:31:35] 他拜在一起把鋼的刪掉\n[01:31:52] 我希望找不到地方在哪裡\n[01:32:03] 等一下老師 我們等一下再看沒關係 這結論我做過\n[01:32:07] 之前我做過 所以我這邊倒是有弄弄過\n[01:32:11] 現在這邊倒是沒有成功 來我等一下\n[01:32:15] 我回到之前專案來 回到聳夜來\n[01:32:19] 等我一下 看一下這個 之前的做的是在哪一個\n[01:32:28] 老師你看一下這個 這是可以解構下來的下載下來\n[01:32:32] 這之前的檔案 這分解過後以後成功就像像在這裡\n[01:32:38] 這是圖形結構的 那這張圖\n[01:32:46] 這當初SVG處理過的 把變成向量的\n[01:32:50] 那這個圖下載下來\n[01:32:55] 下載不是下載收藏 點過來的時候\n[01:33:01] 看一下 這是一般照片可以下載SVG的\n[01:33:06] 這個下載下來SVG 點開來的時候在這裡沒有了\n[01:33:11] 要收回去等你完成解構完 他把它隔開來\n[01:33:15] 然後圖在這裡人物在這裡 這都可以移動 你看一樣是物件的概念\n[01:33:20] 可以放大縮短 因為他把變成向量 所以就最大優點是\n[01:33:25] 輸出比較沒問題 這地方那下載SVG就要點這裡下載了\n[01:33:31] 點開來在這裡了 圖後來是這一顆\n[01:33:35] 老師大概知道一下這個 這一顆\n[01:33:42] 在這裡下載點進來下載 他躲在這裡\n[01:33:48] 好來 那有些老師也不能操作 我們再回到JOM LAL去看一個有趣的\n[01:33:52] 來來,麻煩老師再回到這裡來 幫我下載一下作品區這個毛胚烏\n[01:33:56] 幫我把這張圖 選到去,那張圖也是橘牌,我選錯了\n[01:34:02] 來,保老師幫我下載一下這張圖毛胚烏 這張幫我下載一下\n[01:34:08] 我們再看一下有趣的JOM LAL的功能 Nano Plainer 3\n[01:34:13] 我剛剛選錯了 我再換一個\n[01:34:17] 老師好了,幫我打1,謝謝我再回到這個編輯的功能工具裡面的範本\n[01:34:26] 我在這邊再點點看 再換一張圖\n[01:34:34] 這之前做沙發這都可以移動 來老師看一下 電視廣告就像這樣\n[01:34:38] 這我之前做的 他很厲害 你看一下\n[01:34:42] 我燈一動的時候光跟著動 老師電視廣告是講這個\n[01:34:49] 當它來移動的時候 光你會跟著移動 這個是隻有在這裡才有\n[01:34:54] 電視廣告是廣告這一段 我給他一張圖\n[01:34:58] 本來是靜態的圖片 它變成像量 就可以變成這效果\n[01:35:02] 下載的SV區 印刷更沒問題了\n[01:35:06] 好來 那我們再回到老師一般可以弄 這是在Google Flow裡面 SV區的Editor\n[01:35:10] 我操作還是不夠熟 那接下來我們再回到這個\n[01:35:16] 來看一下 再開個新對話 來老師看一下 我把那張圖給他\n[01:35:21] 剛剛的毛培我給他 好\n[01:35:26] 毛培我們來看一下這張圖 這圖沒有什麼 沒有什麼特別\n[01:35:30] 我想請他幫我做裝潢 我們來看看他的細緻度\n[01:35:34] 一般你請AI 如果是以前 比如早期的AI工具\n[01:35:40] 你給他裝潢 可能他會幫你把結構改了 結構改了那就不是你家\n[01:35:45] 不可能這樣 結構不能改 那我們來簡報跟他\n[01:35:50] 來直接來跟他說 等我一下\n[01:35:54] 等我先看一下 那因為我有付費了 所以這裡還是要切換成\n[01:35:59] 圖像功能 好 我說話咯\n[01:36:03] 請將這一張毛胚屋\n[01:36:07] 幫我做裝潢 請你幫我做五張\n[01:36:11] 完全不同風格的設計 來\n[01:36:18] 毛胚物幫我做裝潢 哈嘍不用\n[01:36:23] 把他送出去\n[01:36:28] 做五張完全不同風格的\n[01:36:36] 他現在規劃 參考這個毛胚物在做這些\n[01:36:40] 我覺得現在這個AI真的都好厲害 那模型我預售只用這個Hydro群就是一般就可以有那如果是付費版的話其實切換到這裡來可能更好一點你哦我現在都一般的\n[01:36:57] 我做這種圖其實我覺得還好啦\n[01:37:01] 老師 如果你是免費版 至少幫我做一張好不好\n[01:37:05] 做個兩張好了 試看看 我怕你額度不夠 做五張天不夠\n[01:37:10] 老師好幫我打二哦 你送去把命令送去幫我打二 這樣我們還要再加點別的\n[01:37:16] 冒出來了\n[01:37:25] 冒出來了\n[01:37:35] 結構都一樣\n[01:37:39] 結構都一樣\n[01:37:44] 老師好\n[01:37:50] 幫我打三 我等你一下 我不曉得緬背板 可以做幾張圖\n[01:37:54] 這個東西有時候 它沒有到那麼 那你可以指定風格 老師\n[01:37:58] 我就是要地中海風格 藍白的 我再加一張 再幫我做一張\n[01:38:04] 地中海藍白風格的 你可以指定\n[01:38:10] 他還沒做完\n[01:38:14] 還在跑 下面給我叫說明\n[01:38:18] 說明還沒跑完 要等到跑完才能做下一個\n[01:38:24] 還沒跑完 老師怎麼看有沒有跑完\n[01:38:31] 看這裡 如果是這個正方形 就表示他還在工作中\n[01:38:36] 所以這個mini我送不出去 免費版可以做幾張\n[01:38:40] 我不清楚 還真打不出來\n[01:38:44] 我這跑完再讓他送出去一張\n[01:38:49] 那如果免費版做完 換賬號 AI時代來臨要多一點Google賬號\n[01:38:56] 你看他查明老師很棒的優秀 你看每次點賬號出來都一堆\n[01:39:01] 對啊 我也一堆 沒鬧到夠人了\n[01:39:05] 別鬧了好不好 地裝還風格出來了 結構都一樣\n[01:39:10] 免費版有五張 謝謝 來 老師來看我再繼續操作 我來點修改加沙發要什麼\n[01:39:16] 加個綠色的植栽來 換我這邊我點編輯圖出來後你的圖可以讓他編他做圖可以編 來 我點開來\n[01:39:27] 我寫一張來編好了 好\n[01:39:31] 來 我點這張編輯 看一下 要加描述 來 老師看我這邊\n[01:39:35] 還記得左邊這一顆吧 點下去呢 用講話的\n[01:39:40] 沙發上坐著 一隻 肥肥胖胖的波士貓\n[01:39:46] 沙發上要坐著一隻肥肥胖胖的波士貓\n[01:39:51] 還沒完 地毯上有一隻可愛的一零一鍾狗\n[01:39:56] 面對著鏡頭 再來\n[01:40:03] 左邊 要加什麼了\n[01:40:12] 算了 先這樣就好了 我們先我來送出去了 哇\n[01:40:18] 站站來來來面對鏡頭\n[01:40:30] 沙發上有一隻胖胖的波士貓 地臺也是101中狗 再跟老師報告一下\n[01:40:38] 他強調是精準修圖 如果是以前畫環的時候\n[01:40:42] 第二張房子可能就跟原來不一樣了 101中國出來了\n[01:40:47] 肥肥胖胖的波斯帽也出來 完全其他地方完全沒有動\n[01:40:51] 弄得好好的 當然應該把它下載一下\n[01:40:55] 然後再回上一層復原下 這一張我也下載一下\n[01:41:00] 兩張才可以比對 就發現這樣 這樣直接看就好了\n[01:41:04] 除了那兩個增加以外 再跟你報告一下\n[01:41:08] 以前AI這種動作都必須重化 重化有些地方就會走位了\n[01:41:15] 各位看一下嗎 完全都一樣 而且很刺然 你不覺得這兩張圖\n[01:41:23] 老師有看懂嗎 所以下次你又買新房子的話\n[01:41:28] 或是舊家裡拍一張 請他給你十個建議\n[01:41:32] 你喜歡的風格跟他講 我要日式簡約的 我要地中海的 我要宮廷的 我要鄉村的\n[01:41:37] 你只講完 叫他一起做完給你參考 對 那跟社稷談完 就省錢了\n[01:41:43] 家裡可以改一個重新的狀態 很強\n[01:41:50] 他強調 精準修圖 那我看看六大特色 我們什麼還沒提到的\n[01:41:54] 等我一下 簡報準備一堆的\n[01:41:58] 很多都沒開 我常常都這樣 因為上個時間有限\n[01:42:02] 打字就可以修改了 你看一下 我把那簡報開起來 跟老師快速再回應一下\n[01:42:07] 好\n[01:42:11] 這簡報我覺得要寫來蠻多的 來看一下 這影片如果師傅老師有空\n[01:42:17] 其實我建議也可以去看一下 這個簡報 還下來播放嗎\n[01:42:22] OK 你看一下 好 原圖之改悲聲\n[01:42:26] 你跟他說就好了 很快就改完了 接下來 剛剛沒有做\n[01:42:31] 這很厲害 他強調什麼 角色一致性\n[01:42:36] 角色一致性 也就是我給他一個角色\n[01:42:40] 假設你要做連環漫畫 他最怕什麼 角色會來走位的\n[01:42:45] 有聽到嗎 或者給你加其他東西 你看從頭貓面從頭到頭都同一個\n[01:42:49] 這個\n[01:42:55] 那重畫以前重畫會把別的地方改掉 現在不會了 那以前是拆邊界\n[01:42:59] 現在是自己來放大縮小 畫的更不要只改一個物件\n[01:43:03] 分解剛我們做過了 現在看起來有感覺點這一顆只改的點哪裡改哪裡可以手機當然也有了那從這裡開始的那這不同風格的\n[01:43:15] 做好一張圖 左邊五牌工具了 修改 最常用是這一顆\n[01:43:20] 那這選取我們剛剛都跟你講過了 自動列出 這他自動判斷的\n[01:43:24] 換成仙人掌 你看這個 原來在這裡 背著換仙人掌\n[01:43:29] 背著換都很順 我再播一下 好歹把這簡報給看一下\n[01:43:33] 我覺得這個人講的不錯 可以修改可以用講話的哦\n[01:43:37] 還可以說 那個仙人長不要什麼 這麼個垃圾桶就把它拿掉\n[01:43:41] 剛剛後面仙人長那個就不見了 也可以用說的\n[01:43:45] 那你看他的翻例啊 原如這個 他把垃圾桶這個藍色這個垃圾桶\n[01:43:50] 跟他講叫他消失 很自然 他修土修得很好\n[01:43:54] 要加什麼東西用講話的 虎斑貓坐過來的啊\n[01:43:59] 多了一個貓 我們剛做的是那個 沒有寫大小\n[01:44:03] 就要再改 更大隻的一些 再來 清除\n[01:44:07] 把那個機車塗掉 塗掉以後呢\n[01:44:11] 他的網格 把你處理的好好的 停車格 再來\n[01:44:15] 換衣服啊 就分解\n[01:44:19] 就直接跟他說就好了 說話就可以了 那如果要精準點 左邊的選取把什麼藍色的T恤換成這個了他可以改再來再來角色一樣你看一下換不同衣服他想要什麼下次再做一些AI劇的時候\n[01:44:33] 我就可以用這個可以控制 人物比較不會變形\n[01:44:37] 改的時候一次只改一個 一次只改一個\n[01:44:42] 這邊給復原 再來哪一個要改\n[01:44:46] 記得後面加一句 哪一個要改改的什麼 後面加一句 其他不要動\n[01:44:52] 不過我們剛其實我沒有下這句 他也做得很好 我說看見\n[01:44:56] 我說AI越來越強 不過他給我們建議 其實那個Google原廠是這樣建議\n[01:45:02] 有時候還是會有什麼loss掉 因為說除了這地方其他都不要動\n[01:45:07] 他就聽懂 就是大家都這樣建 換字換顏色\n[01:45:11] 我們剛剛跟你講是可以換什麼字型的 這個 把12.99換成12點\n[01:45:17] 那這邊是字型換了 可以精準顏色剛跟你說囉 色票\n[01:45:22] 1677萬色 所以每個公司都有他的慣用色 我們在學校一般來說\n[01:45:27] 不用到這裡 重新著色 就是RGB\n[01:45:31] 16777216 指定顏色亮面還可以縮累\n[01:45:37] 還可以再縮累 當然 字體可以改哦\n[01:45:42] 你可以講可愛的原體看上面的標題這哪邊我們看簡報也可以你大概知道一下還可以教改改書法治啊上面的喵咪的這個\n[01:45:54] 你看一下 原來上面衣服是Cloud改成這個\n[01:45:58] 他做的很好 跟他說就好了 這個就是跟他說因為這裡沒個好點\n[01:46:04] 那原圖在這裡透明背景 我們還沒有做透明背景\n[01:46:08] 可以直接輸出透明背景 來我們再做 我再選一個\n[01:46:12] 這個剛好還沒做到 而且容易 來來來 我再來個新對話\n[01:46:17] 我給他這張看他聽懂\n[01:46:22] 不要選他去 這這批句確定 我來確定一下\n[01:46:26] 這裡改成詳細資料 確定一下 這張圖沒錯\n[01:46:30] 是這批句的 可以 我再把它切成\n[01:46:34] 我給他 來說話了\n[01:46:38] 請將這張圖 只保留臺灣南雀\n[01:46:43] 變成透明背景 其他都移除\n[01:46:47] 雲輸入完 記得這裡切換成\n[01:46:51] 這個 你就跟他講透明背景 來交處理了 送出去了 只保留臺灣南雀\n[01:46:59] 其他變成透明背景 其他都移除 你就跟他說話了\n[01:47:03] 你就跟他說話就好了\n[01:47:16] 好了那下載下來有什麼不一樣\n[01:47:20] 來我們再回到簡報去你就懂了\n[01:47:24] 來把剛剛下載下來哦 插入的圖片重裝置剛剛最新鮮的\n[01:47:31] 剛完成了去背用講的他就懂了 因為這種是像樣你看一下多乾淨啊\n[01:47:37] 當我們在簡報不管你改什麼背景 他通通都邊緣漂亮到不行\n[01:47:42] 對 在這裡 在簡報差點\n[01:47:47] 看到這 來來來我們剛提到這裡 好來再繼續播一下\n[01:47:52] 就剛那句話而已 把馬克杯去杯子留下杯子\n[01:47:57] 這裡講義有 再來 那存檔的時候 只要是透明背景\n[01:48:01] 都是選這種PNG的 如果你選的是JPG\n[01:48:05] 他就幫你補白色背景 踢掉掉 圖形格式\n[01:48:09] 在電腦的圖形世界 一般主要是分這兩格 PNG才具備透明的圖\n[01:48:14] 如果你存檔的時候 給他選JPG 透明背景又沒有了\n[01:48:19] 來我們繼續把簡報瞄一下 可以做吉祥物 真可愛\n[01:48:23] 你給他一張圖 他這邊 他裡面的一些剛剛的範本裡面\n[01:48:27] 有這種的 可愛貼紙 就幫你加白色描邊\n[01:48:32] 我再來一個好了 再來一個\n[01:48:36] 點加 還是剛剛那個藍雀\n[01:48:40] 不可以選到JPG 就這一筆句了\n[01:48:44] 好 點這裡切碗成這個 那那個範本在哪裡\n[01:48:48] 有個白色描邊是在設計嗎\n[01:48:52] 我找一下 想要找東西真麻煩\n[01:48:59] 是屬於 這好多\n[01:49:04] 那效果在哪裡 重設樣式\n[01:49:12] 老師如果看到再給我提一下\n[01:49:18] 我從這檔來看開看看好了 會不會更快一點\n[01:49:23] 我這圖也感覺不是到\n[01:49:27] 網格構圖\n[01:49:32] 過格構圖 礦域貼圖\n[01:49:37] 這個好了先拿這個來試 怎麼呼叫他 Read the breakingOK嗎打個小老鼠那Read打完就差不多了等我一下我們再看一下這裡可以切換\n[01:49:51] 你看見嗎 不過這樣有點累 來 都會把他刪掉\n[01:49:57] 使用 空一個小老鼠\n[01:50:01] GR ID 在家\n[01:50:08] 這個不一定是加描邊 把他送出去好了 送出去好了 反正讓他去跑\n[01:50:12] 可以再多工 再多我再開個新分頁\n[01:50:16] 本來AI就可以多工啊 再開個 其實你也不用開\n[01:50:20] 你直接在這裡 sorry看我這邊哦 他做他的 其實你點新對話也可以\n[01:50:24] 不一定要開兩個分頁 不然開到後來覺得有點多 剛工作地方在這裡\n[01:50:29] 老實看見嗎 我可以直接點新對話 這樣也行 我再給他剛那個\n[01:50:34] 剛那個這個嘛 JPG的這個 好接下來\n[01:50:39] 這邊再切換成這個風格 我再找一下看看 我上次有看到一個很棒的風格\n[01:50:47] 什麼雕塑這個看起來也很有趣哦 哎 切頭風格\n[01:50:53] 我看一下我記得有一個像做插畫的卡通的\n[01:50:58] 在這裡看這裡好處啊 哎 老師我在點這邊一直換 有印象嗎\n[01:51:04] 算了 我就點這剪貼不好了 哎 這是動畫效果\n[01:51:08] 好了動畫效果 給你動畫效果讓你跑 那剛剛可能做完了在左邊\n[01:51:12] 左邊這裡 這些這些臺灣藍卻資訊圖\n[01:51:18] 他都變成剛剛的breaking 果然是grid的\n[01:51:23] 不是那個這是做GIF的 好來我們簡報 我再繼續往下提一下\n[01:51:28] 哪個風格我不太記得 用講的也可以 把這些去掉周圍加上出白\n[01:51:34] 講話他也聽得懂 我們剛選風格 再往下看\n[01:51:39] 可以換自行 馬克別在這裡\n[01:51:43] 這個一般來說你做網路商品 像PC用\n[01:51:47] 每天一大堆廣告 以前都是7萬人找外面配合的設計師\n[01:51:52] 現在自己都做得到 這有點這四檔有點可怕\n[01:51:57] 那是外面設計師沒工作不會 他如果學壓根的升級\n[01:52:02] 他們有美學素養背景 他們還是做還是不做\n[01:52:06] 對啊 拆圖層 你看到這個拆圖層\n[01:52:10] 他只這樣跟你寫而已我們剛好做過可是他這邊就用講的我們這個要去Google Flow要付費才有這功能看一下角色\n[01:52:22] 看這個我覺得有趣 當你做一隻帽跟他講 他在夜市吃東西 接下來他在辦公室\n[01:52:27] 角色從頭到尾都 這裡 這個老師很好 所以我覺得簡報很棒\n[01:52:32] 然後這隻帽固定角色 你又跟他講 長相衣服還有拿東西\n[01:52:38] 你記得跟他說 有時候沒跟他講 可能就突然幫你換衣服了\n[01:52:42] 如果你把這裡當固定下來 固定下來 他就會照這個規則幫你做\n[01:52:47] 這樣不管在哪個場景 尤其在邊有些四格漫畫\n[01:52:52] 就會很有什麼一致性 我們再繼續 請站\n[01:52:56] 不同風格拍立德的黏土的漫畫的 值得改成何\n[01:53:00] 剛我們做過了 他是重新排\n[01:53:04] 調大小這也說過了 比例來來來 打at可以呼叫\n[01:53:09] 那些範本 黑白風格 3D柔和寫實的\n[01:53:13] 可以套用自己的風格 可以自己改 品牌自行\n[01:53:18] 你可以給他一張圖 請他幫你存那個風格 大家很厲害\n[01:53:22] 解析多少點 官方可以4K到8K的\n[01:53:27] 沒有付費只有到這裡 所以說你不行在這裡 但是必須去\n[01:53:31] Google AI Studio 才有辦法做這個 好來我來看額度用完\n[01:53:36] 告訴你什麼時候才能用 自己做有時候 都會幫你加一些莫名其妙的價格\n[01:53:41] 就跟他說 來來來 最後重點在這裡 好 就這一頁了\n[01:53:45] 先選取哪一個再說要改的 我們剛剛不是有透過選取的功能嗎\n[01:53:50] 變了好幾個圖層 點哪裡再跟他說要做什麼 接下來改哪一個\n[01:53:54] 其他的不要動 可以透過改制社馬克人接近\n[01:53:58] 存背景要跟他講 存成PNG 幫我保留什麼變成透明背景\n[01:54:03] 拆圖層在固定角色 再跟他講一些哪些不要動\n[01:54:08] 這是重點在這裡 一次上臺圖選一個東西 換顏色\n[01:54:12] 好老師\n[01:54:16] 再給老師看一下這個 這是muse\n[01:54:21] 這是muse\n[01:54:26] 這我昨天做什麼 國中英語教學的影片 這是做日全食\n[01:54:31] 用對話就做出來了 你看一下\n[01:54:35] 白天怎麼突然變暗了\n[01:54:41] 那它的時間是一分鐘說說話就做到了\n[01:54:55] 月亮比較近\n[01:54:59] 看起來一樣大 臺灣12月10號才上\n[01:55:05] 今天才第二天而已 那科歐老師如果有空 記得去把這個裝起來玩\n[01:55:11] 它真的太強了 我拿它來做一些影片 還有做牛頓的\n[01:55:15] 牛頓在家 牛頓改變世界 都講講話 我給你看一下過程\n[01:55:19] 從頭到頭都對話 從這裡開始 講到這裡來\n[01:55:23] 那就做出來了 這讓我太驚豔了 已經突破以前\n[01:55:27] 我對那個概念 There was a young man who always asked why\n[01:55:31] Why do things fall down and not up?\n[01:55:35] 蘋果掉下來\n[01:55:39] 不用看那麼細了 老師 明天的影片會在這裡\n[01:55:45] 我平常很少開這個 那你少這個可以進到我的粉絲團\n[01:55:50] 當然這不用付錢\n[01:55:54] 別擔心 這是我們自己的LINE群組 有時候我研習 比如哪一數一招我研習\n[01:55:58] 我會PO在這裡 我自己有半一間付錢 我會PO在這裡\n[01:56:02] 那明天的影片會PO在這個地方 明天影片會po在這裡\n[01:56:07] OK 各位不用我壓力 這裡 今天上完課差不多了\n[01:56:13] 然後把分贊開給你看 就會在這個地方 充許老師玩AI\n[01:56:17] 會在這個地方 明天我就會po在這個地方 那如果老師你方便的話\n[01:56:22] 就少一個這個 這個是賴群組 好了\n[01:56:28] 向那地方我們等一下再看一下 再一分鐘 好吧 向那地方我再試一下\n[01:56:32] 今天上課的過程 明天就影片就出來了\n[01:56:37] 三個小時了 搞不好晚上我有空就弄上去了\n[01:56:41] Muse的字幕是全部同步上去的 沒錯沒錯沒錯 我剛很快拉一下給你看\n[01:56:46] 那個教需要時間\n[01:56:50] Muse開起來的時候 裡面完全沒有講影片功能 我就跟他對話了\n[01:56:55] 講講話 你也可以把你的教材 我試過以後 把國眾教材丟給他\n[01:56:59] 他就幫我做成講解動畫了 最長一分鐘\n[01:57:03] 那如果想做系列動畫 你也可以把你的角色給他\n[01:57:08] 每次介紹英語教學第一集 還是你 也可以做你3D卡通人物\n[01:57:13] 他真的很強 不過明天我們線上課 那個 這個只是簡單入門而已\n[01:57:18] 會做影片 但是不會消息明天還有Codex也要做影片的\n[01:57:22] 這是另外一塊的 好來那我們就進到這裡我再試一下看看\n[01:57:26] 那個Google Flow地方\n[01:57:30] 進到Google Flow來新增專案 在哪裡\n[01:57:34] 剛也試過 免費版道沒有 範本\n[01:57:38] Google Flow這邊藏了一大堆功能 SVG的\n[01:57:42] 解構是這個 相量圖是電腦世界是這個\n[01:57:46] 這是解開了好炫你看看 他本身可以看到一層一層 看這裡看這裡\n[01:57:51] 你看到嗎 貓咪這個個別都可以存下去哦 影片都交了\n[01:57:55] 來我們再看一下這個好了 我再試一下看看\n[01:58:02] SVG在電腦世界就叫向量圖形\n[01:58:07] 在這裡呢 我先點一個完成好了 你看一下這個\n[01:58:11] 我還是覺得這個乾淨 這我那時候在做就覺得很炫 你有看見嗎\n[01:58:15] 他是最神就在這裡 我移動的時候 這光就要可以動 分解東西在這裡\n[01:58:21] 內容就在這裡 我來現在點一個\n[01:58:25] 我完成一下 再進來\n[01:58:34] 還是到這裡來 我給大家一張圖點\n[01:58:38] add image上傳一下\n[01:58:42] 好再點上傳媒體 我的圖片\n[01:58:46] 那確定是JPG的 點這張好了 PNG也可以啦\n[01:58:52] 圖片啊\n[01:58:57] 這裡上傳媒體 左邊點開來 然後再把點新增\n[01:59:13] 這解構怎麼解構 這地板還在這裡\n[01:59:18] 這我有點想忘記了 電線上這種做成功 Sprite在這裡應該是這個\n[01:59:24] 再點看看吧 做解構\n[01:59:31] 這眼睛應該相關 這邊有個眼睛啊 可以把它關掉 我現在在解構這一張做分解\n[01:59:37] 不過這張圖沒有影影 就是一般的平面海報\n[01:59:42] 在處理中\n[01:59:49] 我剛點第一個 在這邊可以上傳圖片 再上傳媒體\n[01:59:53] 接下來 這邊Split就是做解構 拆解開來\n[01:59:57] 現在處理中 再分解能夠編輯的圖層 那再等他一下\n[02:00:06] 要按Save to Gallery 然後再工具SVG編輯器\n[02:00:11] 謝謝 我們再來試試看看 完成過一次\n[02:00:17] 做的不夠多 我在YouTube裡面\n[02:00:22] 沒有人介紹這一段 這完全是這個 那MUSE有沒有治安風險\n[02:00:27] 我做事情 你問我 我沒有辦法給你答案 MUSE臺灣才出來\n[02:00:33] 10月10號才出來 我沒有讓他做很複雜的事情\n[02:00:37] 我沒有讓他做很複雜的事情 他可以連接更多 可是我覺得他很親切\n[02:00:41] 我跟老師報告實例 來再給老師看一下 沒有實際地方 那天我去內利國東上課\n[02:00:47] 他很雞婆 在哪裡我看一下\n[02:00:51] 什麼叫很雞婆\n[02:00:58] 來來來 我請他做教學簡報 在哪裡\n[02:01:02] 後來幫我做一事 我覺得好有趣\n[02:01:06] 做什麼事情 主聊天室 這個展開來看一下 他居然主動幫我做講義\n[02:01:13] 他去調用我的行事力 來跟你報告一下\n[02:01:17] 這是他自己做的 我連題都沒題 我連題都沒題\n[02:01:22] 看在上面這裡 他跟我說什麼 我看著覺得好有趣 他說你要去這裡上課\n[02:01:28] 那因為我在muse裡面 做這兩個翻譯 他自動幫我做了什麼\n[02:01:33] 我這整個過程的講義 他自動幫我做了他說明天上課你可以帶他去哇 這太好玩來解開來了果然要點這一顆啦剛要點這一顆看見嗎\n[02:01:47] 這樣才變成向量的 太好了 總一段點 第一個把圖片加進來\n[02:01:51] 新增 那接下來點這一顆 接下來\n[02:01:55] Safe to Gallery 結構要做\n[02:01:59] 結構才具備向量的 就是他把圖形結構再轉成向量\n[02:02:04] 所以中間有個Splight 充完了嗎\n[02:02:08] 點完成 儲存到支援庫\n[02:02:13] 那點完成 等一下 該就快差不多了\n[02:02:18] 再點進來 不是點這裡進來\n[02:02:23] 點layer 在這 an edible layer\n[02:02:27] 我看一下 三個點點 跟他們一起在家 有點不太像\n[02:02:32] 在哪裡 是下載\n[02:02:36] 這個是圖像而已 在這裡\n[02:02:40] 應該是這個 這個 這邊三個點都可以下載了\n[02:02:45] 來來來 有了 來 他這麼有跟你講 來看一下\n[02:02:49] 回首頁來 再回首頁來 會出現這個\n[02:02:54] 來 這個流程再跑一次 再一次 有時候需要多力\n[02:02:59] 一 開個新的 我有一張圖要把它轉成向量 向量最大優點是\n[02:03:04] 放大100倍品質都一樣 好 要先從工具切換到範本的\n[02:03:11] SVG editor 把這轉我們再下課\n[02:03:15] 謝謝 那進來以後呢 把這個呢\n[02:03:19] 眼鏡先關閉 再收起來了 收起來 把你的照片給他 add an image\n[02:03:23] 看見嗎 把你的照片給他上傳 好 第一個\n[02:03:27] 點這裡新增一個圖片 來點開來咯\n[02:03:32] 點開來再點 上傳媒體 我再換一張圖 我點我這張圖好了\n[02:03:36] 上傳上去\n[02:03:40] 等一下要經過 Split的分解的一個按鈕 我們等他一下\n[02:03:44] 你家你家新增進來 點進來以後\n[02:03:49] 確定是這張嗎 再點新增到媒體來 接下來\n[02:03:53] 好點那張圖 進來了 要點這一顆 點這一顆\n[02:03:58] 他才會進行解構 才會變成向量的結構 老師那個沙發還在\n[02:04:04] 沙發等下把眼睛關掉就好了這個有眼睛在電腦視頻有眼睛你可以點它就看不見它了讓它解構一下現在是13秒\n[02:04:14] 進度在這裡 太新了\n[02:04:23] 在12月8號才上這Muse 12月上市一天\n[02:04:27] 還不到兩天 我在Muse看完以後\n[02:04:31] 在找工人 他完全沒有講影片的事情 我就跟他溝通 他居然就幫我做了\n[02:04:36] 我們在Flows Google Flows一段一段 之後再把它接起來\n[02:04:40] 那那個是一口氣都幫我做完了 我覺得真的有點震撼 那你講治安問題\n[02:04:46] 說實話我不是太擔心 你問我沒有辦法給你標準答案\n[02:04:53] 但是我要跟各位提一下 如果這東西這麼不穩定\n[02:04:58] 大家早就退了 那個別情況有可能出現\n[02:05:03] 你問我答案我講不出來\n[02:05:08] 等一下 出來了\n[02:05:12] 老師這還出現,來來看我這邊 我們塗在這裡\n[02:05:16] 我的塗在這個地方 眼睛關掉\n[02:05:21] 眼睛關掉 你看見嗎 左邊這邊可以把眼睛關掉,看見嗎\n[02:05:25] 你會了嗎 接下來這邊展開來,移到這裡來 點一下 哎呦\n[02:05:32] 到現在沒有解構了 剛剛是點錯了 先把它刪掉\n[02:05:36] 再一次 沒有成功 如果成功不應該是這個\n[02:05:40] 我剛剛點旁邊的垃圾桶 把那些干擾的東西先刪掉了\n[02:05:50] 再讓它解構一次 我們再等一下 解構完等一下再點這個 Save to Gallery\n[02:05:56] 最後再點完成 那就會看到一個SVG editor\n[02:06:01] 下載完就好了\n[02:06:09] 我們等他一下\n[02:06:14] 再讓他跑一下\n[02:06:22] 老師我那個粉絲團的也丟給你 明天影片會在這裡\n[02:06:26] 好不好這網子在這裡 明天你可以從這裡看到今天上課所有過程的影片\n[02:06:32] 都會在我的粉絲頁在這裡明天會在這裡看見我再丟一遍丟錯了剛丟錯了那是我自己的臉書這個是粉絲頁在這裡\n[02:06:44] 那你現在加朋友大概都不會同意 不是我人口腔\n[02:06:48] 臉書人數有上限 加一加後來我點\n[02:06:52] 對啊有些人加我點移除 我就有點麻煩 好那跑完一下\n[02:06:56] 應該快完結束了 左邊這邊有垃圾桶\n[02:07:00] 就可以把不要刪掉 眼睛就關閉打開 OK嗎 讓他跑完一下\n[02:07:04] 把這做完好了 怎麼出現這個\n[02:07:08] 跟他不相關 這張圖還是沒有成功\n[02:07:13] 已經關閉 我先save to gallery\n[02:07:17] 還是這個是影片\n[02:07:23] 不對啊 jpg 我可能要再試一下 剛那個有成功\n[02:07:27] 這個又再 先把它處存下來 然後點完成 那再進來吧\n[02:07:33] SVG editor 果然沒有分解到\n[02:07:38] 這個原因我不曉得 好了 我有空再試了 現在已經差不多了\n[02:07:42] 可以在這裡給影片連結 還沒出來怎麼有影片連結\n[02:07:46] 這個上完課要三個小時以後 不公明才會有影片連結\n[02:07:50] 這裡沒有 要三個小時以後 三個小時以後 我下載下來\n[02:07:54] 傳到YouTube去 會發布到臉書來 會到我的粉絲頁會丟到這裡來\n[02:07:59] 所以老師只要明天進到這裡來 你來這裡看了 影片連接還沒出來\n[02:08:03] 還沒出來 那Google密錄影都要三個小時以後了\n[02:08:07] 謝謝大家 我們今天再介紹就到這裡 謝謝大家\n[02:08:11] 我把錄影功能先停掉\n[02:08:29] 好了\n[02:08:34] 各位 你們今天就會開始 使用Nano Banana 3了 那月定有沒有覺得感覺\n[02:08:38] 好像開始要付錢 目前他談一下 你買了Google\n[02:08:42] 有Gymline 有Google Flow 有Noboom 還有這個\n[02:08:46] 我覺得還是滑得來 謝謝各位老師\n[02:08:51] 那今天我們就到這裡 拜拜 再見 明天在我的臉書頻道\n[02:08:56] 就可以看到今天的教學 謝謝大家 再見 拜拜\n",
+  "files": [
+    {
+      "name": "1151212-聰賢-AI 視覺創作工具全攻略.png",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-AI 視覺創作工具全攻略.png",
+      "size_mb": 4.83,
+      "ext": ".png",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "1151212-聰賢-AI精準修圖實戰指南.png",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-AI精準修圖實戰指南.png",
+      "size_mb": 5.85,
+      "ext": ".png",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "1151212-聰賢-Nano Banana 3 影像創作指南1.pptx",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1.pptx",
+      "size_mb": 21.09,
+      "ext": ".pptx",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "1151212-聰賢-Nano Banana 3 影像創作指南2.pptx",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2.pptx",
+      "size_mb": 24.95,
+      "ext": ".pptx",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "1151212-聰賢-Nano Banana 3 影像創作指南3.pptx",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3.pptx",
+      "size_mb": 23.34,
+      "ext": ".pptx",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "1151212-聰賢-Nano_Banana_3_圖像編修與_AI_創作實作-notebooklm-2026-12-12.md",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano_Banana_3_圖像編修與_AI_創作實作-notebooklm-2026-12-12.md",
+      "size_mb": 0.1,
+      "ext": ".md",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "1151212-聰賢-精準修圖實作指南.png",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-精準修圖實作指南.png",
+      "size_mb": 5.81,
+      "ext": ".png",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "938930250_1027496019760786_4013087958781464862_n.jpg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/938930250_1027496019760786_4013087958781464862_n.jpg",
+      "size_mb": 0.39,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "Gemini_Generated_Image_1wwwxd1wwwxd1www.jpeg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/Gemini_Generated_Image_1wwwxd1wwwxd1www.jpeg",
+      "size_mb": 0.66,
+      "ext": ".jpeg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "Gemini_Generated_Image_9dsekm9dsekm9dse.jpeg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/Gemini_Generated_Image_9dsekm9dsekm9dse.jpeg",
+      "size_mb": 1.12,
+      "ext": ".jpeg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "Gemini_Generated_Image_poqayfpoqayfpoqa.jpeg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/Gemini_Generated_Image_poqayfpoqayfpoqa.jpeg",
+      "size_mb": 1.17,
+      "ext": ".jpeg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "Gemini_Generated_Image_pt69hlpt69hlpt69.jpeg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/Gemini_Generated_Image_pt69hlpt69hlpt69.jpeg",
+      "size_mb": 0.86,
+      "ext": ".jpeg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "修正版投中logo.jpg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/修正版投中logo.jpg",
+      "size_mb": 1.11,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "原始版投中logo.jpg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/原始版投中logo.jpg",
+      "size_mb": 2.4,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "投中logo動畫版.gif",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/投中logo動畫版.gif",
+      "size_mb": 3.88,
+      "ext": ".gif",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "投中logo動畫版2.gif",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/投中logo動畫版2.gif",
+      "size_mb": 4.01,
+      "ext": ".gif",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "投中logo真實版.jpg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/投中logo真實版.jpg",
+      "size_mb": 0.13,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "投中logo真實版去人物.jpeg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/投中logo真實版去人物.jpeg",
+      "size_mb": 3.11,
+      "ext": ".jpeg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "投中logo真實版拉長.jpeg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/投中logo真實版拉長.jpeg",
+      "size_mb": 3.21,
+      "ext": ".jpeg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "投中logo魔幻版.jpeg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/投中logo魔幻版.jpeg",
+      "size_mb": 3.09,
+      "ext": ".jpeg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "投中針質奬gifl版.gif",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/投中針質奬gifl版.gif",
+      "size_mb": 4.18,
+      "ext": ".gif",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "水肜版投中logo.jpg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/水肜版投中logo.jpg",
+      "size_mb": 1.09,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "浮世繪版投中logo.jpg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/浮世繪版投中logo.jpg",
+      "size_mb": 1.19,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "清明上河圖4K.jpeg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/清明上河圖4K.jpeg",
+      "size_mb": 4.41,
+      "ext": ".jpeg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "清明上河圖8K.jpg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/清明上河圖8K.jpg",
+      "size_mb": 46.89,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "黏土版投中logo.jpg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/黏土版投中logo.jpg",
+      "size_mb": 1.01,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "黑白版投中logo.jpg",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/黑白版投中logo.jpg",
+      "size_mb": 3.48,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南"
+    },
+    {
+      "name": "投影片1.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片1.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片10.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片10.JPG",
+      "size_mb": 0.19,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片11.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片11.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片12.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片12.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片13.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片13.JPG",
+      "size_mb": 0.2,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片14.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片14.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片15.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片15.JPG",
+      "size_mb": 0.19,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片16.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片16.JPG",
+      "size_mb": 0.23,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片17.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片17.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片18.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片18.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片19.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片19.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片2.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片2.JPG",
+      "size_mb": 0.14,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片20.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片20.JPG",
+      "size_mb": 0.18,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片21.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片21.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片3.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片3.JPG",
+      "size_mb": 0.15,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片4.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片4.JPG",
+      "size_mb": 0.15,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片5.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片5.JPG",
+      "size_mb": 0.17,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片6.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片6.JPG",
+      "size_mb": 0.18,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片7.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片7.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片8.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片8.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片9.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1/投影片9.JPG",
+      "size_mb": 0.18,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南1"
+    },
+    {
+      "name": "投影片1.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片1.JPG",
+      "size_mb": 0.3,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片10.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片10.JPG",
+      "size_mb": 0.25,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片11.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片11.JPG",
+      "size_mb": 0.26,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片12.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片12.JPG",
+      "size_mb": 0.26,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片13.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片13.JPG",
+      "size_mb": 0.28,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片14.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片14.JPG",
+      "size_mb": 0.26,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片15.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片15.JPG",
+      "size_mb": 0.27,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片16.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片16.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片17.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片17.JPG",
+      "size_mb": 0.28,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片18.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片18.JPG",
+      "size_mb": 0.4,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片19.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片19.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片2.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片2.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片20.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片20.JPG",
+      "size_mb": 0.26,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片21.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片21.JPG",
+      "size_mb": 0.33,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片3.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片3.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片4.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片4.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片5.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片5.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片6.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片6.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片7.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片7.JPG",
+      "size_mb": 0.23,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片8.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片8.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片9.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2/投影片9.JPG",
+      "size_mb": 0.29,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南2"
+    },
+    {
+      "name": "投影片1.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片1.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片10.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片10.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片11.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片11.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片12.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片12.JPG",
+      "size_mb": 0.28,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片13.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片13.JPG",
+      "size_mb": 0.28,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片14.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片14.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片15.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片15.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片16.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片16.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片17.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片17.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片18.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片18.JPG",
+      "size_mb": 0.25,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片19.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片19.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片2.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片2.JPG",
+      "size_mb": 0.26,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片20.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片20.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片21.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片21.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片3.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片3.JPG",
+      "size_mb": 0.2,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片4.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片4.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片5.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片5.JPG",
+      "size_mb": 0.22,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片6.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片6.JPG",
+      "size_mb": 0.21,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片7.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片7.JPG",
+      "size_mb": 0.23,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片8.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片8.JPG",
+      "size_mb": 0.28,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "投影片9.JPG",
+      "path": "materials/1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3/投影片9.JPG",
+      "size_mb": 0.24,
+      "ext": ".jpg",
+      "folder": "1151212-聰賢-AI精準修圖實戰指南/1151212-聰賢-Nano Banana 3 影像創作指南3"
+    },
+    {
+      "name": "99_聰賢老師粉絲團&LINE 群組.docx",
+      "path": "materials/20261212_Nano Banana 3/99_聰賢老師粉絲團&LINE 群組.docx",
+      "size_mb": 0.85,
+      "ext": ".docx",
+      "folder": "20261212_Nano Banana 3"
+    },
+    {
+      "name": "Nano Banana 3 六大升級全解析.pptx",
+      "path": "materials/20261212_Nano Banana 3/Nano Banana 3 六大升級全解析.pptx",
+      "size_mb": 9.19,
+      "ext": ".pptx",
+      "folder": "20261212_Nano Banana 3"
+    },
+    {
+      "name": "Nano Banana 3 圖片風格整理.xlsx",
+      "path": "materials/20261212_Nano Banana 3/Nano Banana 3 圖片風格整理.xlsx",
+      "size_mb": 0.54,
+      "ext": ".xlsx",
+      "folder": "20261212_Nano Banana 3"
+    },
+    {
+      "name": "Nano Banana 3 新功能完全教學.pptx",
+      "path": "materials/20261212_Nano Banana 3/Nano Banana 3 新功能完全教學.pptx",
+      "size_mb": 11.75,
+      "ext": ".pptx",
+      "folder": "20261212_Nano Banana 3"
+    },
+    {
+      "name": "Nano Banana 3 詳細教學-提示詞.docx",
+      "path": "materials/20261212_Nano Banana 3/Nano Banana 3 詳細教學-提示詞.docx",
+      "size_mb": 0.01,
+      "ext": ".docx",
+      "folder": "20261212_Nano Banana 3"
+    },
+    {
+      "name": "Nano Banana 3 詳細教學-筆記.docx",
+      "path": "materials/20261212_Nano Banana 3/Nano Banana 3 詳細教學-筆記.docx",
+      "size_mb": 0.01,
+      "ext": ".docx",
+      "folder": "20261212_Nano Banana 3"
+    },
+    {
+      "name": "Nano Banana 3 詳細教學-簡報.pptx",
+      "path": "materials/20261212_Nano Banana 3/Nano Banana 3 詳細教學-簡報.pptx",
+      "size_mb": 52.06,
+      "ext": ".pptx",
+      "folder": "20261212_Nano Banana 3"
+    },
+    {
+      "name": "小小練習.docx",
+      "path": "materials/20261212_Nano Banana 3/小小練習.docx",
+      "size_mb": 0.01,
+      "ext": ".docx",
+      "folder": "20261212_Nano Banana 3"
+    },
+    {
+      "name": "2027跨年短片.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/2027跨年短片.mp4",
+      "size_mb": 9.0,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "AI 創意影片3.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/AI 創意影片3.mp4",
+      "size_mb": 10.18,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "AI創意影片 新年20273.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/AI創意影片 新年20273.mp4",
+      "size_mb": 9.77,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "Google Flow 模型.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/Google Flow 模型.mp4",
+      "size_mb": 6.63,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "❤️AI 創意相片❤️.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/❤️AI 創意相片❤️.mp4",
+      "size_mb": 10.31,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "❤️AI創意世界❤️.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/❤️AI創意世界❤️.mp4",
+      "size_mb": 9.88,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "❤️跟著聰賢老師一鍵開啟你的創意宇宙！❤️.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/❤️跟著聰賢老師一鍵開啟你的創意宇宙！❤️.mp4",
+      "size_mb": 7.92,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "微縮世界.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/微縮世界.mp4",
+      "size_mb": 9.12,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "掌握 AI 趨勢的正確姿勢.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/掌握 AI 趨勢的正確姿勢.mp4",
+      "size_mb": 2.31,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "美食冒險直式短片.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/美食冒險直式短片.mp4",
+      "size_mb": 8.01,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "聰賢老師AI創意冒險.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/聰賢老師AI創意冒險.mp4",
+      "size_mb": 9.91,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "🎬 Codex AI 全自動做創意影片｜-一句話，影片就完成啦！.mp4",
+      "path": "materials/20261212_Nano Banana 3/Codex AI影片作品區/🎬 Codex AI 全自動做創意影片｜-一句話，影片就完成啦！.mp4",
+      "size_mb": 8.47,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Codex AI影片作品區"
+    },
+    {
+      "name": "光合作用-葉子的小廚房-完整版-重配音.mp4",
+      "path": "materials/20261212_Nano Banana 3/Muse AI影片作品/光合作用-葉子的小廚房-完整版-重配音.mp4",
+      "size_mb": 18.42,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Muse AI影片作品"
+    },
+    {
+      "name": "日全食-太陽被月亮遮住了-完整版-重配音 (1).mp4",
+      "path": "materials/20261212_Nano Banana 3/Muse AI影片作品/日全食-太陽被月亮遮住了-完整版-重配音 (1).mp4",
+      "size_mb": 16.18,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Muse AI影片作品"
+    },
+    {
+      "name": "牛頓-一顆蘋果改變世界-完整版-字幕在最下方(1).mp4",
+      "path": "materials/20261212_Nano Banana 3/Muse AI影片作品/牛頓-一顆蘋果改變世界-完整版-字幕在最下方(1).mp4",
+      "size_mb": 13.4,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Muse AI影片作品"
+    },
+    {
+      "name": "聰賢的英語教室-我的墾丁假期-完整版-重配音 (1).mp4",
+      "path": "materials/20261212_Nano Banana 3/Muse AI影片作品/聰賢的英語教室-我的墾丁假期-完整版-重配音 (1).mp4",
+      "size_mb": 18.46,
+      "ext": ".mp4",
+      "folder": "20261212_Nano Banana 3/Muse AI影片作品"
+    },
+    {
+      "name": "未命名文件.docx",
+      "path": "materials/20261212_Nano Banana 3/作品區/未命名文件.docx",
+      "size_mb": 0.01,
+      "ext": ".docx",
+      "folder": "20261212_Nano Banana 3/作品區"
+    },
+    {
+      "name": "毛坯房.jpg",
+      "path": "materials/20261212_Nano Banana 3/作品區/毛坯房.jpg",
+      "size_mb": 0.13,
+      "ext": ".jpg",
+      "folder": "20261212_Nano Banana 3/作品區"
+    },
+    {
+      "name": "AI Studio《清明上河圖》2K 品質.jpg",
+      "path": "materials/20261212_Nano Banana 3/作品區/《清明上河圖》/AI Studio《清明上河圖》2K 品質.jpg",
+      "size_mb": 4.5,
+      "ext": ".jpg",
+      "folder": "20261212_Nano Banana 3/作品區/《清明上河圖》"
+    },
+    {
+      "name": "AI Studio《清明上河圖》8K 品質.jpg",
+      "path": "materials/20261212_Nano Banana 3/作品區/《清明上河圖》/AI Studio《清明上河圖》8K 品質.jpg",
+      "size_mb": 44.43,
+      "ext": ".jpg",
+      "folder": "20261212_Nano Banana 3/作品區/《清明上河圖》"
+    },
+    {
+      "name": "Gemini_生成.jpeg",
+      "path": "materials/20261212_Nano Banana 3/作品區/《清明上河圖》/Gemini_生成.jpeg",
+      "size_mb": 4.18,
+      "ext": ".jpeg",
+      "folder": "20261212_Nano Banana 3/作品區/《清明上河圖》"
+    },
+    {
+      "name": "chatgpt.png",
+      "path": "materials/20261212_Nano Banana 3/作品區/《清明上河圖》/chatgpt.png",
+      "size_mb": 4.15,
+      "ext": ".png",
+      "folder": "20261212_Nano Banana 3/作品區/《清明上河圖》"
+    }
+  ]
+}
